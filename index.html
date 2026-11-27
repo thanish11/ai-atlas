@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm study and reference map for AI engineers and researchers
+   IDEA a printed field atlas: domain bands of topics wired to what they build on
+   PICTURE the domain-band map with a live overlay of prerequisite (amber) and leads-to (blue) links
+   COLOUR white ground, near-black ink, hairline greys, one blue accent; muted domain dots
+   TYPE Inter 700 headings + Inter text
+   LAYOUT laptop: map left, sticky topic panel right; phone: title, controls, panel, map, then toolkit */
+:root{color-scheme:light;--bg:#ffffff;--bg2:#ffffff;--bg3:#f4f4f5;--ink:#111111;--mute:#6b6b6b;--line:#e6e6e6;--y:#2563eb;--pre:#d97706;--post:#0284c7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter",system-ui,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,3.8vw,44px);text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+h3{font-size:19px}
+p{margin:.4em 0}
+button{font-family:inherit}
+.band{padding-block:clamp(24px,3.4vw,48px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1360px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px;align-items:end}
+.lede{color:var(--mute);max-width:66ch;margin-top:10px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.stats div{border-left:1px solid var(--line);padding:4px 14px}
+.stats b{display:block;font:600 clamp(24px,2.6vw,30px)/1 "Inter",sans-serif;letter-spacing:-.02em}
+.stats span{font-size:13px;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn{font:500 14px "Inter",sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:22px;min-height:40px;padding:6px 14px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover,.seg button:hover{border-color:var(--ink)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+.sbox{position:relative;flex:1 1 240px;max-width:340px}
+#q{font:16px "Inter",sans-serif;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:22px;min-height:40px;padding:6px 16px;width:100%}
+#sr{position:absolute;z-index:20;top:46px;left:0;right:0;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:6px;display:none;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+#sr.open{display:block}
+#sr button{display:flex;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;color:var(--ink);padding:8px 10px;border-radius:8px;cursor:pointer;font-size:15px;min-height:40px}
+#sr button:hover,#sr button.hi{background:var(--bg3)}
+#sr small{color:var(--mute);margin-left:auto;white-space:nowrap}
+.prog{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute);flex:1 1 220px}
+.prog .t{flex:1;height:8px;border-radius:4px;background:var(--bg3);overflow:hidden}
+.prog .t i{display:block;height:100%;background:var(--y);width:0;transition:width .3s}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin-top:14px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:20px;height:3px;border-radius:2px;display:inline-block}
+.main{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:22px;align-items:start;margin-top:16px}
+.map{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:6px 14px}
+#ov{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:visible}
+#ov path{fill:none}
+.drow{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.drow:first-of-type{border-top:0}
+.dlab{font:800 14px/1.2 "Inter",sans-serif;display:flex;gap:8px;align-items:flex-start;padding-top:7px}
+.dlab i{width:10px;height:10px;border-radius:50%;flex:none;margin-top:2px}
+.dlab span{color:var(--mute);font:500 13px "Inter",sans-serif;margin-left:auto}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.c{position:relative;z-index:1;display:inline-flex;align-items:center;gap:6px;font:500 13.5px/1.2 "Inter",sans-serif;color:var(--ink);background:var(--bg3);border:1.5px solid transparent;border-radius:16px;padding:6px 10px;min-height:32px;cursor:pointer;transition:opacity .15s}
+.c .d{width:7px;height:7px;border-radius:50%;flex:none}
+.c .n{font-size:11.5px;color:var(--y);font-weight:600}
+.c .ok{display:none;color:var(--y);font-weight:600}
+.c.done .ok{display:inline}
+.c:hover{border-color:#bdbdbd}
+.c.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.c.sel .n,.c.sel .ok{color:var(--bg)}
+.c.pre{border-color:var(--pre)}
+.c.anc{border-color:color-mix(in srgb,var(--pre) 45%,var(--line))}
+.c.post{border-color:var(--post)}
+.c.hit{border-color:var(--y)}
+.c.dim{opacity:.3}
+.panel{position:sticky;top:16px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;max-height:calc(100vh - 32px);overflow:auto}
+.kind{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-bottom:6px;flex-wrap:wrap}
+.kind i{width:12px;height:12px;border-radius:50%}
+.panel h3{font-size:28px;margin-bottom:8px}
+.what{font-size:16px;margin:0 0 6px}
+.ego{margin:8px 0 2px;background:#fafafa;border:1px solid var(--line);border-radius:10px;padding:8px}
+#eg{display:block;width:100%}
+#eg text{font:500 12.5px 'Inter',sans-serif;fill:var(--ink)}
+#eg .hd{fill:var(--mute);font-size:12px}
+#eg g[data-go]{cursor:pointer}
+#eg g[data-go]:hover rect{stroke:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.acts .btn{min-height:38px;font-size:14px}
+.acts .btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pnav{display:flex;align-items:center;gap:8px;justify-content:space-between;background:var(--bg3);border-radius:10px;padding:8px 10px;margin:10px 0;font-size:14px;color:var(--mute)}
+.row{border-top:1px solid var(--line);padding:10px 0}
+.row>b{display:block;font:600 13px "Inter",sans-serif;color:var(--mute);margin-bottom:2px}
+.row .m{overflow-x:auto;overflow-y:hidden}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.links button{display:inline-flex;align-items:center;gap:6px;font:500 13.5px "Inter",sans-serif;background:var(--bg3);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:5px 11px;min-height:34px;cursor:pointer}
+.links button:hover{border-color:var(--ink)}
+.links button i{width:7px;height:7px;border-radius:50%}
+.links.pre button{border-color:color-mix(in srgb,var(--pre) 60%,var(--line))}
+.links.post button{border-color:color-mix(in srgb,var(--post) 60%,var(--line))}
+details summary{cursor:pointer;font:600 13px "Inter",sans-serif;color:var(--y);min-height:32px;display:flex;align-items:center}
+.note{color:var(--mute);font-size:14.5px}
+mjx-container{color:var(--ink)}
+.alt{background:#fafafa;border-block:1px solid var(--line)}
+.grid4{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:16px}
+#bp{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px}
+.card>svg{width:100%;height:110px;display:block;margin:6px 0}
+.card .f{font-size:14px;overflow-x:auto;overflow-y:hidden}
+.race{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:16px;align-items:start}
+.fig{position:relative;min-height:460px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.fig>canvas,.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.ctl{display:grid;gap:14px}
+.ctl label{font-size:14px;color:var(--mute);display:flex;justify-content:space-between}
+.ctl output{color:var(--ink);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--y);height:30px}
+.res{font-variant-numeric:tabular-nums;font-size:14px}
+.res div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:6px 0}
+.res span:last-child{white-space:nowrap}
+.legend2{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.legend2 span{display:inline-flex;align-items:center;gap:6px}
+.legend2 i{width:18px;height:3px;display:inline-block;border-radius:2px}
+footer{color:var(--mute);font-size:14px}
+.lbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 8px}
+.lbar input,.lbar select{font:16px "Inter",sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:22px;min-height:40px;padding:6px 14px}
+.lbar input{flex:1 1 220px;max-width:320px}
+.lcount{color:var(--mute);font-size:14px;margin-left:auto}
+.ltopic{display:inline-flex;gap:8px;align-items:center;background:var(--bg3);border-radius:18px;padding:4px 6px 4px 12px;font-size:14px}
+.plist{list-style:none;margin:0;padding:0}
+.plist li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.plist .yr{font:800 20px/1.2 "Inter",sans-serif;color:var(--mute);font-variant-numeric:tabular-nums}
+.plist a,.bk a{color:var(--ink);font-weight:600;text-decoration-color:color-mix(in srgb,var(--ink) 35%,transparent);text-underline-offset:3px}
+.plist a:hover,.bk a:hover{text-decoration-color:var(--y)}
+.star{color:#d97706;margin-right:4px}
+.meta{color:var(--mute);font-size:14px;margin:2px 0 6px}
+.mini{display:flex;flex-wrap:wrap;gap:5px}
+.mini button{display:inline-flex;align-items:center;gap:5px;font:500 12.5px "Inter",sans-serif;background:var(--bg3);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:3px 9px;min-height:28px;cursor:pointer}
+.mini button:hover{border-color:var(--ink)}
+.mini i{width:6px;height:6px;border-radius:50%}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.bk{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.bk h3{font-size:18px;line-height:1.2}
+.lvl{display:inline-block;font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:10px;padding:1px 8px;color:var(--mute);margin-left:6px}
+.bk .note{flex:1}
+.free{font-size:14px}
+.otab td:first-child button{background:none;border:0;color:var(--ink);font:600 15px "Inter",sans-serif;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 13px "Inter",sans-serif;color:var(--mute)}
+.scroll{overflow-x:auto}
+.rt{display:flex;flex-wrap:wrap;gap:6px}
+.rt button{display:inline-flex;align-items:center;gap:6px;font:500 13.5px "Inter",sans-serif;background:var(--bg);color:var(--mute);border:1px solid var(--line);border-radius:16px;padding:5px 10px;min-height:34px;cursor:pointer}
+.rt button i{width:14px;height:3px;border-radius:2px}
+.rt button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.rt button[aria-pressed=false] i{opacity:.35}
+@media(max-width:600px){.plist li{grid-template-columns:44px minmax(0,1fr);gap:10px}.plist .yr{font-size:16px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:600;font-size:13px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1000px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none;order:-1}.race{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.drow{grid-template-columns:minmax(0,1fr);gap:6px}.dlab{padding-top:0}.map{padding:4px 10px}.stats b{font-size:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},startup:{typeset:true}};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js" async id="mj"></script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script src="data-core.js"></script>
+<script src="data-dl.js"></script>
+<script src="data-apps.js"></script>
+<script src="data-more.js"></script>
+<script src="data-lib.js"></script>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<div class="top">
+<div>
+<h1>The AI atlas: every topic, wired to what you learn first</h1>
+<p class="lede">From linear algebra and classical AI to every major optimiser, RAG, agents, alignment and research methods, with the landmark papers and books for each. Pick a topic to see its equations and gradients, the topics it builds on (amber) and what it unlocks (blue). Choose a path to study in order and tick topics off as you go.</p>
+</div>
+<div class="stats" id="stats"></div>
+</div>
+<div class="bar">
+<div class="seg" id="paths" role="group" aria-label="Learning path"></div>
+<div class="sbox"><input id="q" type="search" placeholder="Search topics, e.g. DPO, BM25, KV cache" aria-label="Search topics" autocomplete="off"><div id="sr" role="listbox"></div></div>
+<div class="prog"><span id="pl"></span><div class="t"><i id="pb"></i></div></div>
+</div>
+<div class="legend"><span><i style="background:var(--pre)"></i>Builds on</span><span><i style="background:color-mix(in srgb,var(--pre) 45%,var(--line))"></i>Earlier in the chain</span><span><i style="background:var(--post)"></i>Leads to</span><span><b style="color:var(--y)">✓</b>Learned</span></div>
+<div class="main">
+<div class="map" id="map"><svg id="ov" aria-hidden="true"></svg><div id="rows"></div></div>
+<aside class="panel" id="panel" aria-live="polite"></aside>
+</div>
+</div></section>
+
+<section class="band alt" id="library"><div class="wrap">
+<h2>Library: landmark papers and books</h2>
+<p class="lede">Each paper and book is linked to the atlas topics it covers. Starred papers are the must-reads. arXiv links open the abstract page; papers without an arXiv version link to a Google Scholar search.</p>
+<div class="lbar">
+<div class="seg" id="ltab" role="group" aria-label="Library view"><button data-t="p" aria-pressed="true">Papers</button><button data-t="b" aria-pressed="false">Books</button></div>
+<input id="lq" type="search" placeholder="Search title, author or topic" aria-label="Search library">
+<select id="ld" aria-label="Filter by domain"></select>
+<select id="ls" aria-label="Sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+<button class="btn" id="lm" aria-pressed="false">Must-reads only</button>
+<span class="lcount" id="lc"></span>
+</div>
+<div id="lt"></div>
+<div id="lout"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Optimiser cheat sheet</h2>
+<p class="lede">Extra memory is per parameter, on top of the weights and gradients. Click a name for its update rule.</p>
+<div class="scroll"><table class="stack otab" id="ot"><thead><tr><th>Optimiser</th><th>Extra memory</th><th>Key hyperparameters</th><th>Reach for it when</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band alt" id="race-sec"><div class="wrap">
+<h2>Gradient-descent variants, raced on one valley</h2>
+<p class="lede">Each path follows the gradient of \(f(x,y)=(1-x)^2+5(y-x^2)^2\), a softened Rosenbrock valley with its minimum at (1, 1), starting at (−1.5, 2.5). Switch optimisers on and off and move the sliders to see what momentum, adaptive scaling and sign updates change.</p>
+<div class="race">
+<div class="fig" id="rfig"><canvas id="rc"></canvas><svg id="rs"></svg></div>
+<div class="ctl">
+<div class="rt" id="rleg" role="group" aria-label="Optimisers shown"></div>
+<div><label for="steps">Steps <output id="so">150</output></label><input type="range" id="steps" min="5" max="400" value="150"></div>
+<div><label for="lrm">Learning-rate multiplier <output id="lo">1.0×</output></label><input type="range" id="lrm" min="0.2" max="2.5" step="0.1" value="1"></div>
+<div class="res" id="res"></div>
+<p class="note" id="rnote"></p>
+</div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Activations and their derivatives</h2>
+<p class="lede">Backprop multiplies by \(\varphi'(z)\) at every layer, so the dashed curve decides whether gradients survive depth. Softmax is vector-valued; its derivative is the Jacobian \(\partial s_i/\partial z_j=s_i(\delta_{ij}-s_j)\).</p>
+<div class="legend2"><span><i style="background:#111"></i>φ(z)</span><span><i style="background:#2563eb"></i>φ′(z)</span></div>
+<div class="grid4" id="acts"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Backprop, end to end</h2>
+<div class="grid4" id="bp"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">Notation: m samples, X is m×d, w weights, ŷ prediction, p predicted probability, z logit, η learning rate, λ regularisation strength, σ sigmoid. Rules of thumb (thresholds, defaults, hardware figures) are typical values, not laws; check them against your own setup. Learned ticks are saved in this browser only.</div></footer>
+
+<script>
+{
+const R=String.raw;
+const A=window.ATLAS;
+const DC={math:'#6366f1',loss:'#0891b2',opt:'#059669',ml:'#0d9488',ai:'#a16207',dl:'#2563eb',llm:'#ca8a04',train:'#d97706',inf:'#ea580c',rag:'#db2777',agent:'#dc2626',gen:'#9333ea',rl:'#65a30d',ops:'#64748b',res:'#111827'};A.D.forEach(d=>{if(DC[d[0]])d[2]=DC[d[0]]});
+const byId={},DOM={};A.N.forEach(n=>byId[n.id]=n);A.D.forEach(([k,n,c])=>DOM[k]={n,c});
+const kids={};A.N.forEach(n=>n.r.forEach(r=>(kids[r]=kids[r]||[]).push(n.id)));
+const lvl={};const L=id=>lvl[id]!=null?lvl[id]:(lvl[id]=byId[id].r.length?1+Math.max(...byId[id].r.map(L)):0);A.N.forEach(n=>L(n.id));
+const anc=id=>{const s=new Set(),st=[...byId[id].r];while(st.length){const x=st.pop();if(!s.has(x)){s.add(x);st.push(...byId[x].r)}}return s};
+const desc=id=>{const s=new Set(),st=[...(kids[id]||[])];while(st.length){const x=st.pop();if(!s.has(x)){s.add(x);st.push(...(kids[x]||[]))}}return s};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const typeset=el=>{const M=window.MathJax;if(M&&M.typesetPromise){M.typesetClear&&M.typesetClear([el]);M.typesetPromise([el]).catch(()=>{})}};
+let done=new Set();try{done=new Set(JSON.parse(localStorage.getItem('ai-atlas-done')||'[]'))}catch(e){}
+const save=()=>{try{localStorage.setItem('ai-atlas-done',JSON.stringify([...done]))}catch(e){}};
+let sel=null,path=null,hits=new Set();
+try{path=localStorage.getItem('ai-atlas-path')||null;if(path&&!A.P.find(p=>p.id===path))path=null}catch(e){}
+
+const rows=document.getElementById('rows'),ov=document.getElementById('ov'),map=document.getElementById('map'),panel=document.getElementById('panel');
+rows.innerHTML=A.D.map(([k,n,c])=>{const grp=x=>x.id.startsWith('l-')?0:x.id.startsWith('o-')?1:2;const ns=A.N.filter(x=>x.d===k).sort((a,b)=>grp(a)-grp(b)||lvl[a.id]-lvl[b.id]||a.n.localeCompare(b.n));
+ return `<div class="drow"><div class="dlab"><i style="background:${c}"></i>${esc(n)}<span>${ns.length}</span></div><div class="chips">${ns.map(x=>`<button class="c" id="c-${x.id}" data-id="${x.id}"><span class="d" style="background:${c}"></span><span class="n"></span>${esc(x.n)}<span class="ok">✓</span></button>`).join('')}</div></div>`}).join('');
+document.getElementById('paths').innerHTML=`<button data-p="" aria-pressed="false">All topics</button>`+A.P.map(p=>`<button data-p="${p.id}" aria-pressed="false">${esc(p.n)}</button>`).join('');
+
+function stats(){const P=path&&A.P.find(p=>p.id===path);const set=P?P.s:A.N.map(n=>n.id);const d=set.filter(i=>done.has(i)).length;
+ document.getElementById('stats').innerHTML=`<div><b>${A.N.length}</b><span>topics</span></div><div><b>${A.N.reduce((a,n)=>a+n.r.length,0)}</b><span>links</span></div><div><b>${A.PAPERS.length}</b><span>papers</span></div><div><b>${A.BOOKS.length}</b><span>books</span></div>`;
+ document.getElementById('pl').textContent=`${d} of ${set.length} learned${P?' on this path':''}`;document.getElementById('pb').style.width=(set.length?100*d/set.length:0)+'%'}
+
+function paint(){
+ const P=path&&A.P.find(p=>p.id===path);const step={};if(P)P.s.forEach((s,i)=>step[s]=i+1);
+ const a=sel?anc(sel):new Set(),pre=new Set(sel?byId[sel].r:[]),post=new Set(sel?(kids[sel]||[]):[]);
+ document.querySelectorAll('.c').forEach(el=>{const id=el.dataset.id;
+  el.classList.toggle('sel',id===sel);el.classList.toggle('pre',pre.has(id));el.classList.toggle('anc',a.has(id)&&!pre.has(id));el.classList.toggle('post',post.has(id));
+  el.classList.toggle('done',done.has(id));el.classList.toggle('hit',hits.has(id));
+  const rel=!sel||id===sel||a.has(id)||post.has(id);el.classList.toggle('dim',P?!step[id]&&id!==sel:!rel);
+  el.querySelector('.n').textContent=step[id]?step[id]:'';el.setAttribute('aria-pressed',id===sel)});
+ document.querySelectorAll('#paths button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.p||null)===path));
+ edges();stats()}
+
+function edges(){
+ const W=map.clientWidth,H=map.clientHeight;ov.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ if(!sel){ov.innerHTML='';return}
+ const mr=map.getBoundingClientRect();
+ const pt=id=>{const r=document.getElementById('c-'+id).getBoundingClientRect();return[r.left-mr.left+r.width/2,r.top-mr.top+r.height/2]};
+ const cur=(f,t)=>{const [x1,y1]=pt(f),[x2,y2]=pt(t);const dy=Math.abs(y2-y1),bend=Math.max(30,Math.min(120,dy*.4+Math.abs(x2-x1)*.1));
+  return `M${x1.toFixed(1)} ${y1.toFixed(1)}C${x1.toFixed(1)} ${(y1+(y2>=y1?bend:-bend)).toFixed(1)},${x2.toFixed(1)} ${(y2-(y2>=y1?bend:-bend)).toFixed(1)},${x2.toFixed(1)} ${y2.toFixed(1)}`};
+ const a=anc(sel);let s='';
+ a.forEach(x=>byId[x].r.forEach(r=>{s+=`<path d="${cur(r,x)}" stroke="#d97706" stroke-opacity=".25" stroke-width="1.1"/>`}));
+ (kids[sel]||[]).forEach(k=>{s+=`<path d="${cur(sel,k)}" stroke="#0284c7" stroke-width="1.8" stroke-opacity=".85"/>`});
+ byId[sel].r.forEach(r=>{s+=`<path d="${cur(r,sel)}" stroke="#d97706" stroke-width="2" stroke-opacity=".9"/>`});
+ ov.innerHTML=s}
+
+const chipList=(ids,cls)=>ids.length?`<div class="links ${cls||''}">${ids.map(i=>`<button data-go="${i}"><i style="background:${DOM[byId[i].d].c}"></i>${esc(byId[i].n)}${done.has(i)?' ✓':''}</button>`).join('')}</div>`:'<span class="note">None in the atlas</span>';
+function show(){
+ const n=byId[sel];if(!n){panel.innerHTML='<p class="note">Pick a topic on the map.</p>';return}
+ const P=path&&A.P.find(p=>p.id===path);const si=P?P.s.indexOf(sel):-1;
+ const order=[...anc(sel)].sort((x,y)=>lvl[x]-lvl[y]||byId[x].n.localeCompare(byId[y].n));
+ const kd=(kids[sel]||[]).slice().sort((x,y)=>lvl[x]-lvl[y]);
+ let h=`<div class="kind"><i style="background:${DOM[n.d].c}"></i>${esc(DOM[n.d].n)} · depth ${lvl[sel]}</div><h3>${esc(n.n)}</h3>`;
+ if(n.w)h+=`<p class="what">${esc(n.w)}</p>`;
+ if(n.r.length||kd.length)h+=`<div class="ego"><svg id="eg" role="img" aria-label="Builds on and leads to graph"></svg></div>`;
+ h+=`<div class="acts"><button class="btn${done.has(sel)?' on':''}" id="tg">${done.has(sel)?'Learned ✓':'Mark as learned'}</button><button class="btn" id="cp">Copy link</button></div>`;
+ if(P&&si>=0)h+=`<div class="pnav"><button class="btn" id="pv" ${si===0?'disabled':''}>Previous</button><span>Step ${si+1} of ${P.s.length} · ${esc(P.n)}</span><button class="btn" id="nx" ${si===P.s.length-1?'disabled':''}>Next</button></div>`;
+ else if(P)h+=`<div class="pnav"><span>Not on the ${esc(P.n)} path</span><button class="btn" id="nx">Go to step 1</button></div>`;
+ n.e.forEach(([l,t])=>h+=`<div class="row"><b>${esc(l)}</b><div class="m">\\[${t}\\]</div></div>`);
+ if(n.t)h+=`<div class="row"><b>In practice</b><p class="note">${esc(n.t)}</p></div>`;
+ if(n.k)h+=`<div class="row"><b>Tools & reading</b><p class="note">${esc(n.k)}</p></div>`;
+ const pp=PBY[sel]||[],bb=BBY[sel]||[];
+ if(pp.length)h+=`<div class="row"><b>Papers (${pp.length})</b><ul class="plist" style="margin-top:2px">${pp.slice(0,4).map(p=>`<li style="grid-template-columns:44px minmax(0,1fr);padding:8px 0"><span class="yr" style="font-size:15px">${p[0]}</span><div>${p[6]?'<span class="star">★</span>':''}<a href="${purl(p)}" target="_blank" rel="noopener">${esc(p[1])}</a><div class="meta" style="margin:0">${esc(p[2])} · ${esc(p[3])}</div></div></li>`).join('')}</ul>${pp.length>4?`<button class="btn" data-lib="${sel}" style="margin-top:6px">All ${pp.length} papers in the library</button>`:''}</div>`;
+ if(bb.length)h+=`<div class="row"><b>Books</b><ul class="plist" style="margin-top:2px">${bb.map(b=>`<li style="grid-template-columns:minmax(0,1fr);padding:8px 0"><div>${b[5]?`<a href="${b[5]}" target="_blank" rel="noopener">${esc(b[0])}</a> <span class="lvl" style="margin-left:2px">free online</span>`:`<span style="font-weight:600">${esc(b[0])}</span>`}<div class="meta" style="margin:0">${esc(b[1])} · ${esc(b[2])}</div></div></li>`).join('')}</ul></div>`;
+ h+=`<div class="row"><b>Builds on</b>${chipList(n.r,'pre')}</div><div class="row"><b>Leads to</b>${chipList(kd,'post')}</div>`;
+ if(order.length>n.r.length)h+=`<div class="row"><details><summary>Full prerequisite chain: ${order.length} topics, in learning order</summary>${chipList(order)}</details></div>`;
+ panel.innerHTML=h;ego(n,kd);typeset(panel);
+ const tg=document.getElementById('tg');tg.onclick=()=>{done.has(sel)?done.delete(sel):done.add(sel);save();paint();show()};
+ const cp=document.getElementById('cp');cp.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);cp.textContent='Copied'}catch(e){cp.textContent='Copy from the address bar'}setTimeout(()=>cp.textContent='Copy link',1600)};
+ const pv=document.getElementById('pv'),nx=document.getElementById('nx');
+ if(pv)pv.onclick=()=>pick(P.s[si-1],false);if(nx)nx.onclick=()=>pick(P.s[si>=0?si+1:0],false)}
+
+
+function ego(n,kd){const sv=document.getElementById('eg');if(!sv)return;const W=sv.clientWidth||400,gap=26,cw=(W-2*gap)/3,rh=30,bh=24,max=7;
+ const Lf=n.r.slice(0,max),Rt=kd.slice(0,max),lm=n.r.length-Lf.length,rm=kd.length-Rt.length;
+ const rowsN=Math.max(Lf.length+(lm?1:0),Rt.length+(rm?1:0),1);const H=22+rowsN*rh;sv.setAttribute('viewBox',`0 0 ${W} ${H}`);sv.style.height=H+'px';
+ const ys=k=>{const tot=k*rh;const y0=22+(rowsN*rh-tot)/2;return i=>y0+i*rh+(rh-bh)/2};
+ const box=(id,x,y,stroke,fill,txt)=>`<g ${id?`data-go="${id}"`:''}><rect x="${x}" y="${y}" width="${cw}" height="${bh}" rx="12" fill="${fill}" stroke="${stroke}" stroke-width="1.5"/><text x="${x+10}" y="${y+16}" ${txt?`style="fill:${txt}"`:''} data-w="${cw-16}">${esc(id?byId[id].n:'')}</text></g>`;
+ const cy=22+(rowsN*rh-bh)/2,cx=cw+gap;let s=`<text class="hd" x="0" y="13">Builds on</text><text class="hd" x="${W-cw}" y="13">Leads to</text>`;
+ const yl=ys(Lf.length+(lm?1:0)),yr=ys(Rt.length+(rm?1:0));
+ Lf.forEach((id,i)=>{const y=yl(i);s+=`<path d="M${cw} ${y+bh/2}C${cw+gap/2} ${y+bh/2},${cx-gap/2} ${cy+bh/2},${cx} ${cy+bh/2}" stroke="#d97706" stroke-width="1.4" fill="none"/>`});
+ Rt.forEach((id,i)=>{const y=yr(i);s+=`<path d="M${cx+cw} ${cy+bh/2}C${cx+cw+gap/2} ${cy+bh/2},${W-cw-gap/2} ${y+bh/2},${W-cw} ${y+bh/2}" stroke="#0284c7" stroke-width="1.4" fill="none"/>`});
+ Lf.forEach((id,i)=>s+=box(id,0,yl(i),'#d97706','#ffffff'));Rt.forEach((id,i)=>s+=box(id,W-cw,yr(i),'#0284c7','#ffffff'));
+ if(lm)s+=`<text class="hd" x="10" y="${yl(Lf.length)+16}">+${lm} more listed below</text>`;if(rm)s+=`<text class="hd" x="${W-cw+10}" y="${yr(Rt.length)+16}">+${rm} more listed below</text>`;
+ s+=box(null,cx,cy,'#111111','#111111','#ffffff');sv.innerHTML=s;sv.querySelector(`g:not([data-go]) text`).textContent=n.n;
+ sv.querySelectorAll('text[data-w]').forEach(t=>{const mw=+t.dataset.w;let x=t.textContent;while(t.getComputedTextLength()>mw&&x.length>3){x=x.slice(0,-2);t.textContent=x+'…'}})}
+function pick(id,scroll){if(!byId[id])return;sel=id;if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);paint();show();
+ if(scroll&&innerWidth<=900)panel.scrollIntoView({behavior:'smooth',block:'start'})}
+rows.addEventListener('click',e=>{const c=e.target.closest('.c');if(c)pick(c.dataset.id,true)});
+panel.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)pick(b.dataset.go,false)});
+document.getElementById('paths').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;path=b.dataset.p||null;try{localStorage.setItem('ai-atlas-path',path||'')}catch(x){}
+ if(path){const P=A.P.find(p=>p.id===path);if(!P.s.includes(sel))sel=P.s.find(s=>!done.has(s))||P.s[0]}pick(sel,false)});
+addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(byId[id]&&id!==sel)pick(id,false)});
+
+/* search */
+const q=document.getElementById('q'),sr=document.getElementById('sr');let hi=0,res=[];
+function search(){const t=q.value.trim().toLowerCase();hits=new Set();res=[];
+ if(t){res=A.N.map(n=>{const nm=n.n.toLowerCase();const sc=nm===t?0:nm.startsWith(t)?1:nm.includes(t)?2:(n.k+' '+n.w+' '+n.id).toLowerCase().includes(t)?3:9;return[sc,n]}).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1].n.length-b[1].n.length).map(x=>x[1]);res.forEach(n=>hits.add(n.id))}
+ hi=0;sr.innerHTML=res.slice(0,8).map((n,i)=>`<button role="option" data-go="${n.id}" class="${i===0?'hi':''}"><span class="d" style="width:8px;height:8px;border-radius:50%;background:${DOM[n.d].c}"></span>${esc(n.n)}<small>${esc(DOM[n.d].n)}</small></button>`).join('')||(t?'<p class="note" style="margin:8px">No topic matches. Try a shorter word.</p>':'');
+ sr.classList.toggle('open',!!t);paint()}
+q.addEventListener('input',search);
+q.addEventListener('keydown',e=>{const bs=sr.querySelectorAll('button');if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!bs.length)return;hi=(hi+(e.key==='ArrowDown'?1:bs.length-1))%bs.length;bs.forEach((b,i)=>b.classList.toggle('hi',i===hi))}
+ else if(e.key==='Enter'&&bs[hi]){pick(bs[hi].dataset.go,true);sr.classList.remove('open')}else if(e.key==='Escape'){q.value='';search()}});
+sr.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){pick(b.dataset.go,true);sr.classList.remove('open')}});
+document.addEventListener('click',e=>{if(!e.target.closest('.sbox'))sr.classList.remove('open')});
+
+const mro=new ResizeObserver(()=>edges());mro.observe(map);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(edges);
+
+/* ---------- library ---------- */
+const purl=p=>p[4]?'https://arxiv.org/abs/'+p[4]:'https://scholar.google.com/scholar?q='+encodeURIComponent(p[1]+' '+p[2].split(/[ ,&]/)[0]);
+const PBY={},BBY={};A.PAPERS.forEach(p=>p[5].forEach(t=>(PBY[t]=PBY[t]||[]).push(p)));A.BOOKS.forEach(b=>b[4].forEach(t=>(BBY[t]=BBY[t]||[]).push(b)));
+Object.values(PBY).forEach(a=>a.sort((x,y)=>y[6]-x[6]||x[0]-y[0]));
+const LS={t:'p',q:'',d:'',s:'new',m:false,topic:null};
+const ld=document.getElementById('ld');ld.innerHTML='<option value="">All domains</option>'+A.D.map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join('');
+const mini=ids=>`<div class="mini">${ids.map(i=>`<button data-go="${i}"><i style="background:${DOM[byId[i].d].c}"></i>${esc(byId[i].n)}</button>`).join('')}</div>`;
+function lib(){
+ const q=LS.q.toLowerCase();const tn=ids=>ids.map(i=>byId[i].n).join(' ').toLowerCase();
+ document.getElementById('lt').innerHTML=LS.topic?`<p class="ltopic">Showing items for ${esc(byId[LS.topic].n)} <button class="btn" id="lclr" style="min-height:32px;padding:2px 10px">Show all</button></p>`:'';
+ let out='',cnt=0,tot=0;
+ if(LS.t==='p'){let L=A.PAPERS.filter(p=>(!LS.m||p[6])&&(!LS.topic||p[5].includes(LS.topic))&&(!LS.d||p[5].some(i=>byId[i].d===LS.d))&&(!q||(p[1]+' '+p[2]+' '+p[3]+' '+p[0]+' '+tn(p[5])).toLowerCase().includes(q)));
+  L.sort((a,b)=>LS.s==='new'?b[0]-a[0]:a[0]-b[0]);cnt=L.length;tot=A.PAPERS.length;
+  out=L.length?`<ol class="plist">${L.map(p=>`<li><span class="yr">${p[0]}</span><div>${p[6]?'<span class="star" title="Must-read">★</span>':''}<a href="${purl(p)}" target="_blank" rel="noopener">${esc(p[1])}</a><div class="meta">${esc(p[2])} · ${esc(p[3])}${p[4]&&p[3]!=='arXiv'?' · arXiv '+esc(p[4]):p[4]?' '+esc(p[4]):''}</div>${mini(p[5])}</div></li>`).join('')}</ol>`:'<p class="note">No papers match. Clear the search or pick another domain.</p>'}
+ else{let L=A.BOOKS.filter(b=>(!LS.topic||b[4].includes(LS.topic))&&(!LS.d||b[4].some(i=>byId[i].d===LS.d))&&(!q||(b[0]+' '+b[1]+' '+b[3]+' '+b[6]+' '+tn(b[4])).toLowerCase().includes(q)));cnt=L.length;tot=A.BOOKS.length;
+  out=L.length?`<div class="bgrid">${L.map(b=>`<div class="bk"><h3>${esc(b[0])}</h3><div class="meta">${esc(b[1])} · ${esc(b[2])}<span class="lvl">${esc(b[3])}</span></div><p class="note">${esc(b[6])}</p>${b[5]?`<a class="free" href="${b[5]}" target="_blank" rel="noopener">Read free online</a>`:''}${mini(b[4])}</div>`).join('')}</div>`:'<p class="note">No books match. Clear the search or pick another domain.</p>'}
+ document.getElementById('lout').innerHTML=out;document.getElementById('lc').textContent=`${cnt} of ${tot} ${LS.t==='p'?'papers':'books'}`;
+ document.getElementById('lm').style.display=LS.t==='p'?'':'none';document.getElementById('ls').style.display=LS.t==='p'?'':'none';
+ const c=document.getElementById('lclr');if(c)c.onclick=()=>{LS.topic=null;lib()}}
+document.getElementById('ltab').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;LS.t=b.dataset.t;document.querySelectorAll('#ltab button').forEach(x=>x.setAttribute('aria-pressed',x===b));lib()});
+document.getElementById('lq').addEventListener('input',e=>{LS.q=e.target.value.trim();lib()});
+ld.addEventListener('change',()=>{LS.d=ld.value;lib()});
+document.getElementById('ls').addEventListener('change',e=>{LS.s=e.target.value;lib()});
+document.getElementById('lm').addEventListener('click',e=>{LS.m=!LS.m;e.target.setAttribute('aria-pressed',LS.m);e.target.classList.toggle('on',LS.m);lib()});
+const toAtlas=id=>{pick(id,false);document.querySelector(innerWidth<=900?'#panel':'.main').scrollIntoView({behavior:'smooth',block:'start'})};
+document.getElementById('lout').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)});
+document.getElementById('ot').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)});
+panel.addEventListener('click',e=>{const b=e.target.closest('[data-lib]');if(b){LS.topic=b.dataset.lib;LS.t='p';LS.q='';LS.d='';LS.m=false;document.getElementById('lq').value='';ld.value='';document.getElementById('lm').setAttribute('aria-pressed',false);document.querySelectorAll('#ltab button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t==='p'));lib();document.getElementById('library').scrollIntoView({behavior:'smooth'})}});
+lib();
+
+/* ---------- optimiser race ---------- */
+const fR=(x,y)=>(1-x)**2+5*(y-x*x)**2;
+const gR=(x,y)=>[-2*(1-x)-20*x*(y-x*x),10*(y-x*x)];
+const RUN=[{k:'gd',n:'Gradient descent',c:'#0891b2',lr:.02,on:1},{k:'sgd',n:'SGD (noisy gradient)',c:'#9ca3af',lr:.02},{k:'mom',n:'Momentum',c:'#65a30d',lr:.004,on:1},{k:'nag',n:'Nesterov',c:'#16a34a',lr:.004},{k:'adagrad',n:'AdaGrad',c:'#9333ea',lr:.3},{k:'rms',n:'RMSProp',c:'#ea580c',lr:.02,on:1},{k:'adam',n:'Adam',c:'#dc2626',lr:.08,on:1},{k:'amsgrad',n:'AMSGrad',c:'#db2777',lr:.08},{k:'nadam',n:'Nadam',c:'#ca8a04',lr:.08},{k:'adamax',n:'Adamax',c:'#2563eb',lr:.08},{k:'lion',n:'Lion',c:'#111111',lr:.02}];
+function runPath(k,lr,n){let sd=7;const rnd=()=>{sd=sd*16807%2147483647;return sd/2147483647};const gs=()=>Math.sqrt(-2*Math.log(rnd()||1e-9))*Math.cos(2*Math.PI*rnd());
+ const p=[-1.5,2.5],m=[0,0],v=[0,0],u=[0,0],vm=[0,0],G2=[0,0];const P=[[p[0],p[1]]];let hit=0;
+ for(let t=1;t<=n;t++){
+  if(k==='nag'){const G=gR(p[0]-lr*.9*m[0],p[1]-lr*.9*m[1]);for(let i=0;i<2;i++){m[i]=.9*m[i]+G[i];p[i]-=lr*m[i]}}
+  else{const G=gR(p[0],p[1]);for(let i=0;i<2;i++){let g=G[i],d=0;
+   if(k==='gd')d=lr*g;
+   else if(k==='sgd'){g+=2*gs();d=lr*g}
+   else if(k==='mom'){m[i]=.9*m[i]+g;d=lr*m[i]}
+   else if(k==='adagrad'){G2[i]+=g*g;d=lr*g/(Math.sqrt(G2[i])+1e-8)}
+   else if(k==='rms'){v[i]=.9*v[i]+.1*g*g;d=lr*g/(Math.sqrt(v[i])+1e-8)}
+   else if(k==='lion'){const c=.9*m[i]+.1*g;d=lr*Math.sign(c);m[i]=.99*m[i]+.01*g}
+   else{m[i]=.9*m[i]+.1*g;v[i]=.999*v[i]+.001*g*g;const b1=1-.9**t,b2=1-.999**t,mh=m[i]/b1,vh=v[i]/b2;
+    if(k==='adam')d=lr*mh/(Math.sqrt(vh)+1e-8);
+    else if(k==='amsgrad'){vm[i]=Math.max(vm[i],v[i]);d=lr*mh/(Math.sqrt(vm[i]/b2)+1e-8)}
+    else if(k==='nadam')d=lr/(Math.sqrt(vh)+1e-8)*(.9*mh+.1*g/b1);
+    else if(k==='adamax'){u[i]=Math.max(.999*u[i],Math.abs(g));d=lr/b1*m[i]/(u[i]+1e-12)}}
+   p[i]-=d}}
+  if(!isFinite(p[0])||!isFinite(p[1])||Math.abs(p[0])>50||Math.abs(p[1])>50){P.div=true;break}
+  P.push([p[0],p[1]]);if(!hit&&fR(p[0],p[1])<1e-3)hit=t}
+ P.hit=hit;return P}
+const rc=document.getElementById('rc'),rs=document.getElementById('rs'),rfig=document.getElementById('rfig');
+const X0=-2,X1=2,Y0=-1,Y1=3;
+function heat(){const W=rfig.clientWidth,H=rfig.clientHeight;rc.width=W;rc.height=H;const c=rc.getContext('2d');const im=c.createImageData(W,H);
+ const stops=[[191,219,254],[224,236,255],[243,247,255],[252,252,253],[255,255,255]];
+ for(let j=0;j<H;j++)for(let i=0;i<W;i++){const x=X0+(X1-X0)*i/W,y=Y1-(Y1-Y0)*j/H;let t=Math.log10(fR(x,y)+1e-3)/3.2+.3;
+  const band=(Math.floor(t*14)%2)?0.975:1;t=Math.max(0,Math.min(.999,t))*(stops.length-1);const a=Math.floor(t),u=t-a,s0=stops[a],s1=stops[a+1];const o=4*(j*W+i);
+  for(let q=0;q<3;q++)im.data[o+q]=(s0[q]+(s1[q]-s0[q])*u)*band;im.data[o+3]=255}
+ c.putImageData(im,0,0)}
+const rleg=document.getElementById('rleg');
+rleg.innerHTML=RUN.map((r,i)=>`<button data-i="${i}" aria-pressed="${!!r.on}"><i style="background:${r.c}"></i>${r.n}</button>`).join('');
+rleg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=RUN[+b.dataset.i];r.on=!r.on;b.setAttribute('aria-pressed',!!r.on);race()});
+document.getElementById('rnote').textContent='Base learning rates: '+RUN.map(r=>r.n.replace(' (noisy gradient)','')+' '+r.lr).join(', ')+'. Momentum β = 0.9, RMSProp ρ = 0.9, Adam family β₁ = 0.9, β₂ = 0.999, Lion β₁ = 0.9, β₂ = 0.99. Plain GD starts bouncing off the valley walls once the multiplier passes about 1.5.';
+function race(){const W=rfig.clientWidth,H=rfig.clientHeight;const n=+document.getElementById('steps').value,mul=+document.getElementById('lrm').value;
+ document.getElementById('so').textContent=n;document.getElementById('lo').textContent=mul.toFixed(1)+'×';
+ const px=x=>(x-X0)/(X1-X0)*W,py=y=>(Y1-y)/(Y1-Y0)*H;
+ let s=`<circle cx="${px(1)}" cy="${py(1)}" r="7" fill="none" stroke="#111" stroke-width="2"/><text x="${px(1)+10}" y="${py(1)+5}" fill="#111" style="font:600 14px Inter,sans-serif;paint-order:stroke;stroke:#fff;stroke-width:4px">min (1, 1)</text><circle cx="${px(-1.5)}" cy="${py(2.5)}" r="6" fill="#111"/>`;
+ let res='<div><span>Optimiser</span><span>final f · first step with f below 0.001</span></div>';
+ RUN.filter(r=>r.on).forEach(r=>{const P=runPath(r.k,r.lr*mul,n);const last=P[P.length-1];
+  s+=`<polyline points="${P.map(([x,y])=>px(Math.max(-3,Math.min(3,x))).toFixed(1)+','+py(Math.max(-2,Math.min(4,y))).toFixed(1)).join(' ')}" fill="none" stroke="${r.c}" stroke-width="2.2" stroke-linejoin="round" stroke-opacity=".95"/><circle cx="${px(Math.max(-3,Math.min(3,last[0])))}" cy="${py(Math.max(-2,Math.min(4,last[1])))}" r="5" fill="${r.c}" stroke="#fff" stroke-width="2"/>`;
+  res+=`<div><span style="color:${r.c}">${r.n}</span><span>${P.div?'diverged':fR(last[0],last[1]).toExponential(1)+' · '+(P.hit?'step '+P.hit:'not yet')}</span></div>`});
+ rs.setAttribute('viewBox',`0 0 ${W} ${H}`);rs.innerHTML=s;document.getElementById('res').innerHTML=res}
+const rro=new ResizeObserver(()=>{heat();race()});rro.observe(rfig);
+document.getElementById('steps').addEventListener('input',race);document.getElementById('lrm').addEventListener('input',race);
+
+/* ---------- optimiser cheat sheet ---------- */
+const OT=[['o-gd','none','η','Small, full-batch, smooth problems'],['o-sgd','none','η, batch size','Huge datasets; the baseline'],['o-mom','1× velocity','η, β ≈ 0.9','CNNs with a step or cosine schedule'],['o-nag','1× velocity','η, β ≈ 0.9','Like momentum, slightly faster on smooth problems'],['o-adagrad','1× sum of g²','η, ε','Sparse features, convex online learning'],['o-adadelta','2×','ρ ≈ 0.95, ε','You cannot tune a learning rate (mostly historical)'],['o-rms','1×','η, ρ ≈ 0.9, ε','RNNs and DQN-style RL'],['o-adam','2× (m, v)','η ≈ 1e-3, β₁ 0.9, β₂ 0.999, ε','Default for most deep nets'],['o-adamw','2× (m, v)','η, β₁, β₂, λ ≈ 0.01–0.1','Transformers and LLMs'],['o-adamax','2× (m, u)','as Adam','Embeddings and sparse updates'],['o-nadam','2×','as Adam','Drop-in Adam alternative'],['o-amsgrad','3× (m, v, max v)','as Adam','Adam oscillates late in training'],['o-radam','2×','as Adam','You want to skip manual warmup'],['o-lion','1× (m)','η 3–10× below AdamW, larger λ, β₁ 0.9, β₂ 0.99','Memory-tight large models'],['o-lars','1×','η, trust coefficient, λ','Very large-batch CNN training'],['o-lamb','2×','as AdamW plus trust ratio','Very large-batch transformer training'],['o-adafactor','rows + columns per matrix','β₂ schedule, update clipping','Huge transformers with tight memory'],['o-shampoo','L and R matrices per layer','η, ε, root interval','Large-scale training with spare compute'],['o-muon','1× (M)','η, β ≈ 0.95, 5 Newton–Schulz steps','Hidden 2-D weights of transformers; AdamW for the rest'],['o-newton','d × d Hessian','damping','Small convex problems (IRLS)'],['o-lbfgs','2m vectors','m ≈ 10, line search','Full-batch smooth problems'],['o-cg','1–2 vectors','line search','Quadratics, Hessian-free inner loops'],['o-natgrad','Fisher blocks per layer','damping, refresh interval','Second-order research, RL trust regions'],['o-sam','1× perturbation','ρ ≈ 0.05, base optimiser','Better generalisation for 2× compute'],['o-svrg','snapshot + full gradient','η, snapshot interval','Strongly convex finite sums'],['o-prox','none','η, λ','L1 and other non-smooth penalties'],['o-ema','1× averaged weights','β ≈ 0.999','Diffusion models, teachers, final evaluation'],['o-lookahead','1× slow weights','k ≈ 5, α ≈ 0.5','Stabilising any inner optimiser']];
+document.querySelector('#ot tbody').innerHTML=OT.map(r=>`<tr><td><button data-go="${r[0]}">${esc(byId[r[0]].n)}</button></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('');
+
+/* ---------- activations ---------- */
+const sg=z=>1/(1+Math.exp(-z));const erf=x=>{const t=1/(1+.3275911*Math.abs(x));const y=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-x*x);return x>=0?y:-y};
+const Phi=x=>.5*(1+erf(x/Math.SQRT2)),phi=x=>Math.exp(-x*x/2)/Math.sqrt(2*Math.PI);
+const ACT=[
+['Sigmoid',sg,z=>sg(z)*(1-sg(z)),R`\sigma(z)=\tfrac1{1+e^{-z}},\ \ \sigma'=\sigma(1-\sigma)\le\tfrac14`],
+['Tanh',Math.tanh,z=>1-Math.tanh(z)**2,R`\tanh z,\ \ \tanh'=1-\tanh^2 z\le1`],
+['ReLU',z=>Math.max(0,z),z=>z>0?1:0,R`\max(0,z),\ \ \mathbb 1[z>0]`],
+['Leaky ReLU',z=>z>0?z:.1*z,z=>z>0?1:.1,R`\max(\alpha z,z),\ \ 1\text{ or }\alpha`],
+['ELU',z=>z>0?z:Math.exp(z)-1,z=>z>0?1:Math.exp(z),R`z\text{ or }\alpha(e^z-1),\ \ 1\text{ or }\alpha e^z`],
+['GELU',z=>z*Phi(z),z=>Phi(z)+z*phi(z),R`z\,\Phi(z),\ \ \Phi(z)+z\,\phi(z)`],
+['Swish / SiLU',z=>z*sg(z),z=>sg(z)+z*sg(z)*(1-sg(z)),R`z\,\sigma(z),\ \ \sigma(z)\big(1+z(1-\sigma(z))\big)`],
+['Softplus',z=>Math.log1p(Math.exp(z)),sg,R`\log(1+e^z),\ \ \sigma(z)`]];
+const pl=(fn)=>{const pts=[];for(let i=0;i<=80;i++){const z=-4+8*i/80;const v=Math.max(-1.5,Math.min(3,fn(z)));pts.push(`${(i/80*200).toFixed(1)},${(110-(v+1.5)/4.5*110).toFixed(1)}`)}return pts.join(' ')};
+document.getElementById('acts').innerHTML=ACT.map(([n,f,d,t])=>`<div class="card"><h3>${n}</h3><svg viewBox="0 0 200 110" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="200" y1="${110-1.5/4.5*110}" y2="${110-1.5/4.5*110}" stroke="#e6e6e6"/><line x1="100" x2="100" y1="0" y2="110" stroke="#e6e6e6"/><polyline points="${pl(f)}" fill="none" stroke="#111" stroke-width="2" vector-effect="non-scaling-stroke"/><polyline points="${pl(d)}" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/></svg><div class="f">\\(${t}\\)</div></div>`).join('');
+
+/* ---------- backprop ---------- */
+const BP=[
+['1 · Forward',R`z^{l}=W^{l}a^{l-1}+b^{l}\\ a^{l}=\varphi(z^{l}),\ a^0=x`,'Cache every z and a. Backprop needs them.'],
+['2 · Output error',R`\delta^{L}=\frac{\partial L}{\partial z^{L}}=\nabla_{a}L\odot\varphi'(z^{L})`,'Softmax + CE or sigmoid + BCE: δᴸ = p − y. Linear + MSE: δᴸ = ŷ − y.'],
+['3 · Propagate back',R`\delta^{l}=\big((W^{l+1})^\top\delta^{l+1}\big)\odot\varphi'(z^{l})`,'Repeated product of Wᵀ and φ′. Small factors vanish, large ones explode.'],
+['4 · Parameter gradients',R`\frac{\partial L}{\partial W^{l}}=\delta^{l}(a^{l-1})^\top\\ \frac{\partial L}{\partial b^{l}}=\delta^{l}`,'Over a batch, average: (1/m) Δᴸ Aᵀ. Shapes must match W.'],
+['5 · Step',R`W^{l}\leftarrow W^{l}-\eta\frac{\partial J}{\partial W^{l}}`,'Swap in any optimiser from the graph: momentum, Adam, AdamW.'],
+['Tiny worked example',R`x=2,\ w=0.5,\ y=1\\ p=\sigma(1)=0.731\\ \tfrac{\partial L}{\partial w}=(p-y)x=-0.538\\ w\leftarrow0.5+0.1(0.538)=0.554`,'One logistic neuron with BCE and η = 0.1.']];
+document.getElementById('bp').innerHTML=BP.map(([t,m,n])=>`<div class="card"><h3>${t}</h3><div class="f">\\[\\begin{gathered}${m}\\end{gathered}\\]</div><p class="note">${n}</p></div>`).join('');
+
+const h0=location.hash.slice(1);pick(byId[h0]?h0:(path?(A.P.find(p=>p.id===path).s.find(s=>!done.has(s))||'rag'):'rag'),false);
+}
+</script>
+</body>
+</html>
