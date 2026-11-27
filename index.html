@@ -121,6 +121,18 @@ input[type=range]{width:100%;accent-color:var(--y);height:30px}
 .legend2 span{display:inline-flex;align-items:center;gap:6px}
 .legend2 i{width:18px;height:3px;display:inline-block;border-radius:2px}
 footer{color:var(--mute);font-size:14px}
+.yt{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.yt a{display:inline-flex;align-items:center;gap:6px;font:500 13.5px "Inter",sans-serif;color:var(--ink);text-decoration:none;background:var(--bg3);border-radius:16px;padding:6px 11px;min-height:34px}
+.yt a:hover{background:#e9e9ec}
+.yt svg{width:14px;height:10px;flex:none}
+.rlist{list-style:none;margin:4px 0 0;padding:0}
+.rlist li{padding:5px 0;font-size:14.5px}
+.rlist a{color:var(--ink);font-weight:500;text-underline-offset:3px;text-decoration-color:#c9c9c9}
+.tg{display:inline-block;font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:0 7px;margin-left:6px;white-space:nowrap}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.rc{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;background:#fff}
+.rc a.t{font-weight:600;color:var(--ink);text-underline-offset:3px;text-decoration-color:#c9c9c9}
+.rc .note{margin-bottom:6px}
 .lbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 8px}
 .lbar input,.lbar select{font:16px "Inter",sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:22px;min-height:40px;padding:6px 14px}
 .lbar input{flex:1 1 220px;max-width:320px}
@@ -169,13 +181,14 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <script src="data-apps.js"></script>
 <script src="data-more.js"></script>
 <script src="data-lib.js"></script>
+<script src="data-learn.js"></script>
 </head>
 <body>
 <section class="band"><div class="wrap">
 <div class="top">
 <div>
 <h1>The AI atlas: every topic, wired to what you learn first</h1>
-<p class="lede">From linear algebra and classical AI to every major optimiser, RAG, agents, alignment and research methods, with the landmark papers and books for each. Pick a topic to see its equations and gradients, the topics it builds on (amber) and what it unlocks (blue). Choose a path to study in order and tick topics off as you go.</p>
+<p class="lede">From linear algebra and classical AI to every major optimiser, RAG, agents, alignment and research methods, with the landmark papers, books, YouTube lectures and practice sites for each. Pick a topic to see its equations and gradients, the topics it builds on (amber) and what it unlocks (blue). Choose a path to study in order and tick topics off as you go.</p>
 </div>
 <div class="stats" id="stats"></div>
 </div>
@@ -206,13 +219,25 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div id="lout"></div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band" id="learn"><div class="wrap">
+<h2>Learn and practise</h2>
+<p class="lede">Courses with free lectures, practice sites such as Deep-ML, minimal code to read, and the best explainers. Every topic panel above also lists the matching ones and YouTube searches on the best channels for that topic.</p>
+<div class="lbar">
+<div class="seg" id="rtab" role="group" aria-label="Resource type"><button data-t="" aria-pressed="true">All</button><button data-t="Practice" aria-pressed="false">Practice</button><button data-t="Course" aria-pressed="false">Courses</button><button data-t="Code" aria-pressed="false">Code</button><button data-t="Reading" aria-pressed="false">Reading</button></div>
+<input id="rq" type="search" placeholder="Search, e.g. Deep-ML, transformer" aria-label="Search resources">
+<select id="rd" aria-label="Filter by domain"></select>
+<span class="lcount" id="rcnt"></span>
+</div>
+<div id="rout"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
 <h2>Optimiser cheat sheet</h2>
 <p class="lede">Extra memory is per parameter, on top of the weights and gradients. Click a name for its update rule.</p>
 <div class="scroll"><table class="stack otab" id="ot"><thead><tr><th>Optimiser</th><th>Extra memory</th><th>Key hyperparameters</th><th>Reach for it when</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
-<section class="band alt" id="race-sec"><div class="wrap">
+<section class="band" id="race-sec"><div class="wrap">
 <h2>Gradient-descent variants, raced on one valley</h2>
 <p class="lede">Each path follows the gradient of \(f(x,y)=(1-x)^2+5(y-x^2)^2\), a softened Rosenbrock valley with its minimum at (1, 1), starting at (−1.5, 2.5). Switch optimisers on and off and move the sliders to see what momentum, adaptive scaling and sign updates change.</p>
 <div class="race">
@@ -227,14 +252,14 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 </div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band alt"><div class="wrap">
 <h2>Activations and their derivatives</h2>
 <p class="lede">Backprop multiplies by \(\varphi'(z)\) at every layer, so the dashed curve decides whether gradients survive depth. Softmax is vector-valued; its derivative is the Jacobian \(\partial s_i/\partial z_j=s_i(\delta_{ij}-s_j)\).</p>
 <div class="legend2"><span><i style="background:#111"></i>φ(z)</span><span><i style="background:#2563eb"></i>φ′(z)</span></div>
 <div class="grid4" id="acts"></div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band"><div class="wrap">
 <h2>Backprop, end to end</h2>
 <div class="grid4" id="bp"></div>
 </div></section>
@@ -306,6 +331,7 @@ function show(){
  n.e.forEach(([l,t])=>h+=`<div class="row"><b>${esc(l)}</b><div class="m">\\[${t}\\]</div></div>`);
  if(n.t)h+=`<div class="row"><b>In practice</b><p class="note">${esc(n.t)}</p></div>`;
  if(n.k)h+=`<div class="row"><b>Tools & reading</b><p class="note">${esc(n.k)}</p></div>`;
+ h+=watchRow(n)+learnRows(n);
  const pp=PBY[sel]||[],bb=BBY[sel]||[];
  if(pp.length)h+=`<div class="row"><b>Papers (${pp.length})</b><ul class="plist" style="margin-top:2px">${pp.slice(0,4).map(p=>`<li style="grid-template-columns:44px minmax(0,1fr);padding:8px 0"><span class="yr" style="font-size:15px">${p[0]}</span><div>${p[6]?'<span class="star">★</span>':''}<a href="${purl(p)}" target="_blank" rel="noopener">${esc(p[1])}</a><div class="meta" style="margin:0">${esc(p[2])} · ${esc(p[3])}</div></div></li>`).join('')}</ul>${pp.length>4?`<button class="btn" data-lib="${sel}" style="margin-top:6px">All ${pp.length} papers in the library</button>`:''}</div>`;
  if(bb.length)h+=`<div class="row"><b>Books</b><ul class="plist" style="margin-top:2px">${bb.map(b=>`<li style="grid-template-columns:minmax(0,1fr);padding:8px 0"><div>${b[5]?`<a href="${b[5]}" target="_blank" rel="noopener">${esc(b[0])}</a> <span class="lvl" style="margin-left:2px">free online</span>`:`<span style="font-weight:600">${esc(b[0])}</span>`}<div class="meta" style="margin:0">${esc(b[1])} · ${esc(b[2])}</div></div></li>`).join('')}</ul></div>`;
@@ -383,6 +409,27 @@ document.getElementById('lout').addEventListener('click',e=>{const b=e.target.cl
 document.getElementById('ot').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)});
 panel.addEventListener('click',e=>{const b=e.target.closest('[data-lib]');if(b){LS.topic=b.dataset.lib;LS.t='p';LS.q='';LS.d='';LS.m=false;document.getElementById('lq').value='';ld.value='';document.getElementById('lm').setAttribute('aria-pressed',false);document.querySelectorAll('#ltab button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t==='p'));lib();document.getElementById('library').scrollIntoView({behavior:'smooth'})}});
 lib();
+
+/* ---------- YouTube & learning resources ---------- */
+const YTI='<svg viewBox="0 0 14 10" aria-hidden="true"><rect width="14" height="10" rx="2.5" fill="#dc2626"/><path d="M5.5 2.8v4.4L9.3 5z" fill="#fff"/></svg>';
+const tq=n=>A.YQ[n.id]||n.n.replace(/\(.*?\)/g,'').replace(/[\/&]/g,' ').replace(/\s+/g,' ').trim();
+function watchRow(n){const chs=A.YTT[n.id]||A.YT[n.d]||[];if(!chs.length)return'';const q=tq(n);
+ return `<div class="row"><b>Watch on YouTube</b><div class="yt">${chs.map(c=>`<a href="https://www.youtube.com/results?search_query=${encodeURIComponent(A.CH[c]+' '+q)}" target="_blank" rel="noopener">${YTI}${esc(A.CHLABEL[c]||A.CH[c])}</a>`).join('')}<a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q+' explained')}" target="_blank" rel="noopener">${YTI}All channels</a></div><p class="note" style="font-size:13px;margin-top:6px">Each button searches that channel's videos on “${esc(q)}”.</p></div>`}
+function learnRows(n){const byT=A.RES.filter(r=>r[5].includes(n.id)),byD=A.RES.filter(r=>!r[5].includes(n.id)&&r[4].includes(n.d)&&r[2]!=='Reading');
+ const pr=[...byT.filter(r=>r[2]!=='Reading'),...byD].slice(0,6),rd=byT.filter(r=>r[2]==='Reading').slice(0,4);
+ const li=r=>`<li><a href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a><span class="tg">${r[2]}</span></li>`;
+ let h='';if(pr.length)h+=`<div class="row"><b>Courses, practice & code</b><ul class="rlist">${pr.map(li).join('')}</ul></div>`;
+ if(rd.length)h+=`<div class="row"><b>Read</b><ul class="rlist">${rd.map(li).join('')}</ul></div>`;return h}
+const RS={t:'',q:'',d:''};
+const rd=document.getElementById('rd');rd.innerHTML='<option value="">All domains</option>'+A.D.map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join('');
+function renderRes(){const q=RS.q.toLowerCase();const L=A.RES.filter(r=>(!RS.t||r[2]===RS.t)&&(!RS.d||r[4].includes(RS.d))&&(!q||(r[0]+' '+r[3]+' '+r[5].map(i=>byId[i].n).join(' ')).toLowerCase().includes(q)));
+ document.getElementById('rcnt').textContent=`${L.length} of ${A.RES.length}`;
+ document.getElementById('rout').innerHTML=L.length?`<div class="rgrid">${L.map(r=>`<div class="rc"><div><a class="t" href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a><span class="tg">${r[2]}</span></div><p class="note">${esc(r[3])}</p>${r[5].length?mini(r[5].slice(0,4)):''}</div>`).join('')}</div>`:'<p class="note">Nothing matches. Clear the search or pick another domain.</p>'}
+document.getElementById('rtab').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;RS.t=b.dataset.t;document.querySelectorAll('#rtab button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderRes()});
+document.getElementById('rq').addEventListener('input',e=>{RS.q=e.target.value.trim();renderRes()});
+rd.addEventListener('change',()=>{RS.d=rd.value;renderRes()});
+document.getElementById('rout').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)});
+renderRes();
 
 /* ---------- optimiser race ---------- */
 const fR=(x,y)=>(1-x)**2+5*(y-x*x)**2;

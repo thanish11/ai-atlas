@@ -11,6 +11,7 @@ An interactive map of 225 AI and machine-learning topics, each linked to the top
 - Learning paths: AI Engineer, AI Researcher, Classical ML (GATE DA), Optimisation deep dive
 - Progress tracking (stored in your browser only)
 - Library of 174 papers and 32 books, linked to topics
+- YouTube searches on the best channels for every topic, plus 56 courses, practice sites (Deep-ML, Kaggle, GPU Puzzles...), code repos and readings
 - Optimiser cheat sheet and an interactive race of 11 gradient-descent variants
 - Activation functions with derivatives, and a backprop walkthrough
 
@@ -26,5 +27,6 @@ Link to a topic directly with its id, e.g. `https://thanish11.github.io/ai-atlas
 | `data-apps.js` | RAG, agents, generative models, RL, MLOps, research, learning paths |
 | `data-more.js` | Extra optimisers, losses, classical ML and classical AI topics |
 | `data-lib.js` | Papers and books |
+| `data-learn.js` | YouTube channels per topic, courses, practice sites, code and reading |
 
 No build step. Open `index.html` locally or serve the folder with any static host.
