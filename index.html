@@ -221,7 +221,14 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 </div>
 </div></section>
 
-<section class="band alt" id="paths-sec"><div class="wrap">
+<section class="band alt" id="new"><div class="wrap">
+<h2>New this week</h2>
+<p class="lede" id="nlede">Fresh papers, refreshed every morning: trending papers voted up on Hugging Face, plus the newest arXiv papers for each domain.</p>
+<div class="lbar"><div class="seg" id="ntab" role="group" aria-label="Feed"></div><span class="lcount" id="nupd"></span></div>
+<div id="nout"><p class="note">Loading the feed…</p></div>
+</div></section>
+
+<section class="band" id="paths-sec"><div class="wrap">
 <h2>Learning paths, phase by phase</h2>
 <p class="lede">Each path is split into phases. Topics you mark as learned fill the bars. Projects at the bottom put each path into practice.</p>
 <div class="lbar"><div class="seg" id="ptab" role="group" aria-label="Choose a path"></div><button class="btn" id="pgo">Study this path on the map</button></div>
@@ -230,7 +237,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div id="ppro" class="pgrid" style="margin-top:10px"></div>
 </div></section>
 
-<section class="band" id="projects"><div class="wrap">
+<section class="band alt" id="projects"><div class="wrap">
 <h2>Projects</h2>
 <p class="lede">Graded projects across every domain. Each lists concrete steps and the topics it exercises; click a topic to study it.</p>
 <div class="lbar">
@@ -242,7 +249,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div id="jout" class="pgrid"></div>
 </div></section>
 
-<section class="band alt" id="library"><div class="wrap">
+<section class="band" id="library"><div class="wrap">
 <h2>Library: landmark papers and books</h2>
 <p class="lede">Each paper and book is linked to the atlas topics it covers. Starred papers are the must-reads. arXiv links open the abstract page; papers without an arXiv version link to a Google Scholar search.</p>
 <div class="lbar">
@@ -257,7 +264,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div id="lout"></div>
 </div></section>
 
-<section class="band" id="learn"><div class="wrap">
+<section class="band alt" id="learn"><div class="wrap">
 <h2>Learn and practise</h2>
 <p class="lede">Interactive courses (Designed to Scale, Algo Lab, Electronics 101, How It's Wired), practice sites such as Deep-ML and LeetCode, free courses, minimal code to read, and the best explainers. Every topic panel above also lists the matching ones and YouTube searches on the best channels for that topic.</p>
 <div class="lbar">
@@ -269,13 +276,13 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div id="rout"></div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band"><div class="wrap">
 <h2>Optimiser cheat sheet</h2>
 <p class="lede">Extra memory is per parameter, on top of the weights and gradients. Click a name for its update rule.</p>
 <div class="scroll"><table class="stack otab" id="ot"><thead><tr><th>Optimiser</th><th>Extra memory</th><th>Key hyperparameters</th><th>Reach for it when</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
-<section class="band" id="race-sec"><div class="wrap">
+<section class="band alt" id="race-sec"><div class="wrap">
 <h2>Gradient-descent variants, raced on one valley</h2>
 <p class="lede">Each path follows the gradient of \(f(x,y)=(1-x)^2+5(y-x^2)^2\), a softened Rosenbrock valley with its minimum at (1, 1), starting at (−1.5, 2.5). Switch optimisers on and off and move the sliders to see what momentum, adaptive scaling and sign updates change.</p>
 <div class="race">
@@ -290,14 +297,14 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 </div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band"><div class="wrap">
 <h2>Activations and their derivatives</h2>
 <p class="lede">Backprop multiplies by \(\varphi'(z)\) at every layer, so the dashed curve decides whether gradients survive depth. Softmax is vector-valued; its derivative is the Jacobian \(\partial s_i/\partial z_j=s_i(\delta_{ij}-s_j)\).</p>
 <div class="legend2"><span><i style="background:#111"></i>φ(z)</span><span><i style="background:#2563eb"></i>φ′(z)</span></div>
 <div class="grid4" id="acts"></div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band alt"><div class="wrap">
 <h2>Backprop, end to end</h2>
 <div class="grid4" id="bp"></div>
 </div></section>
@@ -450,6 +457,17 @@ document.getElementById('lout').addEventListener('click',e=>{const b=e.target.cl
 document.getElementById('ot').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)});
 panel.addEventListener('click',e=>{const b=e.target.closest('[data-lib]');if(b){LS.topic=b.dataset.lib;LS.t='p';LS.q='';LS.d='';LS.m=false;document.getElementById('lq').value='';ld.value='';document.getElementById('lm').setAttribute('aria-pressed',false);document.querySelectorAll('#ltab button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t==='p'));lib();document.getElementById('library').scrollIntoView({behavior:'smooth'})}});
 lib();
+
+/* ---------- daily feed ---------- */
+{const nout=document.getElementById('nout'),ntab=document.getElementById('ntab');let FEED=null,NT='trending';
+ const host=/github\.io$/.test(location.hostname);
+ function nrender(){if(!FEED)return;const tabs=[['trending','Trending']].concat(Object.entries(FEED.domains||{}).map(([k,v])=>[k,v.label]));
+  ntab.innerHTML=tabs.map(([k,n])=>`<button data-n="${esc(k)}" aria-pressed="${k===NT}">${esc(n)}</button>`).join('');
+  const items=NT==='trending'?(FEED.trending||[]):((FEED.domains[NT]||{}).items||[]);
+  document.getElementById('nupd').textContent=FEED.updated?'Updated '+FEED.updated:'';
+  nout.innerHTML=items.length?`<ol class="plist">${items.map(p=>`<li><span class="yr" style="font-size:14px">${esc((p.date||'').slice(5))}</span><div><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a><div class="meta">${esc(p.authors||'')}${p.upvotes?` · ${esc(p.upvotes)} upvotes`:''}${p.hf?` · <a href="${esc(p.hf)}" target="_blank" rel="noopener" style="font-weight:500">Hugging Face page</a>`:''}</div>${p.summary?`<p class="note" style="margin:0">${esc(p.summary)}${p.summary.length>=280?'…':''}</p>`:''}</div></li>`).join('')}</ol>`:'<p class="note">No items yet. The feed fills in after the first daily run.</p>'}
+ ntab.addEventListener('click',e=>{const b=e.target.closest('button');if(b){NT=b.dataset.n;nrender()}});
+ fetch('feed.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(f=>{FEED=f;nrender()}).catch(()=>{nout.innerHTML=`<p class="note">The live feed runs on the GitHub version of this site: <a href="https://thanish11.github.io/ai-atlas/#new" target="_blank" rel="noopener">thanish11.github.io/ai-atlas</a>.</p>`});}
 
 /* ---------- learning paths & projects ---------- */
 const pcard=p=>`<div class="pc" data-pname="${esc(p[0])}"><h3>${esc(p[0])}<span class="lv ${p[1]}">${p[1]}</span></h3><div class="meta" style="margin:0">${p[2].map(d=>`<span style="display:inline-flex;align-items:center;gap:5px;margin-right:10px"><i style="width:7px;height:7px;border-radius:50%;background:${DOM[d].c};display:inline-block"></i>${esc(DOM[d].n)}</span>`).join('')}</div><p class="note" style="margin:2px 0">${esc(p[3])}</p><ol>${p[4].map(x=>`<li>${esc(x)}</li>`).join('')}</ol>${mini(p[5])}</div>`;
