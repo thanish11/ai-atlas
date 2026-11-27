@@ -26,9 +26,9 @@ p{margin:.4em 0}
 button{font-family:inherit}
 .band{padding-block:clamp(24px,3.4vw,48px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
 .wrap{max-width:1360px;margin:0 auto}
-.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px;align-items:end}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:24px;align-items:end}
 .lede{color:var(--mute);max-width:66ch;margin-top:10px}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
 .stats div{border-left:1px solid var(--line);padding:4px 14px}
 .stats b{display:block;font:600 clamp(24px,2.6vw,30px)/1 "Inter",sans-serif;letter-spacing:-.02em}
 .stats span{font-size:13px;color:var(--mute)}
@@ -121,6 +121,21 @@ input[type=range]{width:100%;accent-color:var(--y);height:30px}
 .legend2 span{display:inline-flex;align-items:center;gap:6px}
 .legend2 i{width:18px;height:3px;display:inline-block;border-radius:2px}
 footer{color:var(--mute);font-size:14px}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.phase{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
+.phase h3{font-size:16px;margin:2px 0 8px}
+.phase .pn{font-size:13px;color:var(--mute)}
+.phase .bar2{height:4px;background:var(--bg3);border-radius:2px;margin:8px 0 10px;overflow:hidden}
+.phase .bar2 i{display:block;height:100%;background:var(--y)}
+.mini button.ok2{border-color:var(--y)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.pc{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.pc h3{font-size:17px;line-height:1.25}
+.pc ol{margin:2px 0 6px;padding-left:20px;font-size:14.5px;color:#333}
+.pc ol li{margin:2px 0}
+.pc.flash{outline:2px solid var(--y);outline-offset:2px}
+.lv{font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+.lv.Beginner{background:#ecfdf5;color:#047857}.lv.Intermediate{background:#eff6ff;color:#1d4ed8}.lv.Advanced{background:#fef2f2;color:#b91c1c}
 .yt{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
 .yt a{display:inline-flex;align-items:center;gap:6px;font:500 13.5px "Inter",sans-serif;color:var(--ink);text-decoration:none;background:var(--bg3);border-radius:16px;padding:6px 11px;min-height:34px}
 .yt a:hover{background:#e9e9ec}
@@ -146,7 +161,7 @@ footer{color:var(--mute);font-size:14px}
 .star{color:#d97706;margin-right:4px}
 .meta{color:var(--mute);font-size:14px;margin:2px 0 6px}
 .mini{display:flex;flex-wrap:wrap;gap:5px}
-.mini button{display:inline-flex;align-items:center;gap:5px;font:500 12.5px "Inter",sans-serif;background:var(--bg3);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:3px 9px;min-height:28px;cursor:pointer}
+.mini button{display:inline-flex;align-items:center;gap:5px;text-align:left;font:500 12.5px "Inter",sans-serif;background:var(--bg3);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:3px 9px;min-height:28px;cursor:pointer}
 .mini button:hover{border-color:var(--ink)}
 .mini i{width:6px;height:6px;border-radius:50%}
 .bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
@@ -182,13 +197,15 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <script src="data-more.js"></script>
 <script src="data-lib.js"></script>
 <script src="data-learn.js"></script>
+<script src="data-cs.js"></script>
+<script src="data-proj.js"></script>
 </head>
 <body>
 <section class="band"><div class="wrap">
 <div class="top">
 <div>
 <h1>The AI atlas: every topic, wired to what you learn first</h1>
-<p class="lede">From linear algebra and classical AI to every major optimiser, RAG, agents, alignment and research methods, with the landmark papers, books, YouTube lectures and practice sites for each. Pick a topic to see its equations and gradients, the topics it builds on (amber) and what it unlocks (blue). Choose a path to study in order and tick topics off as you go.</p>
+<p class="lede">From maths, algorithms and classical AI to optimisers, LLMs, RAG, agents, system design, cloud and DevOps, and edge AI with electronics, with papers, books, YouTube lectures, practice sites and projects for each. Pick a topic to see its equations and gradients, the topics it builds on (amber) and what it unlocks (blue). Choose a path to study in order and tick topics off as you go.</p>
 </div>
 <div class="stats" id="stats"></div>
 </div>
@@ -202,6 +219,27 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div class="map" id="map"><svg id="ov" aria-hidden="true"></svg><div id="rows"></div></div>
 <aside class="panel" id="panel" aria-live="polite"></aside>
 </div>
+</div></section>
+
+<section class="band alt" id="paths-sec"><div class="wrap">
+<h2>Learning paths, phase by phase</h2>
+<p class="lede">Each path is split into phases. Topics you mark as learned fill the bars. Projects at the bottom put each path into practice.</p>
+<div class="lbar"><div class="seg" id="ptab" role="group" aria-label="Choose a path"></div><button class="btn" id="pgo">Study this path on the map</button></div>
+<div id="pout"></div>
+<h3 style="margin-top:22px;font-size:18px">Projects for this path</h3>
+<div id="ppro" class="pgrid" style="margin-top:10px"></div>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+<h2>Projects</h2>
+<p class="lede">Graded projects across every domain. Each lists concrete steps and the topics it exercises; click a topic to study it.</p>
+<div class="lbar">
+<div class="seg" id="jtab" role="group" aria-label="Level"><button data-l="" aria-pressed="true">All levels</button><button data-l="Beginner" aria-pressed="false">Beginner</button><button data-l="Intermediate" aria-pressed="false">Intermediate</button><button data-l="Advanced" aria-pressed="false">Advanced</button></div>
+<input id="jq" type="search" placeholder="Search projects" aria-label="Search projects">
+<select id="jd" aria-label="Filter projects by domain"></select>
+<span class="lcount" id="jc"></span>
+</div>
+<div id="jout" class="pgrid"></div>
 </div></section>
 
 <section class="band alt" id="library"><div class="wrap">
@@ -221,9 +259,9 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 
 <section class="band" id="learn"><div class="wrap">
 <h2>Learn and practise</h2>
-<p class="lede">Courses with free lectures, practice sites such as Deep-ML, minimal code to read, and the best explainers. Every topic panel above also lists the matching ones and YouTube searches on the best channels for that topic.</p>
+<p class="lede">Interactive courses (Designed to Scale, Algo Lab, Electronics 101, How It's Wired), practice sites such as Deep-ML and LeetCode, free courses, minimal code to read, and the best explainers. Every topic panel above also lists the matching ones and YouTube searches on the best channels for that topic.</p>
 <div class="lbar">
-<div class="seg" id="rtab" role="group" aria-label="Resource type"><button data-t="" aria-pressed="true">All</button><button data-t="Practice" aria-pressed="false">Practice</button><button data-t="Course" aria-pressed="false">Courses</button><button data-t="Code" aria-pressed="false">Code</button><button data-t="Reading" aria-pressed="false">Reading</button></div>
+<div class="seg" id="rtab" role="group" aria-label="Resource type"><button data-t="" aria-pressed="true">All</button><button data-t="Interactive" aria-pressed="false">Interactive</button><button data-t="Practice" aria-pressed="false">Practice</button><button data-t="Course" aria-pressed="false">Courses</button><button data-t="Code" aria-pressed="false">Code</button><button data-t="Reading" aria-pressed="false">Reading</button></div>
 <input id="rq" type="search" placeholder="Search, e.g. Deep-ML, transformer" aria-label="Search resources">
 <select id="rd" aria-label="Filter by domain"></select>
 <span class="lcount" id="rcnt"></span>
@@ -270,7 +308,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 {
 const R=String.raw;
 const A=window.ATLAS;
-const DC={math:'#6366f1',loss:'#0891b2',opt:'#059669',ml:'#0d9488',ai:'#a16207',dl:'#2563eb',llm:'#ca8a04',train:'#d97706',inf:'#ea580c',rag:'#db2777',agent:'#dc2626',gen:'#9333ea',rl:'#65a30d',ops:'#64748b',res:'#111827'};A.D.forEach(d=>{if(DC[d[0]])d[2]=DC[d[0]]});
+const DC={math:'#6366f1',loss:'#0891b2',opt:'#059669',ml:'#0d9488',ai:'#a16207',dl:'#2563eb',llm:'#ca8a04',train:'#d97706',inf:'#ea580c',rag:'#db2777',agent:'#dc2626',gen:'#9333ea',rl:'#65a30d',ops:'#64748b',res:'#111827',dsa:'#c026d3',sys:'#1e3a8a',cloud:'#57534e',edge:'#7c3aed'};A.D.forEach(d=>{if(DC[d[0]])d[2]=DC[d[0]]});
 const byId={},DOM={};A.N.forEach(n=>byId[n.id]=n);A.D.forEach(([k,n,c])=>DOM[k]={n,c});
 const kids={};A.N.forEach(n=>n.r.forEach(r=>(kids[r]=kids[r]||[]).push(n.id)));
 const lvl={};const L=id=>lvl[id]!=null?lvl[id]:(lvl[id]=byId[id].r.length?1+Math.max(...byId[id].r.map(L)):0);A.N.forEach(n=>L(n.id));
@@ -289,7 +327,7 @@ rows.innerHTML=A.D.map(([k,n,c])=>{const grp=x=>x.id.startsWith('l-')?0:x.id.sta
 document.getElementById('paths').innerHTML=`<button data-p="" aria-pressed="false">All topics</button>`+A.P.map(p=>`<button data-p="${p.id}" aria-pressed="false">${esc(p.n)}</button>`).join('');
 
 function stats(){const P=path&&A.P.find(p=>p.id===path);const set=P?P.s:A.N.map(n=>n.id);const d=set.filter(i=>done.has(i)).length;
- document.getElementById('stats').innerHTML=`<div><b>${A.N.length}</b><span>topics</span></div><div><b>${A.N.reduce((a,n)=>a+n.r.length,0)}</b><span>links</span></div><div><b>${A.PAPERS.length}</b><span>papers</span></div><div><b>${A.BOOKS.length}</b><span>books</span></div>`;
+ document.getElementById('stats').innerHTML=`<div><b>${A.N.length}</b><span>topics</span></div><div><b>${A.N.reduce((a,n)=>a+n.r.length,0)}</b><span>links</span></div><div><b>${A.PAPERS.length}</b><span>papers</span></div><div><b>${A.BOOKS.length}</b><span>books</span></div><div><b>${A.PROJ.length}</b><span>projects</span></div>`;
  document.getElementById('pl').textContent=`${d} of ${set.length} learned${P?' on this path':''}`;document.getElementById('pb').style.width=(set.length?100*d/set.length:0)+'%'}
 
 function paint(){
@@ -301,7 +339,7 @@ function paint(){
   const rel=!sel||id===sel||a.has(id)||post.has(id);el.classList.toggle('dim',P?!step[id]&&id!==sel:!rel);
   el.querySelector('.n').textContent=step[id]?step[id]:'';el.setAttribute('aria-pressed',id===sel)});
  document.querySelectorAll('#paths button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.p||null)===path));
- edges();stats()}
+ edges();stats();if(typeof paths==='function'&&document.getElementById('pout'))try{paths()}catch(x){}}
 
 function edges(){
  const W=map.clientWidth,H=map.clientHeight;ov.setAttribute('viewBox',`0 0 ${W} ${H}`);
@@ -326,12 +364,15 @@ function show(){
  if(n.w)h+=`<p class="what">${esc(n.w)}</p>`;
  if(n.r.length||kd.length)h+=`<div class="ego"><svg id="eg" role="img" aria-label="Builds on and leads to graph"></svg></div>`;
  h+=`<div class="acts"><button class="btn${done.has(sel)?' on':''}" id="tg">${done.has(sel)?'Learned ✓':'Mark as learned'}</button><button class="btn" id="cp">Copy link</button></div>`;
- if(P&&si>=0)h+=`<div class="pnav"><button class="btn" id="pv" ${si===0?'disabled':''}>Previous</button><span>Step ${si+1} of ${P.s.length} · ${esc(P.n)}</span><button class="btn" id="nx" ${si===P.s.length-1?'disabled':''}>Next</button></div>`;
+ const phi=P&&si>=0?(()=>{let c=0;for(let k=0;k<P.ph.length;k++){c+=P.ph[k][1].length;if(si<c)return k}return 0})():0;
+ if(P&&si>=0)h+=`<div class="pnav"><button class="btn" id="pv" ${si===0?'disabled':''}>Previous</button><span>${esc(P.n)} · phase ${phi+1}: ${esc(P.ph[phi][0])} · step ${si+1} of ${P.s.length}</span><button class="btn" id="nx" ${si===P.s.length-1?'disabled':''}>Next</button></div>`;
  else if(P)h+=`<div class="pnav"><span>Not on the ${esc(P.n)} path</span><button class="btn" id="nx">Go to step 1</button></div>`;
  n.e.forEach(([l,t])=>h+=`<div class="row"><b>${esc(l)}</b><div class="m">\\[${t}\\]</div></div>`);
  if(n.t)h+=`<div class="row"><b>In practice</b><p class="note">${esc(n.t)}</p></div>`;
  if(n.k)h+=`<div class="row"><b>Tools & reading</b><p class="note">${esc(n.k)}</p></div>`;
  h+=watchRow(n)+learnRows(n);
+ const pj=A.PROJ.filter(p=>p[5].includes(sel));
+ if(pj.length)h+=`<div class="row"><b>Projects (${pj.length})</b><ul class="rlist">${pj.slice(0,4).map(p=>`<li><a href="#" data-proj="${esc(p[0])}">${esc(p[0])}</a><span class="tg">${p[1]}</span></li>`).join('')}</ul></div>`;
  const pp=PBY[sel]||[],bb=BBY[sel]||[];
  if(pp.length)h+=`<div class="row"><b>Papers (${pp.length})</b><ul class="plist" style="margin-top:2px">${pp.slice(0,4).map(p=>`<li style="grid-template-columns:44px minmax(0,1fr);padding:8px 0"><span class="yr" style="font-size:15px">${p[0]}</span><div>${p[6]?'<span class="star">★</span>':''}<a href="${purl(p)}" target="_blank" rel="noopener">${esc(p[1])}</a><div class="meta" style="margin:0">${esc(p[2])} · ${esc(p[3])}</div></div></li>`).join('')}</ul>${pp.length>4?`<button class="btn" data-lib="${sel}" style="margin-top:6px">All ${pp.length} papers in the library</button>`:''}</div>`;
  if(bb.length)h+=`<div class="row"><b>Books</b><ul class="plist" style="margin-top:2px">${bb.map(b=>`<li style="grid-template-columns:minmax(0,1fr);padding:8px 0"><div>${b[5]?`<a href="${b[5]}" target="_blank" rel="noopener">${esc(b[0])}</a> <span class="lvl" style="margin-left:2px">free online</span>`:`<span style="font-weight:600">${esc(b[0])}</span>`}<div class="meta" style="margin:0">${esc(b[1])} · ${esc(b[2])}</div></div></li>`).join('')}</ul></div>`;
@@ -409,6 +450,28 @@ document.getElementById('lout').addEventListener('click',e=>{const b=e.target.cl
 document.getElementById('ot').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)});
 panel.addEventListener('click',e=>{const b=e.target.closest('[data-lib]');if(b){LS.topic=b.dataset.lib;LS.t='p';LS.q='';LS.d='';LS.m=false;document.getElementById('lq').value='';ld.value='';document.getElementById('lm').setAttribute('aria-pressed',false);document.querySelectorAll('#ltab button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t==='p'));lib();document.getElementById('library').scrollIntoView({behavior:'smooth'})}});
 lib();
+
+/* ---------- learning paths & projects ---------- */
+const pcard=p=>`<div class="pc" data-pname="${esc(p[0])}"><h3>${esc(p[0])}<span class="lv ${p[1]}">${p[1]}</span></h3><div class="meta" style="margin:0">${p[2].map(d=>`<span style="display:inline-flex;align-items:center;gap:5px;margin-right:10px"><i style="width:7px;height:7px;border-radius:50%;background:${DOM[d].c};display:inline-block"></i>${esc(DOM[d].n)}</span>`).join('')}</div><p class="note" style="margin:2px 0">${esc(p[3])}</p><ol>${p[4].map(x=>`<li>${esc(x)}</li>`).join('')}</ol>${mini(p[5])}</div>`;
+let PV=A.P[0].id;
+document.getElementById('ptab').innerHTML=A.P.map(p=>`<button data-p="${p.id}" aria-pressed="${p.id===PV}">${esc(p.n)}</button>`).join('');
+const LVO={Beginner:0,Intermediate:1,Advanced:2};
+function paths(){const P=A.P.find(p=>p.id===PV);
+ document.getElementById('pout').innerHTML=`<div class="phases">${P.ph.map(([nm,ids],k)=>{const d=ids.filter(i=>done.has(i)).length;return `<div class="phase"><span class="pn">Phase ${k+1} · ${d} of ${ids.length} learned</span><h3>${esc(nm)}</h3><div class="bar2"><i style="width:${100*d/ids.length}%"></i></div><div class="mini">${ids.map(i=>`<button data-go="${i}" class="${done.has(i)?'ok2':''}"><i style="background:${DOM[byId[i].d].c}"></i>${esc(byId[i].n)}${done.has(i)?' ✓':''}</button>`).join('')}</div></div>`}).join('')}</div>`;
+ const set=new Set(P.s);const pr=A.PROJ.map(p=>[p,p[5].filter(t=>set.has(t)).length]).filter(x=>x[1]>=2).sort((a,b)=>LVO[a[0][1]]-LVO[b[0][1]]||b[1]-a[1]).map(x=>x[0]).slice(0,6);
+ document.getElementById('ppro').innerHTML=pr.length?pr.map(pcard).join(''):'<p class="note">No projects tagged for this path yet.</p>'}
+document.getElementById('ptab').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;PV=b.dataset.p;document.querySelectorAll('#ptab button').forEach(x=>x.setAttribute('aria-pressed',x===b));paths()});
+document.getElementById('pgo').addEventListener('click',()=>{path=PV;try{localStorage.setItem('ai-atlas-path',path)}catch(x){}const P=A.P.find(p=>p.id===PV);toAtlas(P.s.find(s=>!done.has(s))||P.s[0])});
+const JS={l:'',q:'',d:''};const jd=document.getElementById('jd');
+jd.innerHTML='<option value="">All domains</option>'+A.D.filter(([k])=>A.PROJ.some(p=>p[2].includes(k))).map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join('');
+function projs(){const q=JS.q.toLowerCase();const L=A.PROJ.filter(p=>(!JS.l||p[1]===JS.l)&&(!JS.d||p[2].includes(JS.d))&&(!q||(p[0]+' '+p[3]+' '+p[4].join(' ')+' '+p[5].map(i=>byId[i].n).join(' ')).toLowerCase().includes(q))).sort((a,b)=>LVO[a[1]]-LVO[b[1]]);
+ document.getElementById('jc').textContent=`${L.length} of ${A.PROJ.length}`;document.getElementById('jout').innerHTML=L.length?L.map(pcard).join(''):'<p class="note">No projects match.</p>'}
+document.getElementById('jtab').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;JS.l=b.dataset.l;document.querySelectorAll('#jtab button').forEach(x=>x.setAttribute('aria-pressed',x===b));projs()});
+document.getElementById('jq').addEventListener('input',e=>{JS.q=e.target.value.trim();projs()});jd.addEventListener('change',()=>{JS.d=jd.value;projs()});
+['pout','ppro','jout'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)}));
+panel.addEventListener('click',e=>{const a=e.target.closest('[data-proj]');if(!a)return;e.preventDefault();JS.l='';JS.d='';JS.q='';jd.value='';document.getElementById('jq').value='';document.querySelectorAll('#jtab button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.l===''));projs();
+ const c=[...document.querySelectorAll('#jout .pc')].find(x=>x.dataset.pname===a.dataset.proj);if(c){c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),1800)}});
+paths();projs();
 
 /* ---------- YouTube & learning resources ---------- */
 const YTI='<svg viewBox="0 0 14 10" aria-hidden="true"><rect width="14" height="10" rx="2.5" fill="#dc2626"/><path d="M5.5 2.8v4.4L9.3 5z" fill="#fff"/></svg>';
