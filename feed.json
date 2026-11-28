@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27 08:57 UTC",
+ "updated": "2026-11-28 08:54 UTC",
  "domains": {
   "llm": {
    "label": "LLMs & training",
@@ -736,40 +736,31 @@
  },
  "trending": [
   {
-   "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-   "authors": "Hui Shen et al.",
-   "date": "2026-11-25",
-   "url": "https://arxiv.org/abs/2611.34232",
-   "hf": "https://huggingface.co/papers/2611.34232",
-   "upvotes": 89,
-   "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon wo"
-  },
-  {
    "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
    "authors": "Xichong Zhang et al.",
    "date": "2026-11-25",
    "url": "https://arxiv.org/abs/2611.34051",
    "hf": "https://huggingface.co/papers/2611.34051",
-   "upvotes": 86,
+   "upvotes": 130,
    "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retr"
   },
   {
-   "title": "Mixture-of-Loops Transformer",
-   "authors": "Lianghui Zhu et al.",
+   "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+   "authors": "Hui Shen et al.",
    "date": "2026-11-25",
-   "url": "https://arxiv.org/abs/2611.34923",
-   "hf": "https://huggingface.co/papers/2611.34923",
-   "upvotes": 70,
-   "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce"
+   "url": "https://arxiv.org/abs/2611.34232",
+   "hf": "https://huggingface.co/papers/2611.34232",
+   "upvotes": 109,
+   "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon wo"
   },
   {
-   "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
-   "authors": "Zhenchen Tang et al.",
+   "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+   "authors": "Dezhi Luo et al.",
    "date": "2026-11-25",
-   "url": "https://arxiv.org/abs/2611.34457",
-   "hf": "https://huggingface.co/papers/2611.34457",
-   "upvotes": 35,
-   "summary": "Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order. However, these coarse inputs leave de"
+   "url": "https://arxiv.org/abs/2611.34813",
+   "hf": "https://huggingface.co/papers/2611.34813",
+   "upvotes": 61,
+   "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the vi"
   },
   {
    "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
@@ -777,8 +768,17 @@
    "date": "2026-11-23",
    "url": "https://arxiv.org/abs/2611.31619",
    "hf": "https://huggingface.co/papers/2611.31619",
-   "upvotes": 29,
+   "upvotes": 58,
    "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a"
+  },
+  {
+   "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
+   "authors": "Zhenchen Tang et al.",
+   "date": "2026-11-25",
+   "url": "https://arxiv.org/abs/2611.34457",
+   "hf": "https://huggingface.co/papers/2611.34457",
+   "upvotes": 36,
+   "summary": "Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order. However, these coarse inputs leave de"
   },
   {
    "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
@@ -786,17 +786,17 @@
    "date": "2026-11-25",
    "url": "https://arxiv.org/abs/2611.28732",
    "hf": "https://huggingface.co/papers/2611.28732",
-   "upvotes": 28,
+   "upvotes": 34,
    "summary": "In-context learning (ICL) enables foundation models to perform unseen tasks from context without parameter updates. In robotic manipulation, a human video provides the context that specifies how a task should be performed. However, scaling human-video ICL on world-action models ("
   },
   {
-   "title": "DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding",
-   "authors": "Hoang-Nhat Nguyen et al.",
+   "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+   "authors": "Modi Jin et al.",
    "date": "2026-11-25",
-   "url": "https://arxiv.org/abs/2611.34420",
-   "hf": "https://huggingface.co/papers/2611.34420",
-   "upvotes": 28,
-   "summary": "Multi-page document vision-language models encode each page independently, creating a feature-level discontinuity at page boundaries: visual tokens are formed without access to content on adjacent pages, and the language model must reason over these page representations formed in"
+   "url": "https://arxiv.org/abs/2611.34290",
+   "hf": "https://huggingface.co/papers/2611.34290",
+   "upvotes": 27,
+   "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context"
   },
   {
    "title": "Let Vision-Language Models Generate Images through Their Representations",
@@ -813,17 +813,8 @@
    "date": "2026-11-25",
    "url": "https://arxiv.org/abs/2611.34852",
    "hf": "https://huggingface.co/papers/2611.34852",
-   "upvotes": 22,
+   "upvotes": 24,
    "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a repo"
-  },
-  {
-   "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-   "authors": "Modi Jin et al.",
-   "date": "2026-11-25",
-   "url": "https://arxiv.org/abs/2611.34290",
-   "hf": "https://huggingface.co/papers/2611.34290",
-   "upvotes": 22,
-   "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context"
   },
   {
    "title": "Playfulness as Feedback for Agentic Game Development",
@@ -831,17 +822,26 @@
    "date": "2026-11-24",
    "url": "https://arxiv.org/abs/2611.33457",
    "hf": "https://huggingface.co/papers/2611.33457",
-   "upvotes": 20,
+   "upvotes": 22,
    "summary": "Coding agents can generate runnable games from natural-language descriptions. However, a runnable game does not guarantee an excellent gameplay experience for players. In our view, a playful game should provide 1) reliable core functionality, 2) appealing visual design and assets"
   },
   {
-   "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
-   "authors": "Yurun Chen et al.",
+   "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+   "authors": "Yiren Song et al.",
    "date": "2026-11-25",
-   "url": "https://arxiv.org/abs/2611.34466",
-   "hf": "https://huggingface.co/papers/2611.34466",
-   "upvotes": 20,
-   "summary": "AI wearables, such as smart glasses, extend the context available to agents beyond digital environments to users' physical surroundings. With these devices, computer tasks can originate from users' ongoing activities rather than solely from explicit instructions. Through first-pe"
+   "url": "https://arxiv.org/abs/2611.34693",
+   "hf": "https://huggingface.co/papers/2611.34693",
+   "upvotes": 21,
+   "summary": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce "
+  },
+  {
+   "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
+   "authors": "Wongyun Yu et al.",
+   "date": "2026-11-25",
+   "url": "https://arxiv.org/abs/2611.33579",
+   "hf": "https://huggingface.co/papers/2611.33579",
+   "upvotes": 19,
+   "summary": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be produced efficiently at scale. We present "
   }
  ]
 }
