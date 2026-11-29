@@ -47,6 +47,7 @@ A.RES=[
 ['DeepLearning.AI short courses','https://www.deeplearning.ai/short-courses/','Course','One-to-two-hour courses on RAG, agents, evaluation, fine-tuning and more.',['rag','agent','ops','train'],['rag','rageval','react','tools','llmeval','sft','prompt']],
 ['Anthropic courses','https://github.com/anthropics/courses','Course','Prompt engineering, real-world prompting, prompt evaluations and tool use (archived, still useful).',['agent'],['prompt','tools','llmeval']],
 ['LLM Course (Maxime Labonne)','https://github.com/mlabonne/llm-course','Course','Roadmaps and Colab notebooks for LLM fundamentals, fine-tuning and deployment.',['llm','train','inf'],['sft','lora','qlora','dpo','quant','rag']],
+['MCP Security Fundamentals (freeCodeCamp)','https://www.freecodecamp.org/news/secure-your-ai-agents-free-model-context-protocol-mcp-security-course/','Course','Free 2-hour video on how agents get exploited (command injection, privilege escalation, token leaks) and how to defend MCP setups with architectural boundaries.',['agent'],['mcp','guard','tools']],
 ['MLOps Zoomcamp','https://github.com/DataTalksClub/mlops-zoomcamp','Course','Free MLOps course: tracking, orchestration, deployment, monitoring.',['ops'],['track','serving','monitor','cicd']],
 ['micrograd','https://github.com/karpathy/micrograd','Code','A tiny autograd engine; read it to understand backprop completely.',['dl'],['autodiff','mlp']],
 ['minbpe','https://github.com/karpathy/minbpe','Code','Minimal byte-pair encoding tokenizer.',['llm'],['tok']],

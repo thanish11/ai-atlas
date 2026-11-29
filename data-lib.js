@@ -175,7 +175,8 @@ A.PAPERS=[
 [2024,'DeepSeek-V3 technical report','DeepSeek-AI','arXiv','2412.19437',['moe','pretrain'],0],
 [2024,'Tülu 3: pushing frontiers in open language model post-training','Lambert et al.','arXiv','2411.15124',['grpo','sft','dpo'],0],
 [2025,'DeepSeek-R1: incentivizing reasoning capability in LLMs via reinforcement learning','DeepSeek-AI','arXiv','2501.12948',['grpo','ttc'],1],
-[2025,'Muon is scalable for LLM training','Liu et al.','arXiv','2502.16982',['o-muon'],0]
+[2025,'Muon is scalable for LLM training','Liu et al.','arXiv','2502.16982',['o-muon'],0],
+[2026,'Gated DeltaNet-2: decoupling erase and write in linear attention','Hatamizadeh, Choi & Kautz','NeurIPS','2605.22791',['ssm','longctx'],0]
 ];
 }
 /* Book rows: [title, authors, year/edition, level, topic ids, official free URL or '', note] */
