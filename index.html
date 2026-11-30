@@ -121,6 +121,23 @@ input[type=range]{width:100%;accent-color:var(--y);height:30px}
 .legend2 span{display:inline-flex;align-items:center;gap:6px}
 .legend2 i{width:18px;height:3px;display:inline-block;border-radius:2px}
 footer{color:var(--mute);font-size:14px}
+.mentor{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;margin-top:16px;align-items:start}
+.offers{display:grid;gap:12px}
+.offer{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff}
+.offer h3{font-size:17px;margin-bottom:4px}
+.contact{border:1px solid var(--ink);border-radius:14px;padding:20px;background:#fff;display:grid;gap:12px}
+.contact h3{font-size:22px}
+.crow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:10px}
+.crow b{display:block;font:600 13px "Inter",sans-serif;color:var(--mute)}
+.crow span.v{font-size:15.5px;overflow-wrap:anywhere}
+.crow .btns{display:flex;gap:6px;flex-wrap:wrap}
+.crow a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.compose{display:grid;gap:8px}
+.compose input,.compose textarea{font:16px "Inter",sans-serif;border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;color:var(--ink);background:#fff}
+.compose textarea{min-height:110px;resize:vertical}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toplink{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-weight:600;color:var(--y);text-decoration:none}
+@media(max-width:900px){.mentor{grid-template-columns:minmax(0,1fr)}}
 .phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
 .phase{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
 .phase h3{font-size:16px;margin:2px 0 8px}
@@ -209,6 +226,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 </div>
 <div class="stats" id="stats"></div>
 </div>
+<a class="toplink" href="#mentor">Prefer learning with an instructor? Get in touch →</a>
 <div class="bar">
 <div class="seg" id="paths" role="group" aria-label="Learning path"></div>
 <div class="sbox"><input id="q" type="search" placeholder="Search topics, e.g. DPO, BM25, KV cache" aria-label="Search topics" autocomplete="off"><div id="sr" role="listbox"></div></div>
@@ -249,7 +267,31 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div id="jout" class="pgrid"></div>
 </div></section>
 
-<section class="band" id="library"><div class="wrap">
+<section class="band" id="mentor"><div class="wrap">
+<h2>Learn with an instructor</h2>
+<p class="lede">Prefer learning with a guide? I'm Thanish S, an AI engineer who builds production GenAI systems: RAG pipelines, LLM applications and multilingual conversational AI. I can help you through anything in this atlas, from maths and DSA to RAG, agents, system design and edge AI.</p>
+<div class="mentor">
+<div class="offers">
+<div class="offer"><h3>Ask doubts</h3><p class="note">Stuck on a derivation, a paper, an error in your code or a GATE question? Send the topic and what you tried, and we'll work through it.</p></div>
+<div class="offer"><h3>Learn a path together</h3><p class="note">Follow any learning path here, phase by phase, with someone to plan the next step, check your understanding and point you to the right resources.</p></div>
+<div class="offer"><h3>Collaborate on projects</h3><p class="note">Pick a project from the Projects section, or bring your own idea, and build it together: design discussions, code reviews and help getting it shipped.</p></div>
+</div>
+<div class="contact">
+<h3>Thanish S</h3>
+<div class="crow"><div><b>LinkedIn</b><span class="v">linkedin.com/in/thanish-s-319666191</span></div><div class="btns"><a class="btn" href="https://www.linkedin.com/in/thanish-s-319666191/" target="_blank" rel="noopener">Open profile</a></div></div>
+<div class="crow"><div><b>Email</b><span class="v" data-em="a"></span></div><div class="btns"><a class="btn" href="#" data-mail="a">Email</a><button class="btn" data-copym="a">Copy</button></div></div>
+<div class="crow"><div><b>Email (personal)</b><span class="v" data-em="p"></span></div><div class="btns"><a class="btn" href="#" data-mail="p">Email</a><button class="btn" data-copym="p">Copy</button></div></div>
+<div class="crow"><div><b>WhatsApp</b><span class="v">Message me directly</span></div><div class="btns"><a class="btn" href="#" id="wa" target="_blank" rel="noopener">Message on WhatsApp</a></div></div>
+<div class="crow" style="display:block"><b style="margin-bottom:6px">Write your question</b>
+<div class="compose"><label for="msub" class="note" style="font-size:13px">Topic or project</label><input id="msub" type="text" placeholder="e.g. DPO, or the Hybrid RAG project">
+<label for="mbody" class="note" style="font-size:13px">Your question or idea</label><textarea id="mbody" placeholder="What you are learning, where you are stuck, what you have tried."></textarea>
+<div class="btns" style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn dark" id="msend">Open in email</button><a class="btn" href="#" id="mwa" target="_blank" rel="noopener" style="text-decoration:none">Send on WhatsApp</a><button class="btn" id="mcopy">Copy message</button></div>
+<p class="note" id="mnote" style="font-size:13px;margin:0">Opens your email app addressed to my AI Labs Gmail. If nothing opens, copy the message and send it by email or WhatsApp.</p></div></div>
+</div>
+</div>
+</div></section>
+
+<section class="band alt" id="library"><div class="wrap">
 <h2>Library: landmark papers and books</h2>
 <p class="lede">Each paper and book is linked to the atlas topics it covers. Starred papers are the must-reads. arXiv links open the abstract page; papers without an arXiv version link to a Google Scholar search.</p>
 <div class="lbar">
@@ -264,7 +306,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div id="lout"></div>
 </div></section>
 
-<section class="band alt" id="learn"><div class="wrap">
+<section class="band" id="learn"><div class="wrap">
 <h2>Learn and practise</h2>
 <p class="lede">Interactive courses (Designed to Scale, Algo Lab, Electronics 101, How It's Wired), practice sites such as Deep-ML and LeetCode, free courses, minimal code to read, and the best explainers. Every topic panel above also lists the matching ones and YouTube searches on the best channels for that topic.</p>
 <div class="lbar">
@@ -276,13 +318,13 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div id="rout"></div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band alt"><div class="wrap">
 <h2>Optimiser cheat sheet</h2>
 <p class="lede">Extra memory is per parameter, on top of the weights and gradients. Click a name for its update rule.</p>
 <div class="scroll"><table class="stack otab" id="ot"><thead><tr><th>Optimiser</th><th>Extra memory</th><th>Key hyperparameters</th><th>Reach for it when</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
-<section class="band alt" id="race-sec"><div class="wrap">
+<section class="band" id="race-sec"><div class="wrap">
 <h2>Gradient-descent variants, raced on one valley</h2>
 <p class="lede">Each path follows the gradient of \(f(x,y)=(1-x)^2+5(y-x^2)^2\), a softened Rosenbrock valley with its minimum at (1, 1), starting at (−1.5, 2.5). Switch optimisers on and off and move the sliders to see what momentum, adaptive scaling and sign updates change.</p>
 <div class="race">
@@ -297,19 +339,19 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 </div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band alt"><div class="wrap">
 <h2>Activations and their derivatives</h2>
 <p class="lede">Backprop multiplies by \(\varphi'(z)\) at every layer, so the dashed curve decides whether gradients survive depth. Softmax is vector-valued; its derivative is the Jacobian \(\partial s_i/\partial z_j=s_i(\delta_{ij}-s_j)\).</p>
 <div class="legend2"><span><i style="background:#111"></i>φ(z)</span><span><i style="background:#2563eb"></i>φ′(z)</span></div>
 <div class="grid4" id="acts"></div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band"><div class="wrap">
 <h2>Backprop, end to end</h2>
 <div class="grid4" id="bp"></div>
 </div></section>
 
-<footer class="band"><div class="wrap">Notation: m samples, X is m×d, w weights, ŷ prediction, p predicted probability, z logit, η learning rate, λ regularisation strength, σ sigmoid. Rules of thumb (thresholds, defaults, hardware figures) are typical values, not laws; check them against your own setup. Learned ticks are saved in this browser only.</div></footer>
+<footer class="band"><div class="wrap">Notation: m samples, X is m×d, w weights, ŷ prediction, p predicted probability, z logit, η learning rate, λ regularisation strength, σ sigmoid. Rules of thumb (thresholds, defaults, hardware figures) are typical values, not laws; check them against your own setup. Learned ticks are saved in this browser only. Questions or collaboration: <a href="#mentor" style="color:inherit">contact Thanish</a>.</div></footer>
 
 <script>
 {
@@ -370,7 +412,7 @@ function show(){
  let h=`<div class="kind"><i style="background:${DOM[n.d].c}"></i>${esc(DOM[n.d].n)} · depth ${lvl[sel]}</div><h3>${esc(n.n)}</h3>`;
  if(n.w)h+=`<p class="what">${esc(n.w)}</p>`;
  if(n.r.length||kd.length)h+=`<div class="ego"><svg id="eg" role="img" aria-label="Builds on and leads to graph"></svg></div>`;
- h+=`<div class="acts"><button class="btn${done.has(sel)?' on':''}" id="tg">${done.has(sel)?'Learned ✓':'Mark as learned'}</button><button class="btn" id="cp">Copy link</button></div>`;
+ h+=`<div class="acts"><button class="btn${done.has(sel)?' on':''}" id="tg">${done.has(sel)?'Learned ✓':'Mark as learned'}</button><button class="btn" id="cp">Copy link</button><button class="btn" id="ask">Ask a doubt</button></div>`;
  const phi=P&&si>=0?(()=>{let c=0;for(let k=0;k<P.ph.length;k++){c+=P.ph[k][1].length;if(si<c)return k}return 0})():0;
  if(P&&si>=0)h+=`<div class="pnav"><button class="btn" id="pv" ${si===0?'disabled':''}>Previous</button><span>${esc(P.n)} · phase ${phi+1}: ${esc(P.ph[phi][0])} · step ${si+1} of ${P.s.length}</span><button class="btn" id="nx" ${si===P.s.length-1?'disabled':''}>Next</button></div>`;
  else if(P)h+=`<div class="pnav"><span>Not on the ${esc(P.n)} path</span><button class="btn" id="nx">Go to step 1</button></div>`;
@@ -388,6 +430,7 @@ function show(){
  panel.innerHTML=h;ego(n,kd);typeset(panel);
  const tg=document.getElementById('tg');tg.onclick=()=>{done.has(sel)?done.delete(sel):done.add(sel);save();paint();show()};
  const cp=document.getElementById('cp');cp.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);cp.textContent='Copied'}catch(e){cp.textContent='Copy from the address bar'}setTimeout(()=>cp.textContent='Copy link',1600)};
+ document.getElementById('ask').onclick=()=>{const m=document.getElementById('msub');m.value=n.n;document.getElementById('mentor').scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('mbody').focus({preventScroll:true}),500)};
  const pv=document.getElementById('pv'),nx=document.getElementById('nx');
  if(pv)pv.onclick=()=>pick(P.s[si-1],false);if(nx)nx.onclick=()=>pick(P.s[si>=0?si+1:0],false)}
 
@@ -405,7 +448,7 @@ function ego(n,kd){const sv=document.getElementById('eg');if(!sv)return;const W=
  if(lm)s+=`<text class="hd" x="10" y="${yl(Lf.length)+16}">+${lm} more listed below</text>`;if(rm)s+=`<text class="hd" x="${W-cw+10}" y="${yr(Rt.length)+16}">+${rm} more listed below</text>`;
  s+=box(null,cx,cy,'#111111','#111111','#ffffff');sv.innerHTML=s;sv.querySelector(`g:not([data-go]) text`).textContent=n.n;
  sv.querySelectorAll('text[data-w]').forEach(t=>{const mw=+t.dataset.w;let x=t.textContent;while(t.getComputedTextLength()>mw&&x.length>3){x=x.slice(0,-2);t.textContent=x+'…'}})}
-function pick(id,scroll){if(!byId[id])return;sel=id;if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);paint();show();
+function pick(id,scroll,keep){if(!byId[id])return;sel=id;if(!keep&&location.hash!=='#'+id)history.replaceState(null,'','#'+id);paint();show();
  if(scroll&&innerWidth<=900)panel.scrollIntoView({behavior:'smooth',block:'start'})}
 rows.addEventListener('click',e=>{const c=e.target.closest('.c');if(c)pick(c.dataset.id,true)});
 panel.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)pick(b.dataset.go,false)});
@@ -457,6 +500,21 @@ document.getElementById('lout').addEventListener('click',e=>{const b=e.target.cl
 document.getElementById('ot').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)});
 panel.addEventListener('click',e=>{const b=e.target.closest('[data-lib]');if(b){LS.topic=b.dataset.lib;LS.t='p';LS.q='';LS.d='';LS.m=false;document.getElementById('lq').value='';ld.value='';document.getElementById('lm').setAttribute('aria-pressed',false);document.querySelectorAll('#ltab button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t==='p'));lib();document.getElementById('library').scrollIntoView({behavior:'smooth'})}});
 lib();
+
+/* ---------- instructor contact ---------- */
+{const E={a:['thanish.ailabs','gmail.com'],p:['thanishsaravana2001','gmail.com']},em=k=>E[k][0]+'@'+E[k][1],wn=['91','96777','52094'].join('');
+ document.querySelectorAll('[data-em]').forEach(x=>x.textContent=em(x.dataset.em));
+ const msg=()=>{const t=document.getElementById('msub').value.trim(),b=document.getElementById('mbody').value.trim();return{sub:'AI Atlas: '+(t||'question'),body:(t?'Topic: '+t+'\n\n':'')+(b||'')}};
+ const flash=(el,txt)=>{const o=el.textContent;el.textContent=txt;setTimeout(()=>el.textContent=o,1600)};
+ const copy=async(el,txt)=>{try{await navigator.clipboard.writeText(txt);flash(el,'Copied')}catch(x){flash(el,'Select and copy')}};
+ const M=document.getElementById('mentor');
+ M.addEventListener('click',e=>{const c=e.target.closest('[data-copym]');if(c)copy(c,em(c.dataset.copym));
+  const l=e.target.closest('[data-mail]');if(l)l.href='mailto:'+em(l.dataset.mail);});
+ const wa=(el,text)=>{el.href='https://wa.me/'+wn+(text?'?text='+encodeURIComponent(text):'')};
+ document.getElementById('wa').addEventListener('click',e=>wa(e.currentTarget,'Hi Thanish, I found you through the AI Atlas.'));
+ document.getElementById('mwa').addEventListener('click',e=>{const m=msg();wa(e.currentTarget,m.sub+'\n\n'+m.body)});
+ document.getElementById('msend').addEventListener('click',()=>{const m=msg();location.href='mailto:'+em('a')+'?subject='+encodeURIComponent(m.sub)+'&body='+encodeURIComponent(m.body)});
+ document.getElementById('mcopy').addEventListener('click',e=>{const m=msg();copy(e.target,m.sub+'\n\n'+m.body)});}
 
 /* ---------- daily feed ---------- */
 {const nout=document.getElementById('nout'),ntab=document.getElementById('ntab');let FEED=null,NT='trending';
@@ -589,7 +647,7 @@ const BP=[
 ['Tiny worked example',R`x=2,\ w=0.5,\ y=1\\ p=\sigma(1)=0.731\\ \tfrac{\partial L}{\partial w}=(p-y)x=-0.538\\ w\leftarrow0.5+0.1(0.538)=0.554`,'One logistic neuron with BCE and η = 0.1.']];
 document.getElementById('bp').innerHTML=BP.map(([t,m,n])=>`<div class="card"><h3>${t}</h3><div class="f">\\[\\begin{gathered}${m}\\end{gathered}\\]</div><p class="note">${n}</p></div>`).join('');
 
-const h0=location.hash.slice(1);pick(byId[h0]?h0:(path?(A.P.find(p=>p.id===path).s.find(s=>!done.has(s))||'rag'):'rag'),false);
+const h0=location.hash.slice(1);pick(byId[h0]?h0:(path?(A.P.find(p=>p.id===path).s.find(s=>!done.has(s))||'rag'):'rag'),false,!!h0&&!byId[h0]);
 }
 </script>
 </body>

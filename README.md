@@ -16,6 +16,10 @@ An interactive map of 302 topics across AI, machine learning, algorithms, system
 - Optimiser cheat sheet and an interactive race of 11 gradient-descent variants
 - Activation functions with derivatives, and a backprop walkthrough
 
+## Learn with an instructor
+
+Want guidance, help with doubts or a partner on a project? See the **Learn with an instructor** section on the site (https://thanish11.github.io/ai-atlas/#mentor) or reach Thanish S on [LinkedIn](https://www.linkedin.com/in/thanish-s-319666191/).
+
 ## Daily feed
 
 `.github/workflows/feed.yml` runs `scripts/update_feed.py` every day at 06:47 IST. It pulls Hugging Face trending papers and the newest arXiv papers for each domain into `feed.json`, which the "New this week" section reads. Run it by hand from the Actions tab (Update paper feed → Run workflow).
