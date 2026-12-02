@@ -1,64 +1,64 @@
 {
- "updated": "2026-12-01 17:24 UTC",
+ "updated": "2026-12-02 22:44 UTC",
  "domains": {
   "llm": {
    "label": "LLMs & training",
    "items": [
     {
-     "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
-     "authors": "Nasma Chaoui et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41884",
-     "summary": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Q"
+     "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+     "authors": "Caroline Choi et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02437",
+     "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot b"
     },
     {
-     "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
-     "authors": "Donghua Zhang",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41883",
-     "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays "
+     "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+     "authors": "Maciej Besta et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02409",
+     "summary": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation. We introduce 48LawsBench, which operationalizes Robert Greene's The 48 Laws "
     },
     {
-     "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
-     "authors": "Ben Krause",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41874",
-     "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answeri"
+     "title": "Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection",
+     "authors": "Lukas Mulzer et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02381",
+     "summary": "Alzheimer's disease (AD) is a growing global health burden, yet established diagnostic pathways, which combine cognitive testing, neuroimaging, and fluid biomarkers, remain invasive, costly, or of limited accessibility. Picture description speech offers a low-cost, non-invasive w"
     },
     {
-     "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
-     "authors": "Engin Deniz Alpman et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41870",
-     "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six m"
+     "title": "Investigating Soft Evasive Refusal in LLMs: Distractors Push Models Toward a Steerable Direction",
+     "authors": "Jiaojiao Han et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02348",
+     "summary": "Even when every supporting passage is in context, language models sometimes leave multi-hop questions unanswered, claiming information is missing, listing steps they never carry out, or staying vague.We call this behavior soft evasive refusal (SER).Accuracy and refusal-phrase det"
     },
     {
-     "title": "NoLBERT Calls It: What Managers Will Say, and When the Market Knows It",
-     "authors": "Kevin Foley et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41813",
-     "summary": "Kalshi sells contracts that pay a dollar if a company's executives say a given word on their next earnings call. We show that a language model with no view of the future can forecast these words, and that a week before the call it knows something the market does not. NoLBERT-Ment"
+     "title": "AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+     "authors": "Leonardo Bruscagini de Lima et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02318",
+     "summary": "Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications. However, their practical reliability depends not only on detecting adversarial inputs, but also on preserving legitimate req"
     },
     {
-     "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
-     "authors": "Dimitrios Andreakis et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41807",
-     "summary": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-const"
+     "title": "FairSummEval: Unified Evaluator for Fairness in Abstractive Multi-document Summarization",
+     "authors": "Olubusayo Olabisi et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02306",
+     "summary": "Large Language Models (LLMs) have grown in popularity in recent years and are known for their ability to generate output in various forms. Text summarization is one of the uses of LLMs that have been highly beneficial to users. Given the millions of training parameters that go in"
     },
     {
-     "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
-     "authors": "Marek Šuppa et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41768",
-     "summary": "When a tool updates a record, leaving a field out can keep it unchanged or reset it to a default. LeaveItOutBench tests how large language models (LLMs) handle omitted fields, empty or falsy values, explicit null and values that match the default in stateful function calling. Eac"
+     "title": "The Harm Audits Can't See: How Reward-Model Bias Reaches Users",
+     "authors": "Xiaoyang Wang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02240",
+     "summary": "Reward models decide which answers language-model users receive, at deployment and through post-training. While fairness audits of reward models compare score levels across groups or accuracy on fixed, synthetically rewritten preference pairs, they do not test whether group diffe"
     },
     {
-     "title": "T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty",
-     "authors": "Carlo Malagnino et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41747",
-     "summary": "Large language models (LLMs) increasingly act through tools, enabling them to retrieve information and interact with external systems. Reliable tool use requires LLMs to recognize when none of the available tools can serve a request, yet models often make calls even in such situa"
+     "title": "Do Models Fail to Understand Images, or Do Benchmarks Fail to Understand Models? Probing Image Utility and Understanding in MNER",
+     "authors": "Shakib Yazdani et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02145",
+     "summary": "Research on multimodal named entity recognition (MNER) has largely focused on methods for resolving image-text mismatch, often reporting that text-only baselines are not competitive and that multimodal models lack visual understanding. We argue that this conclusion is partly an a"
     }
    ]
   },
@@ -66,60 +66,60 @@
    "label": "Alignment & fine-tuning",
    "items": [
     {
-     "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
-     "authors": "Engin Deniz Alpman et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41870",
-     "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six m"
+     "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+     "authors": "Nathalie Claire Chang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02443",
+     "summary": "We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. While optimization-based methods can reconstruct dynamic objects from real-world"
     },
     {
-     "title": "DiPACT: Distributional Preference Alignment Approach to Continual Quantum Material Characterization",
-     "authors": "Sankalp Pandey et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41308",
-     "summary": "Vision-language models enable instruction-guided localization and recognition of two-dimensional quantum material flakes in microscopy images. Characterizing the atomic layer counts of these flakes is essential for selecting candidates with the desired properties for next-generat"
+     "title": "Looking Back to Forget: Self-Anchored Unlearning Along the Generation Trajectory of Diffusion Language Models",
+     "authors": "Ruihao Pan et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02055",
+     "summary": "Masked diffusion large language models (dLLMs) have advanced rapidly and now perform competitively with autoregressive (AR) models. However, machine unlearning for dLLMs remains underexplored. Most existing unlearning methods are designed for AR models and may not transfer direct"
     },
     {
-     "title": "Unlearning Sycophancy Improves Machine Creativity in Large Language Models",
-     "authors": "Ying Ling et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41186",
-     "summary": "Large Language Models (LLMs) tend to echo users' preferred answers, leading to the sycophancy issue. This conversational habit inherently affects the diversity of generated content and restricts genuine machine creativity. Directly supervising models on creativity-oriented data o"
+     "title": "Language models don't add up identities",
+     "authors": "Nisarg Bhavsar",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01930",
+     "summary": "Researchers increasingly ask language models to answer surveys as members of demographic groups, especially the small intersections that real surveys sample poorly. We ask what a model does with two identities at once. The identity budget measures it: regress how far an intersect"
     },
     {
-     "title": "Teaching Pretrained Language Models to Abstain on Unseen Radio Signals via Complementary Candidate Lists",
-     "authors": "Ruixiang Zhang et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.40870",
-     "summary": "Open-set radio signal recognition requires classifying known modulation schemes while abstaining on unseen types. One of the main challenges lies in a fundamental supervision gap: when training, model selection, and calibration access only known classes, no example directly super"
+     "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+     "authors": "Simone Caldarella et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01883",
+     "summary": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desider"
     },
     {
-     "title": "ZoomLynx: Learning to Zoom In on What Matters",
-     "authors": "Wei Wei et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.40816",
-     "summary": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-language models may repeat uninformative zoom calls without correcting localization or recognizing when to stop. Existing a"
+     "title": "From Words to Hues: How LLM Representations Align with Human Colour-Naming Geometry",
+     "authors": "Rafique Ahmed et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01703",
+     "summary": "Colour provides a controlled domain for testing whether text-only language models recover structure derived from human colour perception without direct visual grounding. Colour naming data mapped onto a well-characterised perceptual space provide empirical estimates of colour-cat"
     },
     {
-     "title": "PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models",
-     "authors": "Chong Tian et al.",
-     "date": "2026-11-29",
-     "url": "https://arxiv.org/abs/2611.39813",
-     "summary": "Trustworthy serving of open-weight language models requires balancing truthfulness, safety, and confidence calibration. Weight-space merging navigates these trade-offs without retraining by interpolating a base checkpoint with an instruction-tuned or reasoning variant. Standard d"
+     "title": "Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation",
+     "authors": "Ruifeng Ren et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01649",
+     "summary": "Generative recommendation increasingly represents items with hierarchical Semantic IDs (SIDs) and formulates next-item prediction as autoregressive token generation. While pretrained large language models (LLMs) have shown strong potential for SID-based recommendation, how they e"
     },
     {
-     "title": "Generalizable Probes for Detecting Factual Correctness in LLMs",
-     "authors": "Smitali Bhandari et al.",
-     "date": "2026-11-29",
-     "url": "https://arxiv.org/abs/2611.39659",
-     "summary": "Language models are often reported to hallucinate factual information. Activation probes offer a lightweight way to detect them, yet probes trained on one benchmark often fail to generalize to others. In this work, we introduce a balanced four-class labelling scheme which improve"
+     "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+     "authors": "Zongcai Du et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01638",
+     "summary": "Full-song generation from lyrics and style descriptions requires audio tokens that are predictable over long sequences yet retain enough acoustic detail for high-fidelity stereo synthesis. To meet both requirements, we introduce the Dual-Objective Music Tokenizer (DoMT), a dual-c"
     },
     {
-     "title": "Guessing or Looking? Visual Evidence Tracing and Anchoring for Whole-Slide Pathology VLMs",
-     "authors": "Zhuo Chen et al.",
-     "date": "2026-11-29",
-     "url": "https://arxiv.org/abs/2611.39487",
-     "summary": "Whole-slide pathology questions often hinge on local tissue patterns, such as those distinguishing ductal from lobular breast carcinoma. Models compress gigapixel slides into a few visual tokens. Answer accuracy alone gives little indication of which tissue regions influenced a p"
+     "title": "Beyond Point-wise Matching: Diversity-Aware Data Selection for Instruction Tuning via Gradient Subspace Optimization",
+     "authors": "Jiyu Tian et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01578",
+     "summary": "Targeted data selection is crucial for improving the performance of instruction tuning. Existing gradient-based selection methods can effectively estimate sample importance, yet they suffer from either validation gradient distribution shift in influence estimation or the point-wi"
     }
    ]
   },
@@ -127,60 +127,60 @@
    "label": "Inference & serving",
    "items": [
     {
-     "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-     "authors": "Milad Aghajohari et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41862",
-     "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some eff"
+     "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+     "authors": "Minkyeong Jeon et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02447",
+     "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrec"
     },
     {
-     "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
-     "authors": "Ke Zhang et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41820",
-     "summary": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or"
+     "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+     "authors": "Prateek Humane et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02425",
+     "summary": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational "
     },
     {
-     "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
-     "authors": "Riccardo Zaccone et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41819",
-     "summary": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the difficulty of prediction. Progressive inferenc"
+     "title": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+     "authors": "Marc Neumann",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02368",
+     "summary": "The efficiency of decoder-only LLMs is routinely improved by making attention cheaper per token: reducing KV-cache size, restricting the receptive field, or replacing the attention operator. All of these leave the number of tokens flowing through the network unchanged, so the FFN"
     },
     {
-     "title": "From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs",
-     "authors": "Jiaqi Li et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41777",
-     "summary": "Streaming video Large Language Models (LLMs) attend to growing visual histories, increasing Key--Value (KV) cache and per-frame attention cost with video length and threatening real-time processing. Recent video LLMs introduce textual timestamps, which improve temporal grounding "
+     "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills",
+     "authors": "Weixing Wang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02283",
+     "summary": "LLM agents increasingly rely on long procedural skills: prompts packaging tool schemas and invocation instructions that consume extensive context on every request. KV-cache compaction promises to reclaim this budget by emitting a compacted KV prefix for unseen skills in a single "
     },
     {
-     "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
-     "authors": "Jincheng Xiong et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41722",
-     "summary": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: t"
+     "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+     "authors": "Lijie Yang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02036",
+     "summary": "Long-context reasoning and agentic workloads have made the key-value (KV) cache the dominant cost of LLM serving: it is re-read at every decoding step and grows with every generated token, bounding both decoding speed and concurrency. Compressing it pays off only if it combines h"
     },
     {
-     "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models",
-     "authors": "Shuxiao Xie et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41720",
-     "summary": "Prefix caching rarely hits when prompts share text chunks in varying orders. Position-independent caching (PIC) instead prefills each chunk separately offline, reuses these compiled KV caches at any position, and recomputes a small share of tokens online to restore cross-chunk at"
+     "title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
+     "authors": "Yunhao Wang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01990",
+     "summary": "Self-speculative decoding accelerates large language model inference with a low-cost drafter derived from the target model, avoiding separate training, storage, and deployment. Existing methods mainly target dense models and skip whole layers or modules, underusing the expert-lev"
     },
     {
-     "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
-     "authors": "Daehyeon Choi et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41446",
-     "summary": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries "
+     "title": "Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs",
+     "authors": "Haibo Hu et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01806",
+     "summary": "Autoregressive vision-language-action (VLA) models enable expressive trajectory planning for autonomous driving. However, sequential action-token generation introduces substantial inference latency. Our observations reveal opportunities for acceleration: near-term waypoints admit"
     },
     {
-     "title": "HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question",
-     "authors": "Qingsen Ma et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41395",
-     "summary": "Documents, codebases and agent histories are read long before their questions arrive and are then queried many times. Their memory may serve any later question. Compressing the KV cache before the questions keeps this memory small but loses the evidence. Storing the full cache ke"
+     "title": "AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection",
+     "authors": "Shanchen Pang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01782",
+     "summary": "KV cache compression reduces the memory footprint and memory-access overhead of long-context LLM inference while often preserving aggregate inference quality. Most existing methods rely on hand-crafted heuristics, such as accumulated attention scores or fixed positional rules, to"
     }
    ]
   },
@@ -188,60 +188,60 @@
    "label": "Retrieval & RAG",
    "items": [
     {
-     "title": "Conflict-Aware Retrieval-Augmented Generation: Knowledge Conflict Detection, Reranking, and Adaptive Context Selection",
-     "authors": "Alaa Zahweh et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41367",
-     "summary": "Retrieval-Augmented Generation (RAG) systems retrieve document chunks by semantic similarity alone, with no mechanism to detect when retrieved chunks contradict each other. We extend a conventional PDF-based RAG system with conflict detection at two pipeline stages: at ingestion "
+     "title": "GovernRAG: Governance of Retrieval and Response Generation",
+     "authors": "Madhav Sunil et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02208",
+     "summary": "Industrial maintenance assistants use Retrieval-Augmented Generation (RAG) to answer questions from equipment manuals, standard operating procedures, inspection reports, and troubleshooting records. Access-aware retrieval, document versioning, evidence tracking, grounding checks,"
     },
     {
-     "title": "SciChartAlign: Scientific Chart-Message Aligned Dataset and Applications",
-     "authors": "Hyeonseok Kang et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41210",
-     "summary": "A scientific chart both represents experimental data and serves as evidence for the message an author draws from it, so a chart, the evidence needed to reconstruct it, and the author-written finding it supports form one unit. Existing resources align only part of that unit: a pub"
+     "title": "Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining",
+     "authors": "Yingtao Fang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02053",
+     "summary": "Software changes are often initiated by Software Change Intentions (SCIs), expressed as brief natural-language statements. Developers must clarify these intentions by consulting project documents to recover the implementation context required for code changes. This process is tim"
     },
     {
-     "title": "Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search",
-     "authors": "Raghav Mittal et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41192",
-     "summary": "Approximate nearest neighbor (ANN) search is increasingly used to power retrieval-augmented generation (a.k.a. RAG) pipelines, which are used to ground LLMs in external data. To keep retrieval accurate, existing methods set the search effort of a query before it runs, with the go"
+     "title": "Evaluating Sparse, Dense, and Hybrid Retrieval-Augmented Generation for Sinhala Question Answering",
+     "authors": "Aneegha Thithiesha Mahabaduge et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01982",
+     "summary": "Retrieval-Augmented Generation (RAG) can improve question answering by providing language models with relevant external context, but its effectiveness for Sinhala remains underexplored. This study evaluates sparse, dense, and hybrid retrieval strategies for Sinhala question answe"
     },
     {
-     "title": "Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation",
-     "authors": "Xiaokun Yang et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41116",
-     "summary": "Retrieval-Augmented Generation (RAG) augments large language models with external knowledge, which in turn exposes their retrieval corpora to data poisoning risks. However, existing poisoning attacks exhibit limited effectiveness against RAG equipped with a reranker to enhance re"
+     "title": "How to Guide Relation-Free Graphs? Coverage-Aware Graph Retrieval-Augmented Generation via Syntax-Constrained Propagation",
+     "authors": "Jiyu Tian et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01979",
+     "summary": "Relation-free graph-based retrieval-augmented generation avoids complex relationship extraction and is crucial for improving large language model performance. However, while existing methods reduce offline indexing costs, they are prone to relation mismatch during graph propagati"
     },
     {
-     "title": "A Multi-Layer Reference-Free Completeness Framework for Retrieval Tuning in ESG KPI Extraction",
-     "authors": "Kianna Kazemi et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41053",
-     "summary": "Retrieval-augmented generation (RAG) systems for ESG KPI extraction depend strongly on retrieval settings such as chunk size and retrieval depth, but selecting these settings is difficult when ground-truth answers are unavailable at scale. This paper studies retrieval tuning in a"
+     "title": "Same Patient, Same Disease: One Anatomy-Aware Embedding for 2D-3D Brain MRI Retrieval",
+     "authors": "Anxin Guo et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01945",
+     "summary": "Retrieving relevant prior cases is a long-standing need in neuroimaging and increasingly the step that grounds retrieval-augmented medical AI in real patient data. For brain MRI, it serves two needs: finding earlier scans of the same patient, and finding other patients with a sim"
     },
     {
-     "title": "RetrACER: Multi-Session Navigation Memory for Efficient Lifelong Spatio-Temporal Reasoning",
-     "authors": "Bokeon Suh et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.40911",
-     "summary": "Robots that revisit an environment accumulate experiences that help answer questions about its past, such as whether a place is more crowded than on a previous visit or whether the robot used a different building entrance. Such questions require retaining observations across visi"
+     "title": "Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models",
+     "authors": "Haowen Wan et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01614",
+     "summary": "Equipping large language models (LLMs) with external knowledge through retrieval-augmented generation (RAG) has become standard for knowledge-intensive reasoning. Yet prevailing vector- and graph-based retrieval pipelines organize external corpora via semantic similarity or deter"
     },
     {
-     "title": "Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search",
-     "authors": "Zekai Wu et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.40712",
-     "summary": "Recent advances in multimodal retrieval-augmented generation (RAG) have increased the demand for efficient out-of-distribution (OOD) vector search, in which query and base vectors follow different distributions. Mainstream graph-based indexes perform well for in-distribution (ID)"
+     "title": "Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning",
+     "authors": "Zhenyu Li et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01396",
+     "summary": "Multimodal Large Language Models (MLLMs) excel at interpreting visible content within isolated images but face an irreducible observational horizon in physical environments when reasoning about occluded objects, out-of-field-of-view (out-of-FoV) surroundings, or multi-year urban "
     },
     {
-     "title": "Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation",
-     "authors": "Min-Young Yu et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.40458",
-     "summary": "Communication barriers between site managers and a growing foreign workforce are a serious safety risk on construction sites. General-purpose translation applications misread construction-specific terminology, including Japanese-derived site slang, and such errors can become a la"
+     "title": "Retrieval Fairness vs. Generation Fairness: An Analysis with Fair Ranking Data from NTCIR and TREC",
+     "authors": "Hanpei Fang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01339",
+     "summary": "Fairness in Information Retrieval (IR) is typically evaluated over retrieved rankings, but Retrieval-Augmented Generation (RAG) changes how retrieved information is ultimately presented to users. Recent work has shown that generation-stage fairness can differ from retrieval-stage"
     }
    ]
   },
@@ -249,60 +249,60 @@
    "label": "Agents",
    "items": [
     {
-     "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-     "authors": "Zisu Huang et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41901",
-     "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coh"
+     "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+     "authors": "John Lau et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02456",
+     "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, c"
     },
     {
-     "title": "The Emergence of Action Spaces in Reinforcement Learning",
-     "authors": "Dengzhe Hou et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41888",
-     "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as a"
+     "title": "WASD: Writing Agents Steer Dreams",
+     "authors": "Xi Lin et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02446",
+     "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface fo"
     },
     {
-     "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
-     "authors": "Donghua Zhang",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41883",
-     "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays "
+     "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+     "authors": "Minkyeong Jeon et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02447",
+     "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrec"
     },
     {
-     "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-     "authors": "Dong Chen et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41879",
-     "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where vi"
+     "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+     "authors": "Zezi Zeng et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02442",
+     "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to appro"
     },
     {
-     "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
-     "authors": "Ben Krause",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41874",
-     "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answeri"
+     "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+     "authors": "Xiaobo Chen et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02421",
+     "summary": "Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means the bug is fixed. We study one trap: a flagged exception handler in a function "
     },
     {
-     "title": "MExAS: Measuring Exhaustive Agentic Search",
-     "authors": "Lyuxin David Zhang et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41869",
-     "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer wi"
+     "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+     "authors": "Tarık Ege Bilsel et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02376",
+     "summary": "Recent advances in AI have enabled a new class of self-evolving agents capable of taking in multimodal inputs and feedback for continuous self-adaptation. However, studies have shown that they do not always evolve as intended, resulting in a deterioration of agent's trustworthine"
     },
     {
-     "title": "Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site",
-     "authors": "Keisuke Watanabe et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41860",
-     "summary": "When a person asks an AI assistant a question, the assistant may fetch a web page for that person and may then send the person to it. Site owners see both events in their logs, but to our knowledge prior studies count either crawler requests or referral traffic, not both on the s"
+     "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+     "authors": "Jiashi Lin et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02356",
+     "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we"
     },
     {
-     "title": "Distribution-Aligned M-Estimation",
-     "authors": "Yanqin Fan et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41857",
-     "summary": "We propose a distribution-aligned approach to M-estimation when externally generated surrogates are available. Our method provides a unified view of prediction-powered inference (PPI) and agentic economic modeling (AEM) through a common object: the conditional distribution of the"
+     "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+     "authors": "Akshat Choube et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02354",
+     "summary": "Autonomous post-training has the potential to reduce the manual effort required to adapt foundation models to specialized clinical tasks, but it must operate under practical deployment constraints common in healthcare, including restricted internet access, reliance on open-source"
     }
    ]
   },
@@ -310,60 +310,60 @@
    "label": "Optimisation",
    "items": [
     {
-     "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-     "authors": "Hongyi Tao et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41906",
-     "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite v"
+     "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+     "authors": "Devroop Kar et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02426",
+     "summary": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuits whose parameters must be trained remains unclear. We study island topology in "
     },
     {
-     "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
-     "authors": "Guy Levy et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41893",
-     "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a cha"
+     "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+     "authors": "Prateek Humane et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02425",
+     "summary": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational "
     },
     {
-     "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
-     "authors": "Dravyansh Sharma",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41887",
-     "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chvátal-Gomory cut"
+     "title": "TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information",
+     "authors": "Tinghan Ye et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02419",
+     "summary": "Predict-then-optimize maps a forecast to a decision, and the lowest prediction loss does not always yield the lowest decision cost. Much decision-relevant context arrives as text, such as news, customer reviews, and vulnerability reports. Embedding models and LLMs convert this te"
     },
     {
-     "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-     "authors": "Milad Aghajohari et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41862",
-     "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some eff"
+     "title": "The Cross-Entropy Gap: Scaling Laws for Sign Descent and Gradient Descent",
+     "authors": "Adélie Benhaim et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02334",
+     "summary": "Adam is currently one of the most used optimizers in deep learning, yet our understanding of why it performs well is incomplete. We investigate a simple setting, but one that is rich enough to explain the key advantage of sign-like algorithms such as Adam in the presence of heavy"
     },
     {
-     "title": "Optimal Learning of Logical Semantics from Data",
-     "authors": "Anagha Tiwari et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41815",
-     "summary": "A learner that induces logic programs from a template $L$ of $N$ candidate Horn clauses is handed the $2^N$ clause-sets $S\\subseteq L$, but most of them deduce the same facts. What it can actually learn is the set $Ω_L$ of realizable deductive closures, the distinct meanings (sem"
+     "title": "BlockDTW: Efficient, Parallel and Differentiable Time-Series Alignment for Neural Learning Systems",
+     "authors": "Alberto Zancanaro et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02276",
+     "summary": "Dynamic Time Warping (DTW) is a cornerstone technique for measuring similarity between time-series under temporal distortions, but its quadratic time and space complexity limits scalability, real-time deployment, and its use as a loss function in neural networks. Existing approxi"
     },
     {
-     "title": "Scaling Up Nonlinear Constraint Enforcement in Neural Networks via Adaptive Screening",
-     "authors": "Andrea Goertzen et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41793",
-     "summary": "Hard-constrained neural networks can provide fast surrogates for optimization and simulation problems, but iterative constraint-enforcement layers become costly when the number of constraints is large. To address this gap, we introduce Screened HardNet++, a nonlinear constraint-e"
+     "title": "Supervised Learning with Hidden Correspondences",
+     "authors": "August Chen et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02241",
+     "summary": "Standard supervised learning pairs every input with a label. In many applications, however, these links are often lost or withheld due to privacy constraints or unaligned database merges, while side information still restricts the possible links. We introduce a general model of l"
     },
     {
-     "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
-     "authors": "Junchen Liu et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41781",
-     "summary": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates t"
+     "title": "Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems",
+     "authors": "Si-Yang Liu et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02229",
+     "summary": "Large-scale pretraining has enabled foundation models to acquire transferable generative capabilities. Complementing content generation, prediction aims to infer unknown outcomes from observed data and constitutes a fundamental capability of intelligent systems. We present Lattic"
     },
     {
-     "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
-     "authors": "Matthias Heyrman et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41771",
-     "summary": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and mod"
+     "title": "STORK: STeps Or Reduced-precision Kernels?",
+     "authors": "Arnab Sanyal et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02199",
+     "summary": "A deployed diffusion model is rarely the model that was trained: quantization, pruning or distillation make it an approximate denoiser, yet it still samples on the schedule tuned for the full-precision (FP) model. We ask whether such a denoiser needs its own schedule, and whether"
     }
    ]
   },
@@ -371,60 +371,60 @@
    "label": "Generative & multimodal",
    "items": [
     {
-     "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-     "authors": "Xu He et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41909",
-     "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors,"
+     "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+     "authors": "Runyi Yang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02454",
+     "summary": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn"
     },
     {
-     "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
-     "authors": "Junyuan Xiao et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41907",
-     "summary": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that "
+     "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+     "authors": "Shangye Song et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02451",
+     "summary": "Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avoid this by running a shared group of blocks several times per sampling step. However, their sampling remains slow, since every step runs the full network, inclu"
     },
     {
-     "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
-     "authors": "Shu Han et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41903",
-     "summary": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion"
+     "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+     "authors": "Minkyeong Jeon et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02447",
+     "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrec"
     },
     {
-     "title": "It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models",
-     "authors": "Giorgos Petsangourakis et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41864",
-     "summary": "Latent diffusion models increasingly exploit semantic representations from vision foundation models to improve image generation. Yet models that jointly generate these representations alongside VAE latents discard them at decoding time, reconstructing images from the latents alon"
+     "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+     "authors": "Guian Fang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02439",
+     "summary": "Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existing approaches fall into two families: one directly produces non-editable raster images, while the other generates vector code but asks the model to predict absol"
     },
     {
-     "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
-     "authors": "Yifei Dong et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41827",
-     "summary": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, w"
+     "title": "Reason2Relight: Relighting Gaussian Scenes with VLM Priors",
+     "authors": "Jonathan Schmidt et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02417",
+     "summary": "We introduce Reason2Relight, a method that converts any existing 3D Gaussian scene into a relightable representation by inferring materials through vision-language reasoning instead of inverse rendering. Recovering PBR materials from images is highly ambiguous. Inverse rendering "
     },
     {
-     "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
-     "authors": "Hang Ye et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41803",
-     "summary": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain contact with the corr"
+     "title": "Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call",
+     "authors": "Yatharth Agarwal et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02382",
+     "summary": "Name-free 3D visual grounding identifies objects from descriptions of their function, spatial relations, or viewpoint without explicitly naming their categories. Unlike conventional single-object grounding, a description may refer either to all instances of a kind or to specific "
     },
     {
-     "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
-     "authors": "Siyuan Hu et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41797",
-     "summary": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both"
+     "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
+     "authors": "Matheus V. Todescato et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02323",
+     "summary": "Zero-shot image classification approaches based on vision-language models (VLMs) typically follow the inductive inference paradigm, treating test samples independently. To compensate for the lack of labeled data, a growing body of work instead leverages information from the entir"
     },
     {
-     "title": "StairDrop: Hierarchical Token Dropping for Diffusion Transformers",
-     "authors": "Bingshuo Qian et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41748",
-     "summary": "Diffusion transformers generate high-quality images, but training them is expensive, since every block processes every image token. Token dropping reduces this cost by letting only part of the tokens through the middle of the network during training, and existing methods do so in"
+     "title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration",
+     "authors": "Sreehari Rajan et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02234",
+     "summary": "Given a single image of a room and a text prompt, producing a 3D motion sequence of a virtual person performing the described action is out of reach for existing methods. Scene-conditioned methods need hours of paired (scene, motion, language) capture. Zero-shot methods need a pr"
     }
    ]
   },
@@ -432,60 +432,60 @@
    "label": "Reinforcement learning",
    "items": [
     {
-     "title": "The Emergence of Action Spaces in Reinforcement Learning",
-     "authors": "Dengzhe Hou et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41888",
-     "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as a"
+     "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+     "authors": "Ruixiang Zhang",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02448",
+     "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. S"
     },
     {
-     "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-     "authors": "Milad Aghajohari et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41862",
-     "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some eff"
+     "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+     "authors": "Devroop Kar et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02426",
+     "summary": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuits whose parameters must be trained remains unclear. We study island topology in "
     },
     {
-     "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
-     "authors": "Matthias Heyrman et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41771",
-     "summary": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and mod"
+     "title": "A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization",
+     "authors": "Nam H. Le",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02327",
+     "summary": "Large language models are improved after pretraining by reinforcement learning against verifiable rewards and by iterated distillation of their own reasoning traces. Whether this post-training creates capability or only sharpens what the base model already contains is debated alm"
     },
     {
-     "title": "Knowing is not using: controlling reactivity in a repeated trust game",
-     "authors": "Veronica Sanz",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41293",
-     "summary": "An internal representation can track a changing environment accurately without driving a commensurate change in behavior. Here, we demonstrate this decoupling in a repeated trust game and show how targeted interventions increase behavioral reactivity by unlocking the policy's use"
+     "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+     "authors": "Runguo Li et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02142",
+     "summary": "Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it erodes a property users value as much as quality: variety. After RL tuning, the images for one prompt converge on one composition; on SD3.5-Medium tuned "
     },
     {
-     "title": "Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies",
-     "authors": "Mehmet Turan Yardımcı",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41246",
-     "summary": "Some tasks cannot be solved from the current camera image: a robot that boils an egg has to know how long the egg has been in the water. A vision-language-action (VLA) policy has a vision-language model (VLM) and an action head that outputs the actions. The VLM can keep such hist"
+     "title": "Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning",
+     "authors": "Runguo Li et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02058",
+     "summary": "Reinforcement learning for large language models draws its rollouts from an inference engine that runs older weights at lower precision than the trainer, so every update is off-policy. Existing corrections each repair one failure and expose another: truncated importance sampling "
     },
     {
-     "title": "Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies",
-     "authors": "Mehmet Turan Yardımcı",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41235",
-     "summary": "A robot may work in the same environment for years and will meet tasks that its pretraining never covered. Online reinforcement learning (RL) can teach such tasks from the robot's own experience. The usual way to explore injects noise into the sampling of the actions. This noise "
+     "title": "Deep Hilbert--Galerkin Methods for Partially Observed Stochastic Control",
+     "authors": "Jackson Hebner et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02035",
+     "summary": "We develop a deep Hilbert--Galerkin method (DHGM) for partially observed stochastic control problems (i.e. partially observed Markov decision processes with continuous time and state spaces). These problems frequently arise in fields such as engineering, finance, and statistics, "
     },
     {
-     "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
-     "authors": "Jingdi Lei et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41224",
-     "summary": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they"
+     "title": "Delivered Sooner: Learned Brevity Travels With a Reasoning Model's Feed-Forward Weights",
+     "authors": "Alexander Boesgaard Lorup",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01699",
+     "summary": "We trained Concise-9B from Qwen3.5-9B to stop thinking once its answer is fixed. Because we hold both checkpoints, we can move trained weights between them in both directions. The feed-forward (MLP) update carries the learned brevity both ways: copied into the parent, it recovers"
     },
     {
-     "title": "Abstractions for Scaling Reinforcement Learning in JAX",
-     "authors": "Noah Farr",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41000",
-     "summary": "Reinforcement learning (RL) is no longer confined to games and simulated control but has become central to the post-training of large language and vision-language-action models. We present boonta, a distributed RL library in JAX that unifies these settings under one set of abstra"
+     "title": "TARS: Transferable Assembly of Reusable Subtasks via Reinforcement Learning",
+     "authors": "Namgi Kim et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01269",
+     "summary": "We introduce TARS (Transferable Assembly of Reusable Subtasks), a reinforcement learning-based approach that enables Vision-Language Models (VLMs) to solve complex problems by dynamically assembling sequences of reusable, format-verifiable subtasks. To address the scarcity of sup"
     }
    ]
   },
@@ -493,60 +493,60 @@
    "label": "Classical ML & stats",
    "items": [
     {
-     "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-     "authors": "Hongyi Tao et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41906",
-     "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite v"
+     "title": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
+     "authors": "Felix Baastad Berg et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02402",
+     "summary": "Geometric statistics often change when networks grok, but a global measurement does not show whether the classes moved apart or the geometry within classes changed. We separate these effects by writing each activation as a class centroid (the class mean) plus a within-class resid"
     },
     {
-     "title": "Security Fix Dynamics: the Case of the Linux Kernel",
-     "authors": "Nicholas CL Beale",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41856",
-     "summary": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of fixes, the rate at which code of a given age is found to need fixi"
+     "title": "Geodesic Tensor Diffusion for Estimation of the Local Riemannian Metric in Machine Learning",
+     "authors": "Alexandre L. M. Levada",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02345",
+     "summary": "Distances are the raw material of nearest-neighbour search, clustering, kernel methods and graph-based learning, yet the Euclidean distance between two data points can be badly misleading when the data lie on a curved, folded or non-uniformly sampled manifold. The object that tel"
     },
     {
-     "title": "Debiasing Sketched Ridge Regression: A Functional Estimation Perspective",
-     "authors": "Yucong Liu et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41765",
-     "summary": "We study sketched ridge regression through the lens of functional estimation. The sketched solution is a plug-in estimator of a nonlinear function of a second-moment/covariance matrix. Within this framework, we analyze two classical bias-reduction principles---iterative bootstrap"
+     "title": "Alignment and Convergence Analyses of Gradient Flow in Two-Layer Convolutional Neural Networks",
+     "authors": "Wang Xiang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02304",
+     "summary": "Understanding why gradient-based training of neural networks learns to extract signal and ignore noise remains a central open problem in deep learning theory. We take a step toward this goal by analyzing the gradient-flow dynamics of two-layer ReLU convolutional networks with sum"
     },
     {
-     "title": "Are AI Watermarks Valid?",
-     "authors": "Nghi Dao et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41706",
-     "summary": "Watermarking has emerged as a promising approach to identifying AI-generated content with statistically rigorous control over false-positive rates (FPR). In this work, we show that existing watermarks often fail to achieve their advertised control. First, many watermarking scheme"
+     "title": "Velocity Re-estimation Amplifies Motion Forecasting Errors under Tracking Noise",
+     "authors": "Shaoyue Feng et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02303",
+     "summary": "Motion forecasting benchmarks often use offline-refined agent histories, whereas deployed systems rely on online tracking. Using Motion Transformer (MTR) on the Waymo Open Motion Dataset, we investigate how velocity re-estimation amplifies tracking errors in motion forecasting. W"
     },
     {
-     "title": "Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret",
-     "authors": "Michele Viola",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41627",
-     "summary": "Simulators, world models, translation metrics and language-model judges stand in for expensive real outcomes. Their agreement with those outcomes is usually reported as one correlation, and read as license to choose: SIMPLER's repository offers its simulator, validated by a corre"
+     "title": "Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis",
+     "authors": "Joshua Ward et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02259",
+     "summary": "Large Language Models (LLMs) have recently been shown to be excellent generators of tabular synthetic data for small training datasets through in-context learning. Privacy audits of tabular synthetic data, however, largely rely on Membership Inference Attacks (MIAs) that search f"
     },
     {
-     "title": "A Partial Correlation Spike-and-Slab Estimator for Sparse Gaussian Graphical Models",
-     "authors": "Bautista Arenaza et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41577",
-     "summary": "We propose the partial correlation spike-and-slab (PCSS) estimator of a sparse Gaussian graphical model, which places a spike-and-slab prior on the partial correlations. Because partial correlations are bounded, the slab can be uniform, leaving a single hyperparameter, while the "
+     "title": "STORK: STeps Or Reduced-precision Kernels?",
+     "authors": "Arnab Sanyal et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02199",
+     "summary": "A deployed diffusion model is rarely the model that was trained: quantization, pruning or distillation make it an approximate denoiser, yet it still samples on the schedule tuned for the full-precision (FP) model. We ask whether such a denoiser needs its own schedule, and whether"
     },
     {
-     "title": "Hardness of Learning Juntas and Decision Trees from Subexponential LWE",
-     "authors": "Gal Vardi",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41514",
-     "summary": "We prove time lower bounds for learning juntas and decision trees under quantitative hardness assumptions on learning with errors (LWE). Our bounds hold in the distribution-free realizable PAC model, even for improper learners. Assuming that, for some fixed $β\\in(1/2,1)$, LWE in "
+     "title": "Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models",
+     "authors": "Tomoya Wakayama et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02128",
+     "summary": "Hierarchical Bayesian inference often requires repeating expensive integrations over group-specific local parameters whenever data groups are added, removed, or recombined, or when hyperpriors are revised. This paper introduces Coherent Amortized Marginal Evidence Learning (CAMEL"
     },
     {
-     "title": "Nonlinear Representation Learning in Deep Generative Models for Out-of-distribution Generation",
-     "authors": "Bryon Aragam et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41411",
-     "summary": "We show how commonly used deep generative models, when trained on sufficiently diverse data from multiple environments, are capable of out-of-distribution generation. The model we study uses ReLU architectures, does not impose similarity conditions between training and testing en"
+     "title": "Beyond Fisher Information: The Geometry of Computational Recoverability",
+     "authors": "Mojtaba Soltanalian",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02099",
+     "summary": "Can experiments with identical Fisher information differ in how reliably a learning algorithm recovers a signal? Yes: Fisher information measures the response to small parameter changes, while training compares predictions that may be far apart. For Gaussian measurements of polyn"
     }
    ]
   },
@@ -554,60 +554,60 @@
    "label": "Edge AI",
    "items": [
     {
-     "title": "StreamHD: A Streaming FPGA Architecture for Graph Classification with Hyperdimensional Computing",
-     "authors": "Jebacyril Arockiaraj et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41866",
-     "summary": "Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications. Hyperdimensional Computing (HDC) is a brain-inspired computing paradigm that encodes input features into low-precision, high-dimensional vectors with simple"
+     "title": "Ideal or classical? An IQP-based test for quantum processors",
+     "authors": "Petr Ptáček et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02387",
+     "summary": "Quantum processors now approach 100-200 qubits, are expected to become fault-tolerant in this regime, and are mostly accessed as cloud services. This raises a practical question for the near future: how can a classical client check that a remote device behaves like an ideal quant"
     },
     {
-     "title": "exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs",
-     "authors": "Fabian Langkabel et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41837",
-     "summary": "The density matrix renormalization group (DMRG) is the method of choice for large active spaces in strongly correlated molecules. We present exa-dmrg, an open-source DMRG program that scales to hundreds of GPUs or thousands of CPU cores. The accuracy of DMRG is set by the bond di"
+     "title": "Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization",
+     "authors": "Tsung-Han Tsai et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02384",
+     "summary": "Diamond has attracted significant attention for high-performance electronic devices owing to its exceptional electrical and thermal properties. However, integrating diamond with other wide-bandgap semiconductors remains challenging due to lattice and thermal-expansion mismatches."
     },
     {
-     "title": "Dynamic range extension of an inverse weak value tiltmeter",
-     "authors": "Benjamin A. Baldwin et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41834",
-     "summary": "We present an investigation into a practical method of extending the dynamic range of an inverse weak value tiltmeter. The investigation is done using a Mach-Zehnder-based, inverse weak value tiltmeter. The tilt information is mapped onto a relative phase-shift between the beam p"
+     "title": "Image Robotic Auto-photographing System for Remote Visual Train Bogie Inspection: A Multi-Environment Gaze-Speed and 3D Clustering Approach",
+     "authors": "Nobuaki Aoki et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02379",
+     "summary": "We propose a multi-environment motion-teaching approach for a robotic auto-photographing system designed to replicate an inspector's viewpoint during remote visual inspection of train bogies. The system utilizes a head-mounted device (HMD) to record the inspector's gaze points an"
     },
     {
-     "title": "A quantum store-and-forward switch achieving order-of-magnitude throughput gains from combining logical ebits on atom-cavity arrays",
-     "authors": "Willers Yang et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41826",
-     "summary": "Fault-tolerant application scale quantum (FASQ) computation requires a quantum error correcting code (QECC) to reach target fidelity, yet quantum networks are built to route physical entangled pairs (ebits), with each logical qubit costing a couple to over hundreds of physical eb"
+     "title": "Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs",
+     "authors": "Yun-Tang Chang et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02371",
+     "summary": "Confidential Virtual Machines (CVMs) are increasingly deployed to secure proprietary workloads and data in multi-tenant cloud environments. However, the Trusted Computing Base (TCB) of CVMs includes a complex and potentially buggy kernel network stack, in which any vulnerability "
     },
     {
-     "title": "Spin-selective tunneling in altermagnetic quantum dots",
-     "authors": "Andrea Maiani et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41821",
-     "summary": "Spin-based electronic devices rely on the generation and manipulation of spin-polarized currents, where spin selectivity is a key ingredient. In this work, we demonstrate that a quantum dot (QD) defined in an altermagnet acts as an ideal spin-selective element: the two spins are "
+     "title": "Low-Density InAs/InP Quantum Dots for Short-Wave Infrared (SWIR) Single-Photon Sources: Density and Wavelength Control by MOVPE Growth Parameters",
+     "authors": "Jan Mikołaj Śmigiel et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02342",
+     "summary": "Controlled quantum dot density and emission wavelength are key to integrating epitaxial single-photon emitters into telecom nanophotonic devices. InAs/InP quantum dots (QDs) are grown by metalorganic vapor-phase epitaxy (MOVPE) in the Stranski-Krastanov growth mode using two nomi"
     },
     {
-     "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
-     "authors": "Dimitrios Andreakis et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41807",
-     "summary": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-const"
+     "title": "Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips",
+     "authors": "Richard Soref",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02299",
+     "summary": ": This paper proposes and analyzes significant new applications of AlGaN/sapphire photonic integrated circuits (PICs) and optoelectronic integrated chips that operate within the UV wavelength range that extends from 210 nm to 400 nm. Experimental work has already established that"
     },
     {
-     "title": "Performance of the first FBK DC-RSD1 production",
-     "authors": "A. Cassese et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41805",
-     "summary": "The DC Resistive Silicon Detector (DC-RSD) is based on thin LGAD sensors with a resistive DC-coupled readout, providing internal gain and intrinsic charge sharing. This architecture enables excellent 4D tracking capabilities while maintaining reduced granularity. The first produc"
+     "title": "Shape-Engineered Field-Free Voltage-Controlled Magnetic Tunnel Junction Entropy Source",
+     "authors": "Jordan Athas et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02180",
+     "summary": "Compact physical random number generators are important for hardware security, probabilistic algorithms, and emerging unconventional computing systems. Voltage-controlled magnetic tunnel junctions (V-MTJs) offer a route to low-energy, time-gated entropy generation, but previous i"
     },
     {
-     "title": "GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring",
-     "authors": "Amy F. Brown et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41752",
-     "summary": "Efficient and accurate characterization of the Hamiltonian of a network of interconnected qubits is essential for calibration, control, error correction, and quantum algorithms. As qubit counts grow, serial approaches to spectroscopy and calibration become inefficient and less re"
+     "title": "Nernst Collapse and Finite Thermopower in a Phase-fluctuating Bose Metal",
+     "authors": "Dong Qiu et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02162",
+     "summary": "Decoherence in superconducting systems limits device performance and remains central to understanding the pseudogap and anomalous metallicity near quantum criticality. Recent experiments have identified an elusive Bose metal near the superconductor-insulator transition, in which "
     }
    ]
   },
@@ -615,60 +615,60 @@
    "label": "Distributed systems",
    "items": [
     {
-     "title": "Optimal Signature-Free Consensus Made Simple",
-     "authors": "Antonio J. Fernández-Pinto et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41761",
-     "summary": "A recent wave of Byzantine fault-tolerant consensus protocols has aimed to minimize reliance on expensive cryptographic primitives, such as digital signatures. Such protocols are attractive in practice, as they operate under minimal trust assumptions and remain secure in future p"
+     "title": "Deterministic Gossiping and Sparse Reporting in Directed Radio Networks",
+     "authors": "Qin Xin",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02355",
+     "summary": "We study deterministic gossiping with unrestricted packets in strongly connected directed radio networks with unknown topology and no collision detection. For polynomially bounded identifiers, our protocol bounds the round count by the smaller of the four-thirds power of the stat"
     },
     {
-     "title": "CES: A Validated, Reproducible, and Scalable Simulator for the Edge-Cloud Continuum",
-     "authors": "Nam Do et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41387",
-     "summary": "Evaluating edge-cloud systems on real hardware across many workloads and network conditions is expensive and hard to repeat. Discrete-event simulators offer a practical alternative, yet existing continuum simulators are rarely validated against physical systems, seldom verify rep"
+     "title": "Robust Binary-Compressed Communication in Distributed Learning and the Optimality of SignSGD",
+     "authors": "Hallison Paz et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02170",
+     "summary": "Large-scale machine learning (ML) models are often trained in a distributed fashion, bringing in classic distributed computing problems such as network bandwidth and fault tolerance. Bridging compression and robustness in distributed learning remains underexplored. Binary compres"
     },
     {
-     "title": "Monotonicity Under Federated Aggregation: Measuring, Enforcing and Auditing Domain Constraints",
-     "authors": "Md. Ashraful Kabir Alif et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41279",
-     "summary": "Models for credit, health and criminal-justice decisions are often required to move in a known direction with key features: a larger loan should not raise the chance of a \"good\" credit rating, and more prior offences should not lower predicted risk. We study how such monotonicity"
+     "title": "API-driven Physical Prototypes",
+     "authors": "Axel Sauer et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01757",
+     "summary": "Virtual prototyping has become a cornerstone of modern HW/SW co-design, enabling early software development and system evaluation without relying on physical hardware. However, virtual prototypes reach their limits in scenarios where no cycle-accurate model is available, simulati"
     },
     {
-     "title": "Lattice: Alleviating the Shared-Channel Bottleneck in Solid-State Drives to Enable Scalable In-Flash Processing",
-     "authors": "Rakesh Nadig et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41132",
-     "summary": "Data-intensive applications spend significant time and energy moving large volumes of data between storage, memory, and processing units. In-flash processing (IFP) reduces these costs by computing inside NAND flash chips, where datasets reside. Prior IFP techniques distribute com"
+     "title": "Asymptotically Round- and Communication-Optimal Byzantine Broadcast under a Dishonest Majority from a New Extension Protocol",
+     "authors": "Pierre Civit et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01626",
+     "summary": "Byzantine Broadcast (BB) enables $n$ mutually distrustful processes to agree on the same $L$-bit input of a designated source, despite up to $t>0$ Byzantine failures. It is one of the most fundamental primitives in secure distributed computing. Its parallel composition can solve "
     },
     {
-     "title": "IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving",
-     "authors": "Yuzheng Wang et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41127",
-     "summary": "Sparse attention reduces attention computation by attending to only a small subset of historical tokens. However, the indexer introduced to score all historical tokens still requires HBM storage that grows linearly with sequence length. In long-context serving scenarios, we find "
+     "title": "An Autonomous Power-of-Two-Choices Layer-4 Load Balancer for Programmable Switching ASICs",
+     "authors": "Ting-Ching Hung et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01561",
+     "summary": "Switch-based Layer-4 load balancers achieve line rate by hashing the five-tuple to a backend, but a hash cannot observe how long a flow lives or how many sessions a server already carries. Under the heavy-tailed flow sizes of datacenters this produces persistent imbalance. Least-"
     },
     {
-     "title": "AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays",
-     "authors": "Yunfan Cui et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41045",
-     "summary": "Growing demand for LLM inference increases GPU energy consumption and serving costs. The most energy-efficient GPU frequency varies with the serving load, and a frequency change can take effect after the workload has shifted again. We present Adaptshift, an iteration-level GPU fr"
+     "title": "Effective Parallel Discrete Event Simulation on NUMA Machines through Ubiquitous Simulation-Object State",
+     "authors": "Francesco Quaglia",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01528",
+     "summary": "One of the characteristics of modern multiprocessor machines is Non-Uniform-Memory-Access (NUMA). It has been integrated in the chipset in order to enable scalability of memory accesses by different CPUs to different RAM zones, in particular the NUMA-local ones. At the same time,"
     },
     {
-     "title": "From Sequential to Dataflow: Formally-verified Compilation for Concurrent and Distributed Architectures",
-     "authors": "Sebastian Ertel et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.40888",
-     "summary": "On serverless cloud platforms, an application consists of many functions that communicate through the network, which makes it hard to debug, monitor and verify. A growing line of work therefore lets developers write a sequential, imperative program and compiles it into a distribu"
+     "title": "Distributed MoE Pretraining with DiLoCo: Routing Stability Under Infrequent Synchronization",
+     "authors": "Esther Xin",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01273",
+     "summary": "Training a large model across many machines is often limited by how much those machines can talk to each other. Low-communication methods such as DiLoCo let each worker train on its own for many steps and only then average what the workers have learned. Mixture-of-Experts (MoE) m"
     },
     {
-     "title": "No Decision Without a Record: Fail-Closed Evidence Completeness and Its Cost in an Agent Policy Decision Point",
-     "authors": "Animesh Shaw",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.40782",
-     "summary": "AI agents act through tool calls. A governance layer decides whether each call may run and keeps a tamper-evident record of the decision. Tamper evidence does not imply completeness: a hash chain that has lost its newest entries still verifies. We measure whether such a record st"
+     "title": "AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k",
+     "authors": "Dongfang Zhao",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.01233",
+     "summary": "Trainable sparse attention reduces long-context inference cost by using a multi-head indexer to select a fixed number of keys k per query in each layer. The indexer still scores every preceding key with a uniform head count, making long prefill compute-intensive, and its score ma"
     }
    ]
   },
@@ -676,172 +676,172 @@
    "label": "Algorithms",
    "items": [
     {
-     "title": "Complete $0.6477$-EFX Allocations in Strongly Polynomial Time",
-     "authors": "Vishwa Prakash HV",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41829",
-     "summary": "We show that a complete $α$-EFX allocation always exists for agents with non-negative additive valuations, where $α\\approx 0.647799$ is the unique real root of $2x^3-2x^2+2x-1=0$. This improves upon the previously known guarantee of $(\\sqrt{5}-1)/2$ for an arbitrary number of age"
+     "title": "Graph Minor Decomposition in Almost-Linear Time",
+     "authors": "MohammadTaghi Hajiaghayi et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02453",
+     "summary": "The Robertson--Seymour structure theorem describes every graph excluding a fixed minor as a tree of graphs that are almost embeddable in surfaces. We give a deterministic almost-linear-time algorithm for constructing the full decomposition, including the surface embeddings, apex "
     },
     {
-     "title": "Edge-Colored Clustering with Soft-Penalized Node Deletions",
-     "authors": "Abhinav Sairam et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41816",
-     "summary": "Given an edge-colored hypergraph, the edge-colored clustering (ECC) problem seeks to delete a minimum number of edges in order to remove conflicts, i.e., overlapping edges of different colors. This provides a framework for clustering data based on categorical group interactions. "
+     "title": "Weighted Steiner Tree in Subexponential Time",
+     "authors": "MohammadTaghi Hajiaghayi et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02338",
+     "summary": "We give the first algorithm for Steiner Tree with edge costs whose running time is subexponential in the number $n$ of vertices on graphs of any density. For integer costs of up to $n^{1/4}/2$ bits, a deterministic algorithm finds an optimal Steiner tree in time $2^{O(n\\log\\log n"
     },
     {
-     "title": "Prism Tables: Improving Time-Memory Tradeoffs for Function Inversion",
-     "authors": "Moni Naor et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41810",
-     "summary": "We introduce prism tables, which improve the time-memory tradeoff for inverting a function $f\\colon[N]\\to[N]$ by a factor of $\\log N$. For a random function, it gives $TM^2=O(N^2/\\log N)$, the first asymptotic improvement on Hellman's classical 1980 tradeoff of $TM^2=O(N^2)$. Her"
+     "title": "Removing Spanning Trees Better Than Nash-Williams",
+     "authors": "Nathan Klein et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02321",
+     "summary": "A conjecture of Pritchard states that every $k$-edge-connected graph $G$ contains a spanning tree whose deletion only decreases the edge connectivity of $G$ by $o(k)$. We give a constructive proof of this conjecture: we show that a spanning tree can be found whose deletion reduce"
     },
     {
-     "title": "Beyond the Quadratic Barrier for Multidimensional Grid Range Problems",
-     "authors": "Filippo di Gravina et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41763",
-     "summary": "We give truly subquadratic algorithms for two-dimensional Grid Range problems with sum queries and non-distributive updates. For chmax updates, we obtain deterministic $N^{22/13+o(1)}$ offline time under a square matrix multiplication exponent of $9/4$, and $\\widetilde{O}(N^{7/4}"
+     "title": "Approximating the Geometric Graph Distance: A Metric Relaxation, an Approximation Scheme, and Hardness",
+     "authors": "Vitaliy Kurlin et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02301",
+     "summary": "The geometric graph distance (GGD) compares graphs embedded in a Euclidean space--molecules, road networks, line drawings--by matching their vertices and charging vertex displacements and changes of edge length. It is a metric on graphs without isolated vertices, and it is NP-har"
     },
     {
-     "title": "Deterministic Approximate Counting Beyond Bounded Degree",
-     "authors": "Yitong Yin et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41741",
-     "summary": "We develop a method for deterministic approximate counting on graphs without degree restrictions. For the hardcore and zero-field Ising models, our method improves the previous deterministic running-time bounds from quasipolynomial to polynomial time on general graphs. In their t"
+     "title": "Tight Bounds for Distributed Norm Estimation",
+     "authors": "David P. Woodruff et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02270",
+     "summary": "We study distributed norm estimation, where the goal is to output a $(1+\\varepsilon)$-approximation to the $L_p$ norm of a dataset distributed across $k$ servers. Prior work has settled the communication complexity of the problem in the number $k$ of servers and the accuracy para"
     },
     {
-     "title": "List coloring in hereditary classes of ordered graphs, revisited",
-     "authors": "Paweł Rafał Bieliński et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41689",
-     "summary": "For a fixed positive integer $k$, in the List $q$-Coloring problem, we are given a graph $G$ whose every vertex $v$ is equipped with a list $L(v)\\subseteq \\{1,\\ldots,q\\}$, and the task is to determine whether there exists a proper coloring that respects the lists $L$. Hajebi, Li,"
+     "title": "Online Demand Strip Packing: Absolute and Asymptotic Guarantees",
+     "authors": "Sebastian Bruchhold et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02216",
+     "summary": "In the Demand Strip Packing problem (DSP), we are given a finite set of tasks, each characterized by a specific duration and energy demand. These tasks need to be scheduled non-preemptively within a given time frame while minimizing the peak demand: the maximum amount of energy c"
     },
     {
-     "title": "Space-Optimal Spanning Tree Algorithms in Bounded-Deletion Streams",
+     "title": "Dimension-Free $\\ell_2^2$-Sampling Algorithms for Eigenvalue Estimation",
+     "authors": "Nicolas Menand et al.",
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02178",
+     "summary": "We study the problem of estimating the eigenvalues of a symmetric matrix $A \\in \\mathbb{R}^{n \\times n}$ to an additive error $\\varepsilon\\|A\\|_F$ with constant probability, given query access to the entries of $A$ and access to the squared row norms. We give an algorithm which q"
+    },
+    {
+     "title": "A Space Separation for Single-Pass DFS Trees in Insertion-Only and Turnstile Streams",
      "authors": "Tsun-Ming Cheung et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41602",
-     "summary": "We determine the optimal single-pass space complexity of computing a spanning forest of an $n$-vertex simple graph in a stream of edge insertions and at most $k$ deletions. For $1\\le k\\le n^2$ and any fixed failure probability $0<δ\\le 1/3$, the optimal randomized space is $Θ_δ(n\\"
-    },
-    {
-     "title": "Quantum Speedups for Integer Linear Programming",
-     "authors": "Brandon Augustino et al.",
-     "date": "2026-11-30",
-     "url": "https://arxiv.org/abs/2611.41559",
-     "summary": "We give a quantum algorithm for integer linear programming (ILP), which, given a rational matrix $A$ with $n$ columns and a rational vector $b$, asks to find $x\\in\\mathbb{Z}^n$ with $Ax\\leq b$, or show that none exists. For input length $L$ and any fixed failure probability, it u"
+     "date": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02143",
+     "summary": "We establish a separation between insertion-only and turnstile streams for constructing a depth-first search (DFS) tree of an $n$-vertex undirected graph in a single pass. In insertion-only streams, a deterministic algorithm uses $O(n^{3/2}\\log n)$ bits, whereas in turnstile stre"
     }
    ]
   }
  },
  "trending": [
   {
-   "title": "When Does Temporal Grounding Help Video Reasoning?",
-   "authors": "Yan Shu et al.",
-   "date": "2026-11-27",
-   "url": "https://arxiv.org/abs/2611.37452",
-   "hf": "https://huggingface.co/papers/2611.37452",
-   "upvotes": 66,
-   "summary": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we ca"
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "authors": "Zezi Zeng et al.",
+   "date": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "hf": "https://huggingface.co/papers/2612.02442",
+   "upvotes": 140,
+   "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to appro"
   },
   {
-   "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
-   "authors": "Yi Wang et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.40972",
-   "hf": "https://huggingface.co/papers/2611.40972",
-   "upvotes": 55,
-   "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether "
+   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+   "authors": "Muzhao Tian et al.",
+   "date": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.02431",
+   "hf": "https://huggingface.co/papers/2612.02431",
+   "upvotes": 62,
+   "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better o"
   },
   {
-   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-   "authors": "Xu He et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41909",
-   "hf": "https://huggingface.co/papers/2611.41909",
-   "upvotes": 52,
-   "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors,"
+   "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "authors": "Jiashi Lin et al.",
+   "date": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.02356",
+   "hf": "https://huggingface.co/papers/2612.02356",
+   "upvotes": 57,
+   "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we"
   },
   {
-   "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
-   "authors": "Qinglong Zhang et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.40926",
-   "hf": "https://huggingface.co/papers/2611.40926",
-   "upvotes": 36,
-   "summary": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio"
-  },
-  {
-   "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
-   "authors": "Andrey Chugunov et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41506",
-   "hf": "https://huggingface.co/papers/2611.41506",
-   "upvotes": 31,
-   "summary": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provid"
-  },
-  {
-   "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-   "authors": "Dong Chen et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41879",
-   "hf": "https://huggingface.co/papers/2611.41879",
-   "upvotes": 25,
-   "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where vi"
-  },
-  {
-   "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
-   "authors": "Minjung Shin et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.40295",
-   "hf": "https://huggingface.co/papers/2611.40295",
-   "upvotes": 25,
-   "summary": "Video motion editing aims to change object or camera motion in a source video while preserving its content. Sparse point trajectories are a convenient way to specify the target motion, yet existing methods treat them only as geometric constraints and leave the generator to infer "
-  },
-  {
-   "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
-   "authors": "Meng Yang et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.40952",
-   "hf": "https://huggingface.co/papers/2611.40952",
-   "upvotes": 23,
-   "summary": "Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We identify low-progress continuation, where compact agents con"
-  },
-  {
-   "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
-   "authors": "Zekai Li et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41846",
-   "hf": "https://huggingface.co/papers/2611.41846",
-   "upvotes": 13,
-   "summary": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill librari"
-  },
-  {
-   "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
-   "authors": "Daehyeon Choi et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41446",
-   "hf": "https://huggingface.co/papers/2611.41446",
-   "upvotes": 13,
-   "summary": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries "
-  },
-  {
-   "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
-   "authors": "Anbang Wang et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41277",
-   "hf": "https://huggingface.co/papers/2611.41277",
-   "upvotes": 13,
-   "summary": "Code world models, where coding agents or 3D programs construct a scene and explore it along a camera path, require specifying both how a world evolves across views and what each instance looks like. Existing renderers guide layout and camera motion with geometric proxies (such a"
-  },
-  {
-   "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
-   "authors": "Zhangyue Yin et al.",
+   "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+   "authors": "Jeahun Sung et al.",
    "date": "2026-11-29",
-   "url": "https://arxiv.org/abs/2611.39795",
-   "hf": "https://huggingface.co/papers/2611.39795",
-   "upvotes": 12,
-   "summary": "LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to assess complex outputs in specialized, high-stakes domains. The Rubrics as Reward"
+   "url": "https://arxiv.org/abs/2611.39488",
+   "hf": "https://huggingface.co/papers/2611.39488",
+   "upvotes": 20,
+   "summary": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, requiring both physical updates and state preservation. To this end, we propose DOM"
+  },
+  {
+   "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+   "authors": "Ruibing Wang et al.",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.36206",
+   "hf": "https://huggingface.co/papers/2611.36206",
+   "upvotes": 19,
+   "summary": "Reliable 3D scenes provide a foundation for interactive experiences and embodied simulation. Coding agents offer a flexible way to build and edit these scenes through executable programs that describe geometry, appearance, and layout. These tasks, however, require not only execut"
+  },
+  {
+   "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+   "authors": "Ziheng Wang et al.",
+   "date": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.01681",
+   "hf": "https://huggingface.co/papers/2612.01681",
+   "upvotes": 16,
+   "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in th"
+  },
+  {
+   "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+   "authors": "Heng-Zhuang Li et al.",
+   "date": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.01153",
+   "hf": "https://huggingface.co/papers/2612.01153",
+   "upvotes": 15,
+   "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by con"
+  },
+  {
+   "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+   "authors": "Sixue Xing et al.",
+   "date": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.00750",
+   "hf": "https://huggingface.co/papers/2612.00750",
+   "upvotes": 11,
+   "summary": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it sh"
+  },
+  {
+   "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+   "authors": "Paul Gavrikov et al.",
+   "date": "2026-11-29",
+   "url": "https://arxiv.org/abs/2611.39630",
+   "hf": "https://huggingface.co/papers/2611.39630",
+   "upvotes": 11,
+   "summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits o"
+  },
+  {
+   "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+   "authors": "Philippe Bich et al.",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.36272",
+   "hf": "https://huggingface.co/papers/2611.36272",
+   "upvotes": 11,
+   "summary": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generation quality. We identify a source of this degradation in classifier-free guidanc"
+  },
+  {
+   "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+   "authors": "Guian Fang et al.",
+   "date": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.02439",
+   "hf": "https://huggingface.co/papers/2612.02439",
+   "upvotes": 9,
+   "summary": "Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existing approaches fall into two families: one directly produces non-editable raster images, while the other generates vector code but asks the model to predict absol"
+  },
+  {
+   "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+   "authors": "Guanzhou Lan et al.",
+   "date": "2026-11-30",
+   "url": "https://arxiv.org/abs/2611.40699",
+   "hf": "https://huggingface.co/papers/2611.40699",
+   "upvotes": 8,
+   "summary": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which dele"
   }
  ]
 }
