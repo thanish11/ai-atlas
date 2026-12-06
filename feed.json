@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 09:03 UTC",
+ "updated": "2026-12-06 08:51 UTC",
  "domains": {
   "llm": {
    "label": "LLMs & training",
@@ -741,7 +741,7 @@
    "date": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.06322",
    "hf": "https://huggingface.co/papers/2612.06322",
-   "upvotes": 72,
+   "upvotes": 77,
    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio"
   },
   {
@@ -750,7 +750,7 @@
    "date": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.05524",
    "hf": "https://huggingface.co/papers/2612.05524",
-   "upvotes": 44,
+   "upvotes": 49,
    "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insu"
   },
   {
@@ -759,7 +759,7 @@
    "date": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.05163",
    "hf": "https://huggingface.co/papers/2612.05163",
-   "upvotes": 38,
+   "upvotes": 39,
    "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution fee"
   },
   {
@@ -768,7 +768,7 @@
    "date": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.06137",
    "hf": "https://huggingface.co/papers/2612.06137",
-   "upvotes": 32,
+   "upvotes": 37,
    "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocki"
   },
   {
@@ -777,8 +777,17 @@
    "date": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.06310",
    "hf": "https://huggingface.co/papers/2612.06310",
-   "upvotes": 28,
+   "upvotes": 34,
    "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional co"
+  },
+  {
+   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+   "authors": "Fan Jiang et al.",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05986",
+   "hf": "https://huggingface.co/papers/2612.05986",
+   "upvotes": 23,
+   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing "
   },
   {
    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
@@ -790,13 +799,13 @@
    "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal "
   },
   {
-   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-   "authors": "Fan Jiang et al.",
+   "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+   "authors": "Marco Garosi et al.",
    "date": "2026-12-03",
-   "url": "https://arxiv.org/abs/2612.05986",
-   "hf": "https://huggingface.co/papers/2612.05986",
-   "upvotes": 21,
-   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing "
+   "url": "https://arxiv.org/abs/2612.05233",
+   "hf": "https://huggingface.co/papers/2612.05233",
+   "upvotes": 19,
+   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the"
   },
   {
    "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
@@ -804,17 +813,8 @@
    "date": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.05210",
    "hf": "https://huggingface.co/papers/2612.05210",
-   "upvotes": 17,
+   "upvotes": 19,
    "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original "
-  },
-  {
-   "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-   "authors": "Marco Garosi et al.",
-   "date": "2026-12-03",
-   "url": "https://arxiv.org/abs/2612.05233",
-   "hf": "https://huggingface.co/papers/2612.05233",
-   "upvotes": 16,
-   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the"
   },
   {
    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
@@ -822,26 +822,26 @@
    "date": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.05501",
    "hf": "https://huggingface.co/papers/2612.05501",
-   "upvotes": 13,
+   "upvotes": 15,
    "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be spe"
   },
   {
-   "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
-   "authors": "Xuanming Shang et al.",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41408",
-   "hf": "https://huggingface.co/papers/2611.41408",
-   "upvotes": 12,
-   "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed"
+   "title": "Probabilistic Transformers for Generative Models",
+   "authors": "Hyunsoo Lee et al.",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05810",
+   "hf": "https://huggingface.co/papers/2612.05810",
+   "upvotes": 13,
+   "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty without additional training. Each pr"
   },
   {
-   "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-   "authors": "Weihao Tan et al.",
-   "date": "2026-12-01",
-   "url": "https://arxiv.org/abs/2612.02332",
-   "hf": "https://huggingface.co/papers/2612.02332",
-   "upvotes": 12,
-   "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute "
+   "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+   "authors": "Geewook Kim",
+   "date": "2026-11-28",
+   "url": "https://arxiv.org/abs/2611.38866",
+   "hf": "https://huggingface.co/papers/2611.38866",
+   "upvotes": 13,
+   "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right. A decision model "
   }
  ]
 }
