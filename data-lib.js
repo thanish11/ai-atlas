@@ -176,7 +176,9 @@ A.PAPERS=[
 [2024,'Tülu 3: pushing frontiers in open language model post-training','Lambert et al.','arXiv','2411.15124',['grpo','sft','dpo'],0],
 [2025,'DeepSeek-R1: incentivizing reasoning capability in LLMs via reinforcement learning','DeepSeek-AI','arXiv','2501.12948',['grpo','ttc'],1],
 [2025,'Muon is scalable for LLM training','Liu et al.','arXiv','2502.16982',['o-muon'],0],
-[2026,'Gated DeltaNet-2: decoupling erase and write in linear attention','Hatamizadeh, Choi & Kautz','NeurIPS','2605.22791',['ssm','longctx'],0]
+[2026,'Gated DeltaNet-2: decoupling erase and write in linear attention','Hatamizadeh, Choi & Kautz','NeurIPS','2605.22791',['ssm','longctx'],0],
+[2026,'Freehand: the bitter lesson comes to agent harnesses','Zeng et al. (Microsoft Research)','arXiv','2612.02442',['tools','react','memory'],0],
+[2026,'DR Tulu 2: scaling simulated environments for deep research agents','Chen et al. (Ai2)','arXiv','2612.02821',['react','rag','tools'],0]
 ];
 }
 /* Book rows: [title, authors, year/edition, level, topic ids, official free URL or '', note] */

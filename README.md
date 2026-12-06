@@ -11,7 +11,7 @@ An interactive map of 302 topics across AI, machine learning, algorithms, system
 - 8 phased learning paths: AI Engineer, AI Researcher, GATE DA, DSA, System design, Cloud & DevOps, Edge AI & electronics, Optimisation deep dive
 - 43 graded projects (beginner to advanced) with steps and linked topics
 - Progress tracking (stored in your browser only)
-- Library of 200 papers and 58 books, linked to topics
+- Library of 202 papers and 58 books, linked to topics
 - YouTube searches on the best channels for every topic, plus 100 interactive courses, practice sites (Deep-ML, LeetCode, Wokwi, Killercoda...), courses, code repos and readings
 - Optimiser cheat sheet and an interactive race of 11 gradient-descent variants
 - Activation functions with derivatives, and a backprop walkthrough
