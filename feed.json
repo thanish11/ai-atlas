@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 16:24 UTC",
+ "updated": "2026-12-12 15:36 UTC",
  "domains": {
   "llm": {
    "label": "LLMs & training",
@@ -741,7 +741,7 @@
    "date": "2026-12-10",
    "url": "https://arxiv.org/abs/2612.17181",
    "hf": "https://huggingface.co/papers/2612.17181",
-   "upvotes": 96,
+   "upvotes": 127,
    "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur"
   },
   {
@@ -750,7 +750,7 @@
    "date": "2026-12-09",
    "url": "https://arxiv.org/abs/2612.14777",
    "hf": "https://huggingface.co/papers/2612.14777",
-   "upvotes": 85,
+   "upvotes": 92,
    "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly estab"
   },
   {
@@ -759,17 +759,8 @@
    "date": "2026-12-10",
    "url": "https://arxiv.org/abs/2612.17246",
    "hf": "https://huggingface.co/papers/2612.17246",
-   "upvotes": 80,
+   "upvotes": 86,
    "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowl"
-  },
-  {
-   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-   "authors": "Ruiyang Si et al.",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.17172",
-   "hf": "https://huggingface.co/papers/2612.17172",
-   "upvotes": 47,
-   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based ac"
   },
   {
    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
@@ -777,17 +768,35 @@
    "date": "2026-12-09",
    "url": "https://arxiv.org/abs/2612.15631",
    "hf": "https://huggingface.co/papers/2612.15631",
-   "upvotes": 40,
+   "upvotes": 54,
    "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress vi"
   },
   {
-   "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
-   "authors": "Nemo Lv et al.",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "authors": "Ruiyang Si et al.",
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17172",
+   "hf": "https://huggingface.co/papers/2612.17172",
+   "upvotes": 51,
+   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based ac"
+  },
+  {
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "authors": "Mingrui Zhao et al.",
    "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.15016",
-   "hf": "https://huggingface.co/papers/2612.15016",
-   "upvotes": 39,
-   "summary": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, wh"
+   "url": "https://arxiv.org/abs/2612.15910",
+   "hf": "https://huggingface.co/papers/2612.15910",
+   "upvotes": 40,
+   "summary": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spa"
+  },
+  {
+   "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+   "authors": "Luchao Qi et al.",
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15464",
+   "hf": "https://huggingface.co/papers/2612.15464",
+   "upvotes": 40,
+   "summary": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as t"
   },
   {
    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
@@ -795,44 +804,8 @@
    "date": "2026-12-10",
    "url": "https://arxiv.org/abs/2612.16918",
    "hf": "https://huggingface.co/papers/2612.16918",
-   "upvotes": 33,
+   "upvotes": 36,
    "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-sca"
-  },
-  {
-   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-   "authors": "Sule Bai et al.",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.16321",
-   "hf": "https://huggingface.co/papers/2612.16321",
-   "upvotes": 30,
-   "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain experti"
-  },
-  {
-   "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
-   "authors": "Sangoh Kim et al.",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.16851",
-   "hf": "https://huggingface.co/papers/2612.16851",
-   "upvotes": 28,
-   "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily"
-  },
-  {
-   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-   "authors": "Xikai Liu et al.",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.15230",
-   "hf": "https://huggingface.co/papers/2612.15230",
-   "upvotes": 28,
-   "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and edit"
-  },
-  {
-   "title": "Can Coding Agents Build Search Engines?",
-   "authors": "Jianlyu Chen et al.",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.16984",
-   "hf": "https://huggingface.co/papers/2612.16984",
-   "upvotes": 28,
-   "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and opti"
   },
   {
    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
@@ -840,8 +813,35 @@
    "date": "2026-12-10",
    "url": "https://arxiv.org/abs/2612.17346",
    "hf": "https://huggingface.co/papers/2612.17346",
-   "upvotes": 28,
+   "upvotes": 36,
    "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot spec"
+  },
+  {
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "authors": "Xikai Liu et al.",
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15230",
+   "hf": "https://huggingface.co/papers/2612.15230",
+   "upvotes": 33,
+   "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and edit"
+  },
+  {
+   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+   "authors": "Sule Bai et al.",
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16321",
+   "hf": "https://huggingface.co/papers/2612.16321",
+   "upvotes": 32,
+   "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain experti"
+  },
+  {
+   "title": "Can Coding Agents Build Search Engines?",
+   "authors": "Jianlyu Chen et al.",
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16984",
+   "hf": "https://huggingface.co/papers/2612.16984",
+   "upvotes": 31,
+   "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and opti"
   }
  ]
 }
