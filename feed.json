@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 15:36 UTC",
+ "updated": "2026-12-13 14:26 UTC",
  "domains": {
   "llm": {
    "label": "LLMs & training",
@@ -741,8 +741,17 @@
    "date": "2026-12-10",
    "url": "https://arxiv.org/abs/2612.17181",
    "hf": "https://huggingface.co/papers/2612.17181",
-   "upvotes": 127,
+   "upvotes": 133,
    "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur"
+  },
+  {
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "authors": "Ruiyang Si et al.",
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17172",
+   "hf": "https://huggingface.co/papers/2612.17172",
+   "upvotes": 93,
+   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based ac"
   },
   {
    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
@@ -750,7 +759,7 @@
    "date": "2026-12-09",
    "url": "https://arxiv.org/abs/2612.14777",
    "hf": "https://huggingface.co/papers/2612.14777",
-   "upvotes": 92,
+   "upvotes": 93,
    "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly estab"
   },
   {
@@ -759,7 +768,7 @@
    "date": "2026-12-10",
    "url": "https://arxiv.org/abs/2612.17246",
    "hf": "https://huggingface.co/papers/2612.17246",
-   "upvotes": 86,
+   "upvotes": 89,
    "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowl"
   },
   {
@@ -768,26 +777,8 @@
    "date": "2026-12-09",
    "url": "https://arxiv.org/abs/2612.15631",
    "hf": "https://huggingface.co/papers/2612.15631",
-   "upvotes": 54,
+   "upvotes": 67,
    "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress vi"
-  },
-  {
-   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-   "authors": "Ruiyang Si et al.",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.17172",
-   "hf": "https://huggingface.co/papers/2612.17172",
-   "upvotes": 51,
-   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based ac"
-  },
-  {
-   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-   "authors": "Mingrui Zhao et al.",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.15910",
-   "hf": "https://huggingface.co/papers/2612.15910",
-   "upvotes": 40,
-   "summary": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spa"
   },
   {
    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
@@ -795,17 +786,17 @@
    "date": "2026-12-09",
    "url": "https://arxiv.org/abs/2612.15464",
    "hf": "https://huggingface.co/papers/2612.15464",
-   "upvotes": 40,
+   "upvotes": 44,
    "summary": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as t"
   },
   {
-   "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-   "authors": "Weiyu Zhao et al.",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.16918",
-   "hf": "https://huggingface.co/papers/2612.16918",
-   "upvotes": 36,
-   "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-sca"
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "authors": "Mingrui Zhao et al.",
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15910",
+   "hf": "https://huggingface.co/papers/2612.15910",
+   "upvotes": 42,
+   "summary": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spa"
   },
   {
    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
@@ -813,8 +804,17 @@
    "date": "2026-12-10",
    "url": "https://arxiv.org/abs/2612.17346",
    "hf": "https://huggingface.co/papers/2612.17346",
-   "upvotes": 36,
+   "upvotes": 38,
    "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot spec"
+  },
+  {
+   "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+   "authors": "Weiyu Zhao et al.",
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16918",
+   "hf": "https://huggingface.co/papers/2612.16918",
+   "upvotes": 37,
+   "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-sca"
   },
   {
    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
@@ -822,17 +822,17 @@
    "date": "2026-12-09",
    "url": "https://arxiv.org/abs/2612.15230",
    "hf": "https://huggingface.co/papers/2612.15230",
-   "upvotes": 33,
+   "upvotes": 35,
    "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and edit"
   },
   {
-   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-   "authors": "Sule Bai et al.",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.16321",
-   "hf": "https://huggingface.co/papers/2612.16321",
-   "upvotes": 32,
-   "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain experti"
+   "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+   "authors": "Zetian Song et al.",
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.14377",
+   "hf": "https://huggingface.co/papers/2612.14377",
+   "upvotes": 33,
+   "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-f"
   },
   {
    "title": "Can Coding Agents Build Search Engines?",
@@ -840,7 +840,7 @@
    "date": "2026-12-10",
    "url": "https://arxiv.org/abs/2612.16984",
    "hf": "https://huggingface.co/papers/2612.16984",
-   "upvotes": 31,
+   "upvotes": 32,
    "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and opti"
   }
  ]
