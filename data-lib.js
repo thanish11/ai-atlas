@@ -178,7 +178,13 @@ A.PAPERS=[
 [2025,'Muon is scalable for LLM training','Liu et al.','arXiv','2502.16982',['o-muon'],0],
 [2026,'Gated DeltaNet-2: decoupling erase and write in linear attention','Hatamizadeh, Choi & Kautz','NeurIPS','2605.22791',['ssm','longctx'],0],
 [2026,'Freehand: the bitter lesson comes to agent harnesses','Zeng et al. (Microsoft Research)','arXiv','2612.02442',['tools','react','memory'],0],
-[2026,'DR Tulu 2: scaling simulated environments for deep research agents','Chen et al. (Ai2)','arXiv','2612.02821',['react','rag','tools'],0]
+[2026,'DR Tulu 2: scaling simulated environments for deep research agents','Chen et al. (Ai2)','arXiv','2612.02821',['react','rag','tools'],0],
+[2026,'HarnessTax: how much does the harness matter for coding agents?','Pan, Yang, Arabzadeh, Chiang, Stoica & Zaharia','arXiv','2612.05657',['react','tools','cost'],0],
+[2026,'Unified continuous diffusion for multimodal modeling','Park et al. (incl. Ramanan & S. Kim)','arXiv','2612.06732',['diff','vlm'],0],
+[2026,'ZGCM-1.5-27B: a fully open study of the gains and limits of benchmaxxing in post-training','ZGCM Team (Guan et al.)','arXiv','2612.09708',['bench','grpo','data'],0],
+[2026,'LoopMax: aggressive speculative decoding for looped transformers','Lu, Chen & Wang','arXiv','2612.11533',['spec','decode'],0],
+[2026,'On-policy self distillation as automatisation: when and why thinking collapses in reasoning models','Green, Batchkala, Conklin & Goldfarb-Tarrant','arXiv','2612.17319',['distill','cot','ttc'],0],
+[2026,'Mini-Frontier-Lab: can agents automate AI research and train language models from scratch?','Zhu et al. (incl. Dao, Zaharia & Zettlemoyer)','arXiv','2612.17333',['bench','react','pretrain'],0]
 ];
 }
 /* Book rows: [title, authors, year/edition, level, topic ids, official free URL or '', note] */
