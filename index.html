@@ -73,7 +73,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid
 .c.anc{border-color:color-mix(in srgb,var(--pre) 45%,var(--line))}
 .c.post{border-color:var(--post)}
 .c.hit{border-color:var(--y)}
-.c.dim{opacity:.3}
+.c.dim{opacity:.42}
 .panel{position:sticky;top:16px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;max-height:calc(100vh - 32px);overflow:auto}
 .kind{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-bottom:6px;flex-wrap:wrap}
 .kind i{width:12px;height:12px;border-radius:50%}
@@ -201,6 +201,62 @@ th{font:600 13px "Inter",sans-serif;color:var(--mute)}
 @media(max-width:1000px){.top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none;order:-1}.race{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.drow{grid-template-columns:minmax(0,1fr);gap:6px}.dlab{padding-top:0}.map{padding:4px 10px}.stats b{font-size:24px}}
+/* top nav */
+.nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,#fff 92%,transparent);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.nav .in{max-width:calc(1360px + 2*max(4vw,16px));margin:0 auto;display:flex;align-items:center;gap:14px;padding:8px max(4vw,16px)}
+.brand{font:700 17px "Inter",sans-serif;letter-spacing:-.02em;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.brand i{width:10px;height:10px;border-radius:3px;background:var(--y);transform:rotate(45deg)}
+.nl{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
+.nl::-webkit-scrollbar{display:none}
+.nl a{flex:none;font:500 14px "Inter",sans-serif;color:var(--mute);text-decoration:none;padding:7px 10px;border-radius:8px;white-space:nowrap}
+.nl a:hover{color:var(--ink);background:var(--bg3)}
+.nl a.on{color:var(--ink);background:var(--bg3)}
+.nsearch{display:inline-flex;align-items:center;gap:8px;font:500 14px "Inter",sans-serif;color:var(--mute);background:var(--bg3);border:1px solid var(--line);border-radius:10px;min-height:36px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+.nsearch kbd{font:500 11.5px "Inter",sans-serif;border:1px solid var(--line);background:#fff;border-radius:5px;padding:0 5px;color:var(--mute)}
+.ncta{font:600 14px "Inter",sans-serif;background:var(--ink);color:#fff;text-decoration:none;border-radius:10px;min-height:36px;padding:7px 12px;white-space:nowrap}
+html{scroll-padding-top:64px}
+/* show more */
+.more{display:flex;justify-content:center;margin-top:14px}
+/* ask AI menu */
+.aimenu{position:relative}
+.aimenu summary{list-style:none;color:var(--ink);font:500 14px "Inter",sans-serif;border:1px solid var(--line);border-radius:22px;min-height:38px;padding:6px 14px}
+.aimenu summary::-webkit-details-marker{display:none}
+.aimenu[open] summary{border-color:var(--ink)}
+.aimenu .pop{position:absolute;z-index:30;top:44px;left:0;min-width:230px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.1);padding:6px;display:grid}
+.aimenu .pop a,.aimenu .pop button{display:block;text-align:left;font:500 14px "Inter",sans-serif;color:var(--ink);text-decoration:none;background:none;border:0;border-radius:8px;padding:9px 10px;cursor:pointer}
+.aimenu .pop a:hover,.aimenu .pop button:hover{background:var(--bg3)}
+.aimenu .pop small{display:block;color:var(--mute);font-size:12px;padding:4px 10px 2px}
+/* phone sheet */
+.shade{display:none}
+.mc{display:none;align-items:center;font:600 13px "Inter",sans-serif;color:var(--y);background:none;border:1px dashed color-mix(in srgb,var(--y) 45%,var(--line));border-radius:16px;padding:6px 12px;cursor:pointer}
+.sheet-x{display:none}
+.hint{display:none}
+@media(max-width:900px){
+ .nav .in{flex-wrap:wrap;row-gap:4px;padding-block:6px}
+ .nl{order:3;flex-basis:100%;margin:0 -6px}
+ .nsearch{margin-left:auto}.nsearch kbd{display:none}
+ html{scroll-padding-top:100px}
+ .panel{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:60;max-height:86vh;border-radius:18px 18px 0 0;border-bottom:0;padding:8px 18px 28px;transform:translateY(105%);transition:transform .25s ease;box-shadow:0 -10px 40px rgba(0,0,0,.18);order:0}
+ .panel.open{transform:none}
+ .shade{display:block;position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .2s}
+ .shade.open{opacity:1;pointer-events:auto}
+ .sheet-x{display:flex;position:sticky;top:0;z-index:2;justify-content:space-between;align-items:center;background:#fff;margin:0 -18px 6px;padding:6px 18px 6px}
+ .sheet-x .grab{width:40px;height:5px;border-radius:3px;background:#d4d4d8;margin:0 auto}
+ .sheet-x button{position:absolute;right:12px;top:2px;background:var(--bg3);border:0;border-radius:50%;width:34px;height:34px;font-size:18px;line-height:1;cursor:pointer;color:var(--ink)}
+ .aimenu[open]{flex-basis:100%}.aimenu .pop{position:static;margin-top:8px;box-shadow:none}
+ .hint{display:block;font-size:13.5px;color:var(--mute);margin:10px 0 0}
+ .stats{display:flex;flex-wrap:wrap;gap:4px 14px}
+ .stats div{border:0;padding:0;display:flex;align-items:baseline;gap:5px}
+ .stats b{display:inline;font-size:18px!important}
+ .lede .more-lede{display:none}
+ .bar{margin-top:16px}.sbox{order:-1;flex-basis:100%;max-width:none}
+ #paths{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px;flex-basis:calc(100% + 32px)}
+ #paths::-webkit-scrollbar{display:none}#paths button{flex:none}
+ .toplink{font-size:15px;margin-top:10px}
+ #rows:not(.full) .drow:not(.all) .c.x9:not(.sel):not(.pre):not(.post){display:none}
+ #rows:not(.full) .drow:not(.all) .mc{display:inline-flex}
+ .legend{gap:10px;font-size:13px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script>
@@ -218,11 +274,16 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <script src="data-proj.js"></script>
 </head>
 <body>
-<section class="band"><div class="wrap">
+<nav class="nav" aria-label="Sections"><div class="in">
+<a class="brand" href="#top"><i></i>AI Atlas</a>
+<div class="nl" id="nl"><a href="#atlas">Map</a><a href="#new">New this week</a><a href="#paths-sec">Paths</a><a href="#projects">Projects</a><a href="#library">Library</a><a href="#learn">Courses &amp; practice</a><a href="#tools">Interactive tools</a><a href="#mentor">Instructor</a></div>
+<button class="nsearch" id="nsearch" aria-label="Search topics"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Search <kbd>/</kbd></button>
+</div></nav>
+<section class="band" id="top"><div class="wrap" id="atlas">
 <div class="top">
 <div>
 <h1>The AI atlas: every topic, wired to what you learn first</h1>
-<p class="lede">From maths, algorithms and classical AI to optimisers, LLMs, RAG, agents, system design, cloud and DevOps, and edge AI with electronics, with papers, books, YouTube lectures, practice sites and projects for each. Pick a topic to see its equations and gradients, the topics it builds on (amber) and what it unlocks (blue). Choose a path to study in order and tick topics off as you go.</p>
+<p class="lede">From maths, algorithms and classical AI to optimisers, LLMs, RAG, agents, system design, cloud and DevOps, and edge AI with electronics, with papers, books, YouTube lectures, practice sites and projects for each.<span class="more-lede"> Pick a topic to see its equations and gradients, the topics it builds on (amber) and what it unlocks (blue). Choose a path to study in order and tick topics off as you go.</span></p>
 </div>
 <div class="stats" id="stats"></div>
 </div>
@@ -233,9 +294,10 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div class="prog"><span id="pl"></span><div class="t"><i id="pb"></i></div></div>
 </div>
 <div class="legend"><span><i style="background:var(--pre)"></i>Builds on</span><span><i style="background:color-mix(in srgb,var(--pre) 45%,var(--line))"></i>Earlier in the chain</span><span><i style="background:var(--post)"></i>Leads to</span><span><b style="color:var(--y)">✓</b>Learned</span></div>
+<p class="hint">Tap any topic to open its equations, prerequisites and resources.</p>
 <div class="main">
 <div class="map" id="map"><svg id="ov" aria-hidden="true"></svg><div id="rows"></div></div>
-<aside class="panel" id="panel" aria-live="polite"></aside>
+<div class="shade" id="shade"></div><aside class="panel" id="panel" aria-live="polite"></aside>
 </div>
 </div></section>
 
@@ -264,7 +326,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <select id="jd" aria-label="Filter projects by domain"></select>
 <span class="lcount" id="jc"></span>
 </div>
-<div id="jout" class="pgrid"></div>
+<div id="jout" class="pgrid"></div><div id="jmore"></div>
 </div></section>
 
 <section class="band" id="mentor"><div class="wrap">
@@ -318,7 +380,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <div id="rout"></div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band alt" id="tools"><div class="wrap">
 <h2>Optimiser cheat sheet</h2>
 <p class="lede">Extra memory is per parameter, on top of the weights and gradients. Click a name for its update rule.</p>
 <div class="scroll"><table class="stack otab" id="ot"><thead><tr><th>Optimiser</th><th>Extra memory</th><th>Key hyperparameters</th><th>Reach for it when</th></tr></thead><tbody></tbody></table></div>
@@ -372,7 +434,8 @@ try{path=localStorage.getItem('ai-atlas-path')||null;if(path&&!A.P.find(p=>p.id=
 
 const rows=document.getElementById('rows'),ov=document.getElementById('ov'),map=document.getElementById('map'),panel=document.getElementById('panel');
 rows.innerHTML=A.D.map(([k,n,c])=>{const grp=x=>x.id.startsWith('l-')?0:x.id.startsWith('o-')?1:2;const ns=A.N.filter(x=>x.d===k).sort((a,b)=>grp(a)-grp(b)||lvl[a.id]-lvl[b.id]||a.n.localeCompare(b.n));
- return `<div class="drow"><div class="dlab"><i style="background:${c}"></i>${esc(n)}<span>${ns.length}</span></div><div class="chips">${ns.map(x=>`<button class="c" id="c-${x.id}" data-id="${x.id}"><span class="d" style="background:${c}"></span><span class="n"></span>${esc(x.n)}<span class="ok">✓</span></button>`).join('')}</div></div>`}).join('');
+ return `<div class="drow"><div class="dlab"><i style="background:${c}"></i>${esc(n)}<span>${ns.length}</span></div><div class="chips">${ns.map((x,i)=>`<button class="c${i>=8?' x9':''}" id="c-${x.id}" data-id="${x.id}"><span class="d" style="background:${c}"></span><span class="n"></span>${esc(x.n)}<span class="ok">✓</span></button>`).join('')}${ns.length>8?`<button class="mc" aria-label="Show all ${ns.length} ${esc(n)} topics">+${ns.length-8} more</button>`:''}</div></div>`}).join('');
+rows.addEventListener('click',e=>{const m=e.target.closest('.mc');if(m){m.closest('.drow').classList.add('all');m.remove();edges()}});
 document.getElementById('paths').innerHTML=`<button data-p="" aria-pressed="false">All topics</button>`+A.P.map(p=>`<button data-p="${p.id}" aria-pressed="false">${esc(p.n)}</button>`).join('');
 
 function stats(){const P=path&&A.P.find(p=>p.id===path);const set=P?P.s:A.N.map(n=>n.id);const d=set.filter(i=>done.has(i)).length;
@@ -388,31 +451,34 @@ function paint(){
   const rel=!sel||id===sel||a.has(id)||post.has(id);el.classList.toggle('dim',P?!step[id]&&id!==sel:!rel);
   el.querySelector('.n').textContent=step[id]?step[id]:'';el.setAttribute('aria-pressed',id===sel)});
  document.querySelectorAll('#paths button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.p||null)===path));
+ rows.classList.toggle('full',!!P||hits.size>0);
  edges();stats();if(typeof paths==='function'&&document.getElementById('pout'))try{paths()}catch(x){}}
 
 function edges(){
  const W=map.clientWidth,H=map.clientHeight;ov.setAttribute('viewBox',`0 0 ${W} ${H}`);
  if(!sel){ov.innerHTML='';return}
  const mr=map.getBoundingClientRect();
+ const vis=id=>document.getElementById('c-'+id).offsetParent!==null;
  const pt=id=>{const r=document.getElementById('c-'+id).getBoundingClientRect();return[r.left-mr.left+r.width/2,r.top-mr.top+r.height/2]};
  const cur=(f,t)=>{const [x1,y1]=pt(f),[x2,y2]=pt(t);const dy=Math.abs(y2-y1),bend=Math.max(30,Math.min(120,dy*.4+Math.abs(x2-x1)*.1));
   return `M${x1.toFixed(1)} ${y1.toFixed(1)}C${x1.toFixed(1)} ${(y1+(y2>=y1?bend:-bend)).toFixed(1)},${x2.toFixed(1)} ${(y2-(y2>=y1?bend:-bend)).toFixed(1)},${x2.toFixed(1)} ${y2.toFixed(1)}`};
  const a=anc(sel);let s='';
- a.forEach(x=>byId[x].r.forEach(r=>{s+=`<path d="${cur(r,x)}" stroke="#d97706" stroke-opacity=".25" stroke-width="1.1"/>`}));
- (kids[sel]||[]).forEach(k=>{s+=`<path d="${cur(sel,k)}" stroke="#0284c7" stroke-width="1.8" stroke-opacity=".85"/>`});
- byId[sel].r.forEach(r=>{s+=`<path d="${cur(r,sel)}" stroke="#d97706" stroke-width="2" stroke-opacity=".9"/>`});
+ a.forEach(x=>byId[x].r.forEach(r=>{if(!vis(r)||!vis(x))return;s+=`<path d="${cur(r,x)}" stroke="#d97706" stroke-opacity=".25" stroke-width="1.1"/>`}));
+ (kids[sel]||[]).forEach(k=>{if(!vis(k))return;s+=`<path d="${cur(sel,k)}" stroke="#0284c7" stroke-width="1.8" stroke-opacity=".85"/>`});
+ byId[sel].r.forEach(r=>{if(!vis(r))return;s+=`<path d="${cur(r,sel)}" stroke="#d97706" stroke-width="2" stroke-opacity=".9"/>`});
  ov.innerHTML=s}
 
 const chipList=(ids,cls)=>ids.length?`<div class="links ${cls||''}">${ids.map(i=>`<button data-go="${i}"><i style="background:${DOM[byId[i].d].c}"></i>${esc(byId[i].n)}${done.has(i)?' ✓':''}</button>`).join('')}</div>`:'<span class="note">None in the atlas</span>';
 function show(){
  const n=byId[sel];if(!n){panel.innerHTML='<p class="note">Pick a topic on the map.</p>';return}
+ const SX='<div class="sheet-x"><span class="grab"></span><button id="sx" aria-label="Close topic">×</button></div>';
  const P=path&&A.P.find(p=>p.id===path);const si=P?P.s.indexOf(sel):-1;
  const order=[...anc(sel)].sort((x,y)=>lvl[x]-lvl[y]||byId[x].n.localeCompare(byId[y].n));
  const kd=(kids[sel]||[]).slice().sort((x,y)=>lvl[x]-lvl[y]);
- let h=`<div class="kind"><i style="background:${DOM[n.d].c}"></i>${esc(DOM[n.d].n)} · depth ${lvl[sel]}</div><h3>${esc(n.n)}</h3>`;
+ let h=SX+`<div class="kind"><i style="background:${DOM[n.d].c}"></i>${esc(DOM[n.d].n)} · depth ${lvl[sel]}</div><h3>${esc(n.n)}</h3>`;
  if(n.w)h+=`<p class="what">${esc(n.w)}</p>`;
  if(n.r.length||kd.length)h+=`<div class="ego"><svg id="eg" role="img" aria-label="Builds on and leads to graph"></svg></div>`;
- h+=`<div class="acts"><button class="btn${done.has(sel)?' on':''}" id="tg">${done.has(sel)?'Learned ✓':'Mark as learned'}</button><button class="btn" id="cp">Copy link</button><button class="btn" id="ask">Ask a doubt</button></div>`;
+ h+=`<div class="acts"><button class="btn${done.has(sel)?' on':''}" id="tg">${done.has(sel)?'Learned ✓':'Mark as learned'}</button><button class="btn" id="cp">Copy link</button><details class="aimenu"><summary>Ask AI</summary><div class="pop"><small>Opens with this topic and its prerequisites filled in</small><a id="aic" target="_blank" rel="noopener" href="#">Ask Claude</a><a id="aig" target="_blank" rel="noopener" href="#">Ask ChatGPT</a><button id="aicp">Copy the prompt</button></div></details><button class="btn" id="ask">Ask the instructor</button></div>`;
  const phi=P&&si>=0?(()=>{let c=0;for(let k=0;k<P.ph.length;k++){c+=P.ph[k][1].length;if(si<c)return k}return 0})():0;
  if(P&&si>=0)h+=`<div class="pnav"><button class="btn" id="pv" ${si===0?'disabled':''}>Previous</button><span>${esc(P.n)} · phase ${phi+1}: ${esc(P.ph[phi][0])} · step ${si+1} of ${P.s.length}</span><button class="btn" id="nx" ${si===P.s.length-1?'disabled':''}>Next</button></div>`;
  else if(P)h+=`<div class="pnav"><span>Not on the ${esc(P.n)} path</span><button class="btn" id="nx">Go to step 1</button></div>`;
@@ -430,7 +496,11 @@ function show(){
  panel.innerHTML=h;ego(n,kd);typeset(panel);
  const tg=document.getElementById('tg');tg.onclick=()=>{done.has(sel)?done.delete(sel):done.add(sel);save();paint();show()};
  const cp=document.getElementById('cp');cp.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);cp.textContent='Copied'}catch(e){cp.textContent='Copy from the address bar'}setTimeout(()=>cp.textContent='Copy link',1600)};
- document.getElementById('ask').onclick=()=>{const m=document.getElementById('msub');m.value=n.n;document.getElementById('mentor').scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('mbody').focus({preventScroll:true}),500)};
+ const aiq=`I'm studying "${n.n}" (${DOM[n.d].n}) using the AI Atlas (https://thanish11.github.io/ai-atlas/#${n.id}). ${n.w||''} It builds on: ${n.r.map(i=>byId[i].n).join(', ')||'nothing in particular'}. I have already learned: ${n.r.filter(i=>done.has(i)).map(i=>byId[i].n).join(', ')||'none of those yet'}. Explain ${n.n} step by step with intuition, the key equations, a small worked example, and common mistakes. Then give me 3 short questions to check my understanding.`;
+ document.getElementById('aic').href='https://claude.ai/new?q='+encodeURIComponent(aiq);document.getElementById('aig').href='https://chatgpt.com/?q='+encodeURIComponent(aiq);
+ document.getElementById('aicp').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(aiq);b.textContent='Copied'}catch(x){b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy the prompt',1600)};
+ document.getElementById('sx').onclick=closeSheet;
+ document.getElementById('ask').onclick=()=>{closeSheet();const m=document.getElementById('msub');m.value=n.n;document.getElementById('mentor').scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('mbody').focus({preventScroll:true}),500)};
  const pv=document.getElementById('pv'),nx=document.getElementById('nx');
  if(pv)pv.onclick=()=>pick(P.s[si-1],false);if(nx)nx.onclick=()=>pick(P.s[si>=0?si+1:0],false)}
 
@@ -448,8 +518,12 @@ function ego(n,kd){const sv=document.getElementById('eg');if(!sv)return;const W=
  if(lm)s+=`<text class="hd" x="10" y="${yl(Lf.length)+16}">+${lm} more listed below</text>`;if(rm)s+=`<text class="hd" x="${W-cw+10}" y="${yr(Rt.length)+16}">+${rm} more listed below</text>`;
  s+=box(null,cx,cy,'#111111','#111111','#ffffff');sv.innerHTML=s;sv.querySelector(`g:not([data-go]) text`).textContent=n.n;
  sv.querySelectorAll('text[data-w]').forEach(t=>{const mw=+t.dataset.w;let x=t.textContent;while(t.getComputedTextLength()>mw&&x.length>3){x=x.slice(0,-2);t.textContent=x+'…'}})}
+const phone=()=>matchMedia('(max-width:900px)').matches,shade=document.getElementById('shade');
+function openSheet(){if(!phone())return;panel.classList.add('open');shade.classList.add('open');panel.scrollTop=0;document.body.style.overflow='hidden'}
+function closeSheet(){panel.classList.remove('open');shade.classList.remove('open');document.body.style.overflow=''}
+shade.addEventListener('click',closeSheet);addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.contains('open'))closeSheet()});
 function pick(id,scroll,keep){if(!byId[id])return;sel=id;if(!keep&&location.hash!=='#'+id)history.replaceState(null,'','#'+id);paint();show();
- if(scroll&&innerWidth<=900)panel.scrollIntoView({behavior:'smooth',block:'start'})}
+ if(scroll)openSheet();else if(panel.classList.contains('open'))panel.scrollTop=0}
 rows.addEventListener('click',e=>{const c=e.target.closest('.c');if(c)pick(c.dataset.id,true)});
 panel.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)pick(b.dataset.go,false)});
 document.getElementById('paths').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;path=b.dataset.p||null;try{localStorage.setItem('ai-atlas-path',path||'')}catch(x){}
@@ -475,27 +549,31 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(edges);
 const purl=p=>p[4]?'https://arxiv.org/abs/'+p[4]:'https://scholar.google.com/scholar?q='+encodeURIComponent(p[1]+' '+p[2].split(/[ ,&]/)[0]);
 const PBY={},BBY={};A.PAPERS.forEach(p=>p[5].forEach(t=>(PBY[t]=PBY[t]||[]).push(p)));A.BOOKS.forEach(b=>b[4].forEach(t=>(BBY[t]=BBY[t]||[]).push(b)));
 Object.values(PBY).forEach(a=>a.sort((x,y)=>y[6]-x[6]||x[0]-y[0]));
-const LS={t:'p',q:'',d:'',s:'new',m:false,topic:null};
+const LS={t:'p',q:'',d:'',s:'new',m:false,topic:null,n:25};
+const moreBtn=(shown,total,id)=>shown<total?`<div class="more"><button class="btn" id="${id}">Show ${Math.min(25,total-shown)} more (${total-shown} left)</button></div>`:'';
 const ld=document.getElementById('ld');ld.innerHTML='<option value="">All domains</option>'+A.D.map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join('');
 const mini=ids=>`<div class="mini">${ids.map(i=>`<button data-go="${i}"><i style="background:${DOM[byId[i].d].c}"></i>${esc(byId[i].n)}</button>`).join('')}</div>`;
+let LK='';
 function lib(){
+ const key=[LS.t,LS.q,LS.d,LS.s,LS.m,LS.topic].join('|');if(key!==LK){LK=key;LS.n=25}
  const q=LS.q.toLowerCase();const tn=ids=>ids.map(i=>byId[i].n).join(' ').toLowerCase();
  document.getElementById('lt').innerHTML=LS.topic?`<p class="ltopic">Showing items for ${esc(byId[LS.topic].n)} <button class="btn" id="lclr" style="min-height:32px;padding:2px 10px">Show all</button></p>`:'';
  let out='',cnt=0,tot=0;
  if(LS.t==='p'){let L=A.PAPERS.filter(p=>(!LS.m||p[6])&&(!LS.topic||p[5].includes(LS.topic))&&(!LS.d||p[5].some(i=>byId[i].d===LS.d))&&(!q||(p[1]+' '+p[2]+' '+p[3]+' '+p[0]+' '+tn(p[5])).toLowerCase().includes(q)));
-  L.sort((a,b)=>LS.s==='new'?b[0]-a[0]:a[0]-b[0]);cnt=L.length;tot=A.PAPERS.length;
-  out=L.length?`<ol class="plist">${L.map(p=>`<li><span class="yr">${p[0]}</span><div>${p[6]?'<span class="star" title="Must-read">★</span>':''}<a href="${purl(p)}" target="_blank" rel="noopener">${esc(p[1])}</a><div class="meta">${esc(p[2])} · ${esc(p[3])}${p[4]&&p[3]!=='arXiv'?' · arXiv '+esc(p[4]):p[4]?' '+esc(p[4]):''}</div>${mini(p[5])}</div></li>`).join('')}</ol>`:'<p class="note">No papers match. Clear the search or pick another domain.</p>'}
- else{let L=A.BOOKS.filter(b=>(!LS.topic||b[4].includes(LS.topic))&&(!LS.d||b[4].some(i=>byId[i].d===LS.d))&&(!q||(b[0]+' '+b[1]+' '+b[3]+' '+b[6]+' '+tn(b[4])).toLowerCase().includes(q)));cnt=L.length;tot=A.BOOKS.length;
-  out=L.length?`<div class="bgrid">${L.map(b=>`<div class="bk"><h3>${esc(b[0])}</h3><div class="meta">${esc(b[1])} · ${esc(b[2])}<span class="lvl">${esc(b[3])}</span></div><p class="note">${esc(b[6])}</p>${b[5]?`<a class="free" href="${b[5]}" target="_blank" rel="noopener">Read free online</a>`:''}${mini(b[4])}</div>`).join('')}</div>`:'<p class="note">No books match. Clear the search or pick another domain.</p>'}
+  L.sort((a,b)=>LS.s==='new'?b[0]-a[0]:a[0]-b[0]);cnt=L.length;tot=A.PAPERS.length;const LL=L;L=L.slice(0,LS.n);
+  out=L.length?`<ol class="plist">${L.map(p=>`<li><span class="yr">${p[0]}</span><div>${p[6]?'<span class="star" title="Must-read">★</span>':''}<a href="${purl(p)}" target="_blank" rel="noopener">${esc(p[1])}</a><div class="meta">${esc(p[2])} · ${esc(p[3])}${p[4]&&p[3]!=='arXiv'?' · arXiv '+esc(p[4]):p[4]?' '+esc(p[4]):''}</div>${mini(p[5])}</div></li>`).join('')}</ol>`+moreBtn(L.length,cnt,'lmore'):'<p class="note">No papers match. Clear the search or pick another domain.</p>'}
+ else{let L=A.BOOKS.filter(b=>(!LS.topic||b[4].includes(LS.topic))&&(!LS.d||b[4].some(i=>byId[i].d===LS.d))&&(!q||(b[0]+' '+b[1]+' '+b[3]+' '+b[6]+' '+tn(b[4])).toLowerCase().includes(q)));cnt=L.length;tot=A.BOOKS.length;L=L.slice(0,LS.n);
+  out=L.length?`<div class="bgrid">${L.map(b=>`<div class="bk"><h3>${esc(b[0])}</h3><div class="meta">${esc(b[1])} · ${esc(b[2])}<span class="lvl">${esc(b[3])}</span></div><p class="note">${esc(b[6])}</p>${b[5]?`<a class="free" href="${b[5]}" target="_blank" rel="noopener">Read free online</a>`:''}${mini(b[4])}</div>`).join('')}</div>`+moreBtn(L.length,cnt,'lmore'):'<p class="note">No books match. Clear the search or pick another domain.</p>'}
  document.getElementById('lout').innerHTML=out;document.getElementById('lc').textContent=`${cnt} of ${tot} ${LS.t==='p'?'papers':'books'}`;
  document.getElementById('lm').style.display=LS.t==='p'?'':'none';document.getElementById('ls').style.display=LS.t==='p'?'':'none';
- const c=document.getElementById('lclr');if(c)c.onclick=()=>{LS.topic=null;lib()}}
+ const c=document.getElementById('lclr');if(c)c.onclick=()=>{LS.topic=null;lib()}
+ const mb=document.getElementById('lmore');if(mb)mb.onclick=()=>{LS.n+=25;lib()}}
 document.getElementById('ltab').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;LS.t=b.dataset.t;document.querySelectorAll('#ltab button').forEach(x=>x.setAttribute('aria-pressed',x===b));lib()});
 document.getElementById('lq').addEventListener('input',e=>{LS.q=e.target.value.trim();lib()});
 ld.addEventListener('change',()=>{LS.d=ld.value;lib()});
 document.getElementById('ls').addEventListener('change',e=>{LS.s=e.target.value;lib()});
 document.getElementById('lm').addEventListener('click',e=>{LS.m=!LS.m;e.target.setAttribute('aria-pressed',LS.m);e.target.classList.toggle('on',LS.m);lib()});
-const toAtlas=id=>{pick(id,false);document.querySelector(innerWidth<=900?'#panel':'.main').scrollIntoView({behavior:'smooth',block:'start'})};
+const toAtlas=id=>{pick(id,false);if(phone())openSheet();else document.querySelector('.main').scrollIntoView({behavior:'smooth',block:'start'})};
 document.getElementById('lout').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)});
 document.getElementById('ot').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)});
 panel.addEventListener('click',e=>{const b=e.target.closest('[data-lib]');if(b){LS.topic=b.dataset.lib;LS.t='p';LS.q='';LS.d='';LS.m=false;document.getElementById('lq').value='';ld.value='';document.getElementById('lm').setAttribute('aria-pressed',false);document.querySelectorAll('#ltab button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t==='p'));lib();document.getElementById('library').scrollIntoView({behavior:'smooth'})}});
@@ -540,12 +618,14 @@ document.getElementById('ptab').addEventListener('click',e=>{const b=e.target.cl
 document.getElementById('pgo').addEventListener('click',()=>{path=PV;try{localStorage.setItem('ai-atlas-path',path)}catch(x){}const P=A.P.find(p=>p.id===PV);toAtlas(P.s.find(s=>!done.has(s))||P.s[0])});
 const JS={l:'',q:'',d:''};const jd=document.getElementById('jd');
 jd.innerHTML='<option value="">All domains</option>'+A.D.filter(([k])=>A.PROJ.some(p=>p[2].includes(k))).map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join('');
-function projs(){const q=JS.q.toLowerCase();const L=A.PROJ.filter(p=>(!JS.l||p[1]===JS.l)&&(!JS.d||p[2].includes(JS.d))&&(!q||(p[0]+' '+p[3]+' '+p[4].join(' ')+' '+p[5].map(i=>byId[i].n).join(' ')).toLowerCase().includes(q))).sort((a,b)=>LVO[a[1]]-LVO[b[1]]);
- document.getElementById('jc').textContent=`${L.length} of ${A.PROJ.length}`;document.getElementById('jout').innerHTML=L.length?L.map(pcard).join(''):'<p class="note">No projects match.</p>'}
+let JK='',JN=12;
+function projs(){const key=[JS.l,JS.q,JS.d].join('|');if(key!==JK){JK=key;JN=12}const q=JS.q.toLowerCase();const L=A.PROJ.filter(p=>(!JS.l||p[1]===JS.l)&&(!JS.d||p[2].includes(JS.d))&&(!q||(p[0]+' '+p[3]+' '+p[4].join(' ')+' '+p[5].map(i=>byId[i].n).join(' ')).toLowerCase().includes(q))).sort((a,b)=>LVO[a[1]]-LVO[b[1]]);
+ document.getElementById('jc').textContent=`${L.length} of ${A.PROJ.length}`;document.getElementById('jout').innerHTML=L.length?L.slice(0,JN).map(pcard).join(''):'<p class="note">No projects match.</p>';
+ document.getElementById('jmore').innerHTML=moreBtn(Math.min(JN,L.length),L.length,'jmb').replace(/Show \d+ more/,'Show '+Math.min(12,L.length-JN)+' more');const jb=document.getElementById('jmb');if(jb)jb.onclick=()=>{JN+=12;projs()}}
 document.getElementById('jtab').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;JS.l=b.dataset.l;document.querySelectorAll('#jtab button').forEach(x=>x.setAttribute('aria-pressed',x===b));projs()});
 document.getElementById('jq').addEventListener('input',e=>{JS.q=e.target.value.trim();projs()});jd.addEventListener('change',()=>{JS.d=jd.value;projs()});
 ['pout','ppro','jout'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)toAtlas(b.dataset.go)}));
-panel.addEventListener('click',e=>{const a=e.target.closest('[data-proj]');if(!a)return;e.preventDefault();JS.l='';JS.d='';JS.q='';jd.value='';document.getElementById('jq').value='';document.querySelectorAll('#jtab button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.l===''));projs();
+panel.addEventListener('click',e=>{const a=e.target.closest('[data-proj]');if(!a)return;e.preventDefault();JS.l='';JS.d='';JS.q='';jd.value='';document.getElementById('jq').value='';document.querySelectorAll('#jtab button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.l===''));JK=['','',''].join('|');JN=999;projs();
  const c=[...document.querySelectorAll('#jout .pc')].find(x=>x.dataset.pname===a.dataset.proj);if(c){c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),1800)}});
 paths();projs();
 
@@ -561,9 +641,11 @@ function learnRows(n){const byT=A.RES.filter(r=>r[5].includes(n.id)),byD=A.RES.f
  if(rd.length)h+=`<div class="row"><b>Read</b><ul class="rlist">${rd.map(li).join('')}</ul></div>`;return h}
 const RS={t:'',q:'',d:''};
 const rd=document.getElementById('rd');rd.innerHTML='<option value="">All domains</option>'+A.D.map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join('');
-function renderRes(){const q=RS.q.toLowerCase();const L=A.RES.filter(r=>(!RS.t||r[2]===RS.t)&&(!RS.d||r[4].includes(RS.d))&&(!q||(r[0]+' '+r[3]+' '+r[5].map(i=>byId[i].n).join(' ')).toLowerCase().includes(q)));
+let RK='',RN=18;
+function renderRes(){const key=[RS.t,RS.q,RS.d].join('|');if(key!==RK){RK=key;RN=18}const q=RS.q.toLowerCase();const L=A.RES.filter(r=>(!RS.t||r[2]===RS.t)&&(!RS.d||r[4].includes(RS.d))&&(!q||(r[0]+' '+r[3]+' '+r[5].map(i=>byId[i].n).join(' ')).toLowerCase().includes(q)));
  document.getElementById('rcnt').textContent=`${L.length} of ${A.RES.length}`;
- document.getElementById('rout').innerHTML=L.length?`<div class="rgrid">${L.map(r=>`<div class="rc"><div><a class="t" href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a><span class="tg">${r[2]}</span></div><p class="note">${esc(r[3])}</p>${r[5].length?mini(r[5].slice(0,4)):''}</div>`).join('')}</div>`:'<p class="note">Nothing matches. Clear the search or pick another domain.</p>'}
+ document.getElementById('rout').innerHTML=L.length?`<div class="rgrid">${L.slice(0,RN).map(r=>`<div class="rc"><div><a class="t" href="${r[1]}" target="_blank" rel="noopener">${esc(r[0])}</a><span class="tg">${r[2]}</span></div><p class="note">${esc(r[3])}</p>${r[5].length?mini(r[5].slice(0,4)):''}</div>`).join('')}</div>`+moreBtn(Math.min(RN,L.length),L.length,'rmb').replace(/Show \d+ more/,'Show '+Math.min(18,L.length-RN)+' more'):'<p class="note">Nothing matches. Clear the search or pick another domain.</p>';
+ const rb=document.getElementById('rmb');if(rb)rb.onclick=()=>{RN+=18;renderRes()}}
 document.getElementById('rtab').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;RS.t=b.dataset.t;document.querySelectorAll('#rtab button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderRes()});
 document.getElementById('rq').addEventListener('input',e=>{RS.q=e.target.value.trim();renderRes()});
 rd.addEventListener('change',()=>{RS.d=rd.value;renderRes()});
@@ -648,6 +730,16 @@ const BP=[
 document.getElementById('bp').innerHTML=BP.map(([t,m,n])=>`<div class="card"><h3>${t}</h3><div class="f">\\[\\begin{gathered}${m}\\end{gathered}\\]</div><p class="note">${n}</p></div>`).join('');
 
 const h0=location.hash.slice(1);pick(byId[h0]?h0:(path?(A.P.find(p=>p.id===path).s.find(s=>!done.has(s))||'rag'):'rag'),false,!!h0&&!byId[h0]);
+if(byId[h0])openSheet();
+
+/* ---------- nav: search shortcut and active section ---------- */
+const focusSearch=()=>{closeSheet();document.getElementById('atlas').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>q.focus({preventScroll:true}),350)};
+document.getElementById('nsearch').onclick=focusSearch;
+addEventListener('keydown',e=>{const t=e.target.tagName;if((e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(t))||((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k')){e.preventDefault();focusSearch()}});
+document.getElementById('nl').addEventListener('click',()=>closeSheet());
+{const links=[...document.querySelectorAll('#nl a')],secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+ const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const id='#'+e.target.id;links.forEach(a=>{const on=a.getAttribute('href')===id;a.classList.toggle('on',on);if(on&&a.scrollIntoViewIfNeeded)a.scrollIntoViewIfNeeded()})}})},{rootMargin:'-45% 0px -50% 0px'});
+ secs.forEach(s=>io.observe(s))}
 }
 </script>
 </body>
