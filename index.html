@@ -74,7 +74,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid
 .c.post{border-color:var(--post)}
 .c.hit{border-color:var(--y)}
 .c.dim{opacity:.42}
-.panel{position:sticky;top:16px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;max-height:calc(100vh - 32px);overflow:auto}
+.panel{position:sticky;top:68px;overscroll-behavior:contain;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;max-height:calc(100vh - 84px);overflow:auto}
 .kind{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-bottom:6px;flex-wrap:wrap}
 .kind i{width:12px;height:12px;border-radius:50%}
 .panel h3{font-size:28px;margin-bottom:8px}
@@ -236,7 +236,7 @@ html{scroll-padding-top:64px}
  .nl{order:3;flex-basis:100%;margin:0 -6px}
  .nsearch{margin-left:auto}.nsearch kbd{display:none}
  html{scroll-padding-top:100px}
- .panel{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:60;max-height:86vh;border-radius:18px 18px 0 0;border-bottom:0;padding:8px 18px 28px;transform:translateY(105%);transition:transform .25s ease;box-shadow:0 -10px 40px rgba(0,0,0,.18);order:0}
+ .panel{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:60;max-height:86vh;max-height:86dvh;overscroll-behavior:contain;border-radius:18px 18px 0 0;border-bottom:0;padding:8px 18px 28px;transform:translateY(105%);transition:transform .25s ease;box-shadow:0 -10px 40px rgba(0,0,0,.18);order:0}
  .panel.open{transform:none}
  .shade{display:block;position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .2s}
  .shade.open{opacity:1;pointer-events:auto}
@@ -730,7 +730,7 @@ const BP=[
 document.getElementById('bp').innerHTML=BP.map(([t,m,n])=>`<div class="card"><h3>${t}</h3><div class="f">\\[\\begin{gathered}${m}\\end{gathered}\\]</div><p class="note">${n}</p></div>`).join('');
 
 const h0=location.hash.slice(1);pick(byId[h0]?h0:(path?(A.P.find(p=>p.id===path).s.find(s=>!done.has(s))||'rag'):'rag'),false,!!h0&&!byId[h0]);
-if(byId[h0])openSheet();
+if(byId[h0]){if(phone())openSheet();else{const go=()=>scrollTo(0,document.querySelector('.main').getBoundingClientRect().top+scrollY-140);document.readyState==='complete'?go():addEventListener('load',go,{once:true})}}
 
 /* ---------- nav: search shortcut and active section ---------- */
 const focusSearch=()=>{closeSheet();document.getElementById('atlas').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>q.focus({preventScroll:true}),350)};
