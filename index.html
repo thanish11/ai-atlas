@@ -738,7 +738,7 @@ document.getElementById('nsearch').onclick=focusSearch;
 addEventListener('keydown',e=>{const t=e.target.tagName;if((e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(t))||((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k')){e.preventDefault();focusSearch()}});
 document.getElementById('nl').addEventListener('click',()=>closeSheet());
 {const links=[...document.querySelectorAll('#nl a')],secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
- const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const id='#'+e.target.id;links.forEach(a=>{const on=a.getAttribute('href')===id;a.classList.toggle('on',on);if(on&&a.scrollIntoViewIfNeeded)a.scrollIntoViewIfNeeded()})}})},{rootMargin:'-45% 0px -50% 0px'});
+ const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const id='#'+e.target.id;links.forEach(a=>{const on=a.getAttribute('href')===id;a.classList.toggle('on',on);if(on){const nl=a.parentElement,x=a.offsetLeft-nl.offsetLeft;if(x<nl.scrollLeft||x+a.offsetWidth>nl.scrollLeft+nl.clientWidth)nl.scrollLeft=x-16}})}})},{rootMargin:'-45% 0px -50% 0px'});
  secs.forEach(s=>io.observe(s))}
 }
 </script>
