@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 06:34 UTC",
+ "updated": "2026-12-19 06:11 UTC",
  "domains": {
   "llm": {
    "label": "LLMs & training",
@@ -736,58 +736,31 @@
  },
  "trending": [
   {
-   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-   "authors": "Lionel Deng et al.",
-   "date": "2026-12-16",
-   "url": "https://arxiv.org/abs/2612.25958",
-   "hf": "https://huggingface.co/papers/2612.25958",
-   "upvotes": 56,
-   "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing t"
-  },
-  {
-   "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-   "authors": "Joowon Kim et al.",
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.21769",
-   "hf": "https://huggingface.co/papers/2612.21769",
-   "upvotes": 40,
-   "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and e"
-  },
-  {
-   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-   "authors": "Jin Hyeon Kim et al.",
-   "date": "2026-12-16",
-   "url": "https://arxiv.org/abs/2612.27404",
-   "hf": "https://huggingface.co/papers/2612.27404",
-   "upvotes": 36,
-   "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free e"
-  },
-  {
-   "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-   "authors": "Yuhao Tan et al.",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "authors": "Kirill Borodin et al.",
    "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2611.09218",
-   "hf": "https://huggingface.co/papers/2611.09218",
-   "upvotes": 29,
-   "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties"
+   "url": "https://arxiv.org/abs/2612.23279",
+   "hf": "https://huggingface.co/papers/2612.23279",
+   "upvotes": 340,
+   "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deep"
   },
   {
-   "title": "PEAR-Go: Learning to Use Robots Efficiently",
-   "authors": "Zigeng Chen et al.",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "authors": "Haoyuan Chen et al.",
    "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.29072",
-   "hf": "https://huggingface.co/papers/2612.29072",
-   "upvotes": 26,
-   "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from "
+   "url": "https://arxiv.org/abs/2612.28817",
+   "hf": "https://huggingface.co/papers/2612.28817",
+   "upvotes": 73,
+   "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and t"
   },
   {
-   "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-   "authors": "Shruthan Radhakrishna et al.",
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25636",
-   "hf": "https://huggingface.co/papers/2612.25636",
-   "upvotes": 26,
-   "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabili"
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "authors": "Zhixuan Liu et al.",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29160",
+   "hf": "https://huggingface.co/papers/2612.29160",
+   "upvotes": 63,
+   "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by c"
   },
   {
    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
@@ -795,53 +768,80 @@
    "date": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.29238",
    "hf": "https://huggingface.co/papers/2612.29238",
-   "upvotes": 22,
+   "upvotes": 56,
    "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D gene"
   },
   {
-   "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-   "authors": "Hui Liu et al.",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "authors": "Yilong Xu et al.",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29132",
+   "hf": "https://huggingface.co/papers/2612.29132",
+   "upvotes": 48,
+   "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system "
+  },
+  {
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+   "authors": "Junjie Chen et al.",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29005",
+   "hf": "https://huggingface.co/papers/2612.29005",
+   "upvotes": 41,
+   "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic inter"
+  },
+  {
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "authors": "Hanoona Rasheed et al.",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29408",
+   "hf": "https://huggingface.co/papers/2612.29408",
+   "upvotes": 41,
+   "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision"
+  },
+  {
+   "title": "PEAR-Go: Learning to Use Robots Efficiently",
+   "authors": "Zigeng Chen et al.",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29072",
+   "hf": "https://huggingface.co/papers/2612.29072",
+   "upvotes": 40,
+   "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from "
+  },
+  {
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "authors": "Renxiong Wang et al.",
    "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25282",
-   "hf": "https://huggingface.co/papers/2612.25282",
-   "upvotes": 16,
-   "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditi"
+   "url": "https://arxiv.org/abs/2612.25628",
+   "hf": "https://huggingface.co/papers/2612.25628",
+   "upvotes": 37,
+   "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has fa"
   },
   {
-   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-   "authors": "Or Tal et al.",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "authors": "Runjia Qian et al.",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.28590",
+   "hf": "https://huggingface.co/papers/2612.28590",
+   "upvotes": 21,
+   "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully fo"
+  },
+  {
+   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+   "authors": "Yiming Zhang et al.",
    "date": "2026-12-16",
-   "url": "https://arxiv.org/abs/2612.27220",
-   "hf": "https://huggingface.co/papers/2612.27220",
-   "upvotes": 15,
-   "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals a"
+   "url": "https://arxiv.org/abs/2612.26210",
+   "hf": "https://huggingface.co/papers/2612.26210",
+   "upvotes": 20,
+   "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference "
   },
   {
-   "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-   "authors": "Changhao Pan et al.",
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.22854",
-   "hf": "https://huggingface.co/papers/2612.22854",
-   "upvotes": 14,
-   "summary": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms an"
-  },
-  {
-   "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-   "authors": "Junsong Zhang et al.",
-   "date": "2026-12-16",
-   "url": "https://arxiv.org/abs/2612.26249",
-   "hf": "https://huggingface.co/papers/2612.26249",
-   "upvotes": 14,
-   "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (horizonta"
-  },
-  {
-   "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
-   "authors": "Yangyi Cao et al.",
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.21694",
-   "hf": "https://huggingface.co/papers/2612.21694",
-   "upvotes": 13,
-   "summary": "Training-based instruction-guided video editing relies on paired supervision to learn the desired transformations while preserving unrelated content. However, existing data construction pipelines based on generative models may introduce unintended changes and limit the range of s"
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "authors": "Israel Ben David et al.",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29130",
+   "hf": "https://huggingface.co/papers/2612.29130",
+   "upvotes": 19,
+   "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key o"
   }
  ]
 }
