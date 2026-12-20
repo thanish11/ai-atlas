@@ -184,7 +184,13 @@ A.PAPERS=[
 [2026,'ZGCM-1.5-27B: a fully open study of the gains and limits of benchmaxxing in post-training','ZGCM Team (Guan et al.)','arXiv','2612.09708',['bench','grpo','data'],0],
 [2026,'LoopMax: aggressive speculative decoding for looped transformers','Lu, Chen & Wang','arXiv','2612.11533',['spec','decode'],0],
 [2026,'On-policy self distillation as automatisation: when and why thinking collapses in reasoning models','Green, Batchkala, Conklin & Goldfarb-Tarrant','arXiv','2612.17319',['distill','cot','ttc'],0],
-[2026,'Mini-Frontier-Lab: can agents automate AI research and train language models from scratch?','Zhu et al. (incl. Dao, Zaharia & Zettlemoyer)','arXiv','2612.17333',['bench','react','pretrain'],0]
+[2026,'Mini-Frontier-Lab: can agents automate AI research and train language models from scratch?','Zhu et al. (incl. Dao, Zaharia & Zettlemoyer)','arXiv','2612.17333',['bench','react','pretrain'],0],
+[2026,'AASIST4: a large-scale study of speech deepfake detection across foundation models, data and benchmarks','Borodin, Maslov, Kudryavtsev et al.','arXiv','2612.23279',['asr','robust'],0],
+[2026,'Predicting reward hacking in RLVR requires accounting for gradient geometry','Steinbrecher, Dorner & Yang','arXiv','2612.24033',['grpo','rm'],0],
+[2026,'ESPA: an efficient and secure personal assistant powered by trillion-parameter models on consumer devices','Liu et al. (incl. Dong & Zhou, PKU)','arXiv','2612.29160',['ed-llm','moe','kvcache'],0],
+[2026,'To fool a judge, fool yourself: CoT and white-box monitors can miss biases learned via RL with LLM judges','Karvonen, Treutlein, Betley, Cocola & Evans','arXiv','2612.29341',['rm','interp','cot'],0],
+[2026,'Prefix-cache thrashing: stability limits and admission control in LLM agent serving','Valse, Samani & Jannesari','arXiv','2612.29390',['kvcache','paged','serving'],0],
+[2026,'AutoCV-Bench: can frontier models autonomously solve computer vision problems?','Rasheed et al. (incl. Shah, M.-H. Yang & S. Khan)','arXiv','2612.29408',['bench','react','detect'],0]
 ];
 }
 /* Book rows: [title, authors, year/edition, level, topic ids, official free URL or '', note] */
