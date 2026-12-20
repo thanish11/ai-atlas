@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 06:11 UTC",
+ "updated": "2026-12-20 06:18 UTC",
  "domains": {
   "llm": {
    "label": "LLMs & training",
@@ -736,22 +736,22 @@
  },
  "trending": [
   {
-   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-   "authors": "Kirill Borodin et al.",
-   "date": "2026-12-14",
-   "url": "https://arxiv.org/abs/2612.23279",
-   "hf": "https://huggingface.co/papers/2612.23279",
-   "upvotes": 340,
-   "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deep"
-  },
-  {
    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
    "authors": "Haoyuan Chen et al.",
    "date": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.28817",
    "hf": "https://huggingface.co/papers/2612.28817",
-   "upvotes": 73,
+   "upvotes": 83,
    "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and t"
+  },
+  {
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "authors": "Kirill Borodin et al.",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.23279",
+   "hf": "https://huggingface.co/papers/2612.23279",
+   "upvotes": 78,
+   "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deep"
   },
   {
    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
@@ -759,7 +759,7 @@
    "date": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.29160",
    "hf": "https://huggingface.co/papers/2612.29160",
-   "upvotes": 63,
+   "upvotes": 67,
    "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by c"
   },
   {
@@ -768,8 +768,17 @@
    "date": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.29238",
    "hf": "https://huggingface.co/papers/2612.29238",
-   "upvotes": 56,
+   "upvotes": 58,
    "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D gene"
+  },
+  {
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "authors": "Renxiong Wang et al.",
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.25628",
+   "hf": "https://huggingface.co/papers/2612.25628",
+   "upvotes": 52,
+   "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has fa"
   },
   {
    "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
@@ -777,17 +786,8 @@
    "date": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.29132",
    "hf": "https://huggingface.co/papers/2612.29132",
-   "upvotes": 48,
+   "upvotes": 51,
    "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system "
-  },
-  {
-   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-   "authors": "Junjie Chen et al.",
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.29005",
-   "hf": "https://huggingface.co/papers/2612.29005",
-   "upvotes": 41,
-   "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic inter"
   },
   {
    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
@@ -795,7 +795,7 @@
    "date": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.29408",
    "hf": "https://huggingface.co/papers/2612.29408",
-   "upvotes": 41,
+   "upvotes": 47,
    "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision"
   },
   {
@@ -804,17 +804,26 @@
    "date": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.29072",
    "hf": "https://huggingface.co/papers/2612.29072",
-   "upvotes": 40,
+   "upvotes": 47,
    "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from "
   },
   {
-   "title": "FEAL: The First Exam for Agentic Laboratories",
-   "authors": "Renxiong Wang et al.",
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25628",
-   "hf": "https://huggingface.co/papers/2612.25628",
-   "upvotes": 37,
-   "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has fa"
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+   "authors": "Junjie Chen et al.",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29005",
+   "hf": "https://huggingface.co/papers/2612.29005",
+   "upvotes": 42,
+   "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic inter"
+  },
+  {
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "authors": "Israel Ben David et al.",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29130",
+   "hf": "https://huggingface.co/papers/2612.29130",
+   "upvotes": 22,
+   "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key o"
   },
   {
    "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
@@ -822,7 +831,7 @@
    "date": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.28590",
    "hf": "https://huggingface.co/papers/2612.28590",
-   "upvotes": 21,
+   "upvotes": 22,
    "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully fo"
   },
   {
@@ -831,17 +840,8 @@
    "date": "2026-12-16",
    "url": "https://arxiv.org/abs/2612.26210",
    "hf": "https://huggingface.co/papers/2612.26210",
-   "upvotes": 20,
+   "upvotes": 21,
    "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference "
-  },
-  {
-   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-   "authors": "Israel Ben David et al.",
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.29130",
-   "hf": "https://huggingface.co/papers/2612.29130",
-   "upvotes": 19,
-   "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key o"
   }
  ]
 }
