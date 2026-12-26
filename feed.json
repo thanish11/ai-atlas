@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 07:39 UTC",
+ "updated": "2026-12-26 07:15 UTC",
  "domains": {
   "llm": {
    "label": "LLMs & training",
@@ -736,67 +736,22 @@
  },
  "trending": [
   {
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "authors": "Yuanhang Xiao et al.",
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41291",
+   "hf": "https://huggingface.co/papers/2612.41291",
+   "upvotes": 134,
+   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the"
+  },
+  {
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
    "authors": "Yuxuan Zhang et al.",
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39766",
-   "hf": "https://huggingface.co/papers/2612.39766",
-   "upvotes": 208,
-   "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that ma"
-  },
-  {
-   "title": "Parallelizing Flows for One-Pass Action Generation",
-   "authors": "Kangye Ji et al.",
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37079",
-   "hf": "https://huggingface.co/papers/2612.37079",
-   "upvotes": 93,
-   "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a"
-  },
-  {
-   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-   "authors": "Chengxiang Huang et al.",
-   "date": "2026-12-19",
-   "url": "https://arxiv.org/abs/2612.32044",
-   "hf": "https://huggingface.co/papers/2612.32044",
-   "upvotes": 64,
-   "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is ampli"
-  },
-  {
-   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-   "authors": "Mingfei Lu et al.",
-   "date": "2026-12-19",
-   "url": "https://arxiv.org/abs/2612.32186",
-   "hf": "https://huggingface.co/papers/2612.32186",
-   "upvotes": 49,
-   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-at"
-  },
-  {
-   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-   "authors": "Guanxu Chen et al.",
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39353",
-   "hf": "https://huggingface.co/papers/2612.39353",
-   "upvotes": 44,
-   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gat"
-  },
-  {
-   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-   "authors": "Heqing Yang et al.",
-   "date": "2026-12-21",
-   "url": "https://arxiv.org/abs/2612.34004",
-   "hf": "https://huggingface.co/papers/2612.34004",
-   "upvotes": 39,
-   "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into"
-  },
-  {
-   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-   "authors": "Yuxue Yang et al.",
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39578",
-   "hf": "https://huggingface.co/papers/2612.39578",
-   "upvotes": 31,
-   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based vi"
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41450",
+   "hf": "https://huggingface.co/papers/2612.41450",
+   "upvotes": 104,
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term w"
   },
   {
    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
@@ -804,8 +759,53 @@
    "date": "2026-12-24",
    "url": "https://arxiv.org/abs/2612.31967",
    "hf": "https://huggingface.co/papers/2612.31967",
-   "upvotes": 27,
+   "upvotes": 79,
    "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still "
+  },
+  {
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "authors": "Mingfei Lu et al.",
+   "date": "2026-12-19",
+   "url": "https://arxiv.org/abs/2612.32186",
+   "hf": "https://huggingface.co/papers/2612.32186",
+   "upvotes": 73,
+   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-at"
+  },
+  {
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "authors": "Hao Fei et al.",
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.35524",
+   "hf": "https://huggingface.co/papers/2612.35524",
+   "upvotes": 51,
+   "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and co"
+  },
+  {
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "authors": "Guanxu Chen et al.",
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39353",
+   "hf": "https://huggingface.co/papers/2612.39353",
+   "upvotes": 47,
+   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gat"
+  },
+  {
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+   "authors": "Yuxue Yang et al.",
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39578",
+   "hf": "https://huggingface.co/papers/2612.39578",
+   "upvotes": 36,
+   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based vi"
+  },
+  {
+   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "authors": "Yin Xie et al.",
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38897",
+   "hf": "https://huggingface.co/papers/2612.38897",
+   "upvotes": 32,
+   "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous percep"
   },
   {
    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
@@ -813,17 +813,8 @@
    "date": "2026-12-24",
    "url": "https://arxiv.org/abs/2612.41368",
    "hf": "https://huggingface.co/papers/2612.41368",
-   "upvotes": 23,
+   "upvotes": 31,
    "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harn"
-  },
-  {
-   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-   "authors": "Zhen Fang et al.",
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39200",
-   "hf": "https://huggingface.co/papers/2612.39200",
-   "upvotes": 23,
-   "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and"
   },
   {
    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
@@ -831,17 +822,26 @@
    "date": "2026-12-24",
    "url": "https://arxiv.org/abs/2612.41443",
    "hf": "https://huggingface.co/papers/2612.41443",
-   "upvotes": 21,
+   "upvotes": 24,
    "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map t"
   },
   {
-   "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-   "authors": "Weijie Wang et al.",
+   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+   "authors": "Thomas De Min et al.",
    "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.38455",
-   "hf": "https://huggingface.co/papers/2612.38455",
-   "upvotes": 21,
-   "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitiv"
+   "url": "https://arxiv.org/abs/2612.38888",
+   "hf": "https://huggingface.co/papers/2612.38888",
+   "upvotes": 22,
+   "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired durin"
+  },
+  {
+   "title": "MoRA-World: A World Robots Can Practice In",
+   "authors": "Ye Fang et al.",
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40964",
+   "hf": "https://huggingface.co/papers/2612.40964",
+   "upvotes": 17,
+   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combin"
   }
  ]
 }
