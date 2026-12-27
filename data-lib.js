@@ -190,7 +190,14 @@ A.PAPERS=[
 [2026,'ESPA: an efficient and secure personal assistant powered by trillion-parameter models on consumer devices','Liu et al. (incl. Dong & Zhou, PKU)','arXiv','2612.29160',['ed-llm','moe','kvcache'],0],
 [2026,'To fool a judge, fool yourself: CoT and white-box monitors can miss biases learned via RL with LLM judges','Karvonen, Treutlein, Betley, Cocola & Evans','arXiv','2612.29341',['rm','interp','cot'],0],
 [2026,'Prefix-cache thrashing: stability limits and admission control in LLM agent serving','Valse, Samani & Jannesari','arXiv','2612.29390',['kvcache','paged','serving'],0],
-[2026,'AutoCV-Bench: can frontier models autonomously solve computer vision problems?','Rasheed et al. (incl. Shah, M.-H. Yang & S. Khan)','arXiv','2612.29408',['bench','react','detect'],0]
+[2026,'AutoCV-Bench: can frontier models autonomously solve computer vision problems?','Rasheed et al. (incl. Shah, M.-H. Yang & S. Khan)','arXiv','2612.29408',['bench','react','detect'],0],
+[2026,'ReSink: why retaining recurrent state breaks attention sinks in hybrid LLMs','Lu, Hao, Li, Zhang & Cai','arXiv','2612.32186',['ssm','kvcache','longctx'],0],
+[2026,'MiniSkydive: exploring open-source full-duplex agents for real-time computer use and interaction','Nie, Liu, Ji, Dong, Du & Fu','arXiv','2612.35593',['react','tools','latency'],0],
+[2026,'Did your LLM really forget? Measuring factual recall during LLM post-training','De Min, Kopiczko, Lathuilière, Ricci, Mancini & Asano','ICLR 2027','2612.38888',['sft','llmeval'],0],
+[2026,'LLaVA-OneVision-2.5: towards codec-native full-frame-rate streaming intelligence','Xie et al. (incl. Z. Liu & J. Deng)','arXiv','2612.38897',['vlm','tok'],0],
+[2026,'Nesterov policy optimization','Zhao et al. (incl. L. Dong & F. Wei, Microsoft Research)','arXiv','2612.41057',['grpo','o-nag','o-ema'],0],
+[2026,'3DGameAgentBench: evaluating coding agents under changing game requirements','Xiao et al.','arXiv','2612.41291',['bench','react','llmeval'],0],
+[2026,'RSIBench: can AI agents improve their own harnesses?','Zhang et al. (incl. G. Zhang, W. Chen & K. R. Allen)','arXiv','2612.41450',['bench','react','llmeval'],0]
 ];
 }
 /* Book rows: [title, authors, year/edition, level, topic ids, official free URL or '', note] */
