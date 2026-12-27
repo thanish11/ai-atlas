@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 07:15 UTC",
+ "updated": "2026-12-27 07:13 UTC",
  "domains": {
   "llm": {
    "label": "LLMs & training",
@@ -741,7 +741,7 @@
    "date": "2026-12-24",
    "url": "https://arxiv.org/abs/2612.41291",
    "hf": "https://huggingface.co/papers/2612.41291",
-   "upvotes": 134,
+   "upvotes": 186,
    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the"
   },
   {
@@ -750,17 +750,8 @@
    "date": "2026-12-24",
    "url": "https://arxiv.org/abs/2612.41450",
    "hf": "https://huggingface.co/papers/2612.41450",
-   "upvotes": 104,
+   "upvotes": 181,
    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term w"
-  },
-  {
-   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-   "authors": "Cheng Yang et al.",
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.31967",
-   "hf": "https://huggingface.co/papers/2612.31967",
-   "upvotes": 79,
-   "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still "
   },
   {
    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
@@ -768,7 +759,7 @@
    "date": "2026-12-19",
    "url": "https://arxiv.org/abs/2612.32186",
    "hf": "https://huggingface.co/papers/2612.32186",
-   "upvotes": 73,
+   "upvotes": 77,
    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-at"
   },
   {
@@ -777,8 +768,17 @@
    "date": "2026-12-21",
    "url": "https://arxiv.org/abs/2612.35524",
    "hf": "https://huggingface.co/papers/2612.35524",
-   "upvotes": 51,
+   "upvotes": 66,
    "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and co"
+  },
+  {
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "authors": "Cheng Yang et al.",
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.31967",
+   "hf": "https://huggingface.co/papers/2612.31967",
+   "upvotes": 59,
+   "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still "
   },
   {
    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
@@ -786,7 +786,7 @@
    "date": "2026-12-23",
    "url": "https://arxiv.org/abs/2612.39353",
    "hf": "https://huggingface.co/papers/2612.39353",
-   "upvotes": 47,
+   "upvotes": 48,
    "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gat"
   },
   {
@@ -795,8 +795,26 @@
    "date": "2026-12-23",
    "url": "https://arxiv.org/abs/2612.39578",
    "hf": "https://huggingface.co/papers/2612.39578",
-   "upvotes": 36,
+   "upvotes": 37,
    "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based vi"
+  },
+  {
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "authors": "Yingxin Li et al.",
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41368",
+   "hf": "https://huggingface.co/papers/2612.41368",
+   "upvotes": 34,
+   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harn"
+  },
+  {
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "authors": "Guian Fang et al.",
+   "date": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41443",
+   "hf": "https://huggingface.co/papers/2612.41443",
+   "upvotes": 32,
+   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map t"
   },
   {
    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
@@ -808,30 +826,12 @@
    "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous percep"
   },
   {
-   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-   "authors": "Yingxin Li et al.",
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41368",
-   "hf": "https://huggingface.co/papers/2612.41368",
-   "upvotes": 31,
-   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harn"
-  },
-  {
-   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-   "authors": "Guian Fang et al.",
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.41443",
-   "hf": "https://huggingface.co/papers/2612.41443",
-   "upvotes": 24,
-   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map t"
-  },
-  {
    "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
    "authors": "Thomas De Min et al.",
    "date": "2026-12-23",
    "url": "https://arxiv.org/abs/2612.38888",
    "hf": "https://huggingface.co/papers/2612.38888",
-   "upvotes": 22,
+   "upvotes": 24,
    "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired durin"
   },
   {
@@ -840,7 +840,7 @@
    "date": "2026-12-24",
    "url": "https://arxiv.org/abs/2612.40964",
    "hf": "https://huggingface.co/papers/2612.40964",
-   "upvotes": 17,
+   "upvotes": 20,
    "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combin"
   }
  ]
